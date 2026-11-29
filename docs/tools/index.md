@@ -86,7 +86,6 @@ head:
 | [**vite-plugin-agent-eyes** 前端自愈遥测](./vite-plugin-agent-eyes.md) | 错误日志 + DOM 快照 + 截图，交给 Agent 自己看 |
 | [**vite-plugin-refresh-guard** 刷新检测](./vite-plugin-refresh-guard.md) | 部署后用户没更新？强制检测版本 |
 | [**deadcode-reaper-skill** 死代码清理](./deadcode-reaper-skill.md) | 找出并移除没人引用的代码 |
-| [**cs-mcp** 工具接入 MCP](./cs-mcp.md) | 把工具按能力分组后聚合暴露给 Agent |
 | [**plugins** magpie 插件集](./plugins.md) | 网关中间件与 provider 扩展 |
 | [**lite-browser** 浏览器自动化](./lite-browser.md) | 给 Agent 用的真实浏览器操控 CLI |
 | [**ai-sse-kit** 流式接收](./ai-sse-kit.md) | SSE 分帧与消息 patch，前端直接用 |

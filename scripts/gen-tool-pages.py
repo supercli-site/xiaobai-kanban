@@ -47,7 +47,6 @@ META = {
     "vite-plugin-refresh-guard": ("版本刷新检测", "强制更新,版本检测,缓存问题,部署后没更新", "🔄"),
     "ai-sse-kit": ("AI 流式接收包", "SSE,流式输出,打字机效果,打字机式回答,前端流式", "🌊"),
     "meridian": ("Mac Git 客户端", "git 图形客户端,macOS git,可视化 git,Tauri,Vue", "🌿"),
-    "cs-mcp": ("工具接入 MCP", "MCP,工具接入,agent 工具,能力分组,工具聚合", "🔌"),
     "plugins": ("magpie 插件集", "magpie 插件,OpenCode provider,网关中间件,社区插件", "🧩"),
     "dsh-museav-assets": ("DSH 素材库插件", "DSH 插件,素材库,图片直链,素材管理", "📦"),
     "dsh-llm-hub": ("DSH 模型管理", "模型管理,LLM 网关,额度查询,余额监控,API 接入", "🧠"),
