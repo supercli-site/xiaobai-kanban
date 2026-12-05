@@ -27,7 +27,13 @@ export default defineConfig({
   srcExclude: ['node_modules/**', 'scripts/**', 'README.en.md', '.github/**'],
 
   // 让搜索引擎发现教程与 38 个公开仓库的独立介绍页。
-  sitemap: { hostname: 'https://xiaobai.webkubor.online' },
+  sitemap: { hostname: 'https://xiaobai.supercli.site' },
+
+  // 每页输出 canonical，统一到 xiaobai.supercli.site，旧域 301 过来不算重复内容。
+  transformHead({ pageData }) {
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    return [['link', { rel: 'canonical', href: `https://xiaobai.supercli.site/${path}` }]]
+  },
 
   // ⚠️ 为什么目录页叫 catalog.md 而不是 INDEX.md：
   // macOS 的文件系统默认大小写不敏感，而首页必须是 index.md —— 于是
@@ -175,7 +181,7 @@ export default defineConfig({
     footer: {
       message:
         '以 MIT 协议开源 · 让每个人都能便宜甚至免费用上 AI · <a href="/docs/about">关于我们</a>',
-      copyright: '小白看板 · xiaobai.webkubor.online'
+      copyright: '小白看板 · xiaobai.supercli.site'
     },
 
     search: { provider: 'local' },
