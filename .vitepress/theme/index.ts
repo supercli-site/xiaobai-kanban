@@ -12,7 +12,7 @@ import { h, ref, onMounted, onUnmounted } from 'vue'
 import type { Theme } from 'vitepress'
 import './custom.css'
 
-const QR = 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/support-qr.webp'
+const QR = 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp'
 const BANNER =
   'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/blog/projects/xiaobai-kanban-banner/banner.webp'
 

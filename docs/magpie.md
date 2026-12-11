@@ -121,7 +121,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 | **个人信息** → 邮箱、手机号、身份证、银行卡 | ✅ 建议开 | 顺手把个人隐私也遮了 |
 | **自定义词** → 脱敏词 | ⭕ 按需 | 填项目代号、人名等不想外传的词 |
 
-![magpie 脱敏设置：打开 API Key 与个人信息脱敏](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/magpie/masking-zh-light.webp)
+![magpie 脱敏设置：打开 API Key 与个人信息脱敏](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/masking-zh-light.webp)
 
 > 💡 **原理是什么？**
 > magpie 在**你的电脑上**（本地网关里）把密钥换成占位符，比如
@@ -137,7 +137,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 
 **路径**：Agent 页面 → 找到你正在用的那个 Agent → **把右侧开关打开**
 
-![magpie Agent 页面：打开你的 Agent 开关](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/magpie/agents-zh-light.webp)
+![magpie Agent 页面：打开你的 Agent 开关](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/agents-zh-light.webp)
 
 > 💡 **这一步在干什么？**
 > magpie 会**自动改写**那个 Agent 自己的配置文件，把请求地址指向本地网关
@@ -153,7 +153,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 
 **路径**：左下角 **「+ 添加供应商」** → 在弹窗里选一个你想要的供应商
 
-![magpie 添加供应商：选择要添加的供应商](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/magpie/add-zh-light.webp)
+![magpie 添加供应商：选择要添加的供应商](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/add-zh-light.webp)
 
 **支持的主流供应商**（部分）：
 
@@ -187,15 +187,15 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 
 装完之后，去 magpie 的**用量页面**看看实际花了多少。
 
-![magpie 用量页面：Free plan 额度充足](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/magpie/magpie-free-plan.webp)
+![magpie 用量页面：Free plan 额度充足](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/magpie-free-plan.webp)
 
 **看到没？`Free plan` —— 一分钱没花。**
 
 对比一下**不用 magpie、纯自费**的情况：
 
-![自费 MiniMax 用量：一个月花了 ¥1756](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/magpie/usage-minimax.webp)
+![自费 MiniMax 用量：一个月花了 ¥1756](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/usage-minimax.webp)
 
-![自费 DeepSeek 用量：一个月花了 ¥2162](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/magpie/usage-deepseek.webp)
+![自费 DeepSeek 用量：一个月花了 ¥2162](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/usage-deepseek.webp)
 
 > 💸 **一个月 ¥1756、¥2162……** 这就是纯按量付费的代价。
 >
@@ -224,7 +224,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 **遇到问题，先找这里：**
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/support-qr.webp" alt="客服二维码" width="180" />
+<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="客服二维码" width="180" />
 
 **扫码加客服，有问题直接问**
 </div>

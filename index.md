@@ -108,7 +108,7 @@ features:
 > 💡 这里推荐的是可直接阅读的教程、公开仓库和现有产品。先照教程试；需要结合你的环境判断时，再扫码找人。持续陪跑或定制服务会先沟通范围与费用。
 
 <div class="xb-cta">
-  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/support-qr.webp" alt="小白看板客服二维码：扫码咨询具体问题" />
+  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="小白看板客服二维码：扫码咨询具体问题" />
   <div>
     <p class="xb-cta__title">选不出来？带着目标来问</p>
     <p class="xb-cta__desc">扫码加客服，备注「小白看板 + 出图 / DSH / 本地网关 + 你想解决的问题」。先说目标和当前环境，我们才好推荐合适的入口。</p>
@@ -171,7 +171,7 @@ AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 国内一线模
 代理、开关、额度、版本差异都可能让安装步骤卡住。如果自助排查后仍没解决，带上操作步骤和报错截图联系我们，更方便一起找原因。
 
 <div class="xb-cta">
-  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/support-qr.webp" alt="客服二维码：扫码加客服答疑" />
+  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="客服二维码：扫码加客服答疑" />
   <div>
     <p class="xb-cta__title">扫码加客服 <span class="xb-badge">答疑免费</span></p>
     <p class="xb-cta__desc">加好友请注明「来自小白看板」+ 你卡在哪一步，我们好直接看问题。</p>

@@ -113,7 +113,7 @@
 ## 卡住了？直接问
 
 <div class="xb-cta">
-  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/xiaobai-kanban/support-qr.webp" alt="客服二维码：扫码加客服答疑" />
+  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="客服二维码：扫码加客服答疑" />
   <div>
     <p class="xb-cta__title">扫码联系，带上你的具体问题</p>
     <p class="xb-cta__desc">加好友时请注明「来自小白看板」+「出图 / DSH / 本地网关 / 其他」+ 具体卡点，我们好直接看问题。</p>
