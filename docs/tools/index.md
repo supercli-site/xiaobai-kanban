@@ -49,7 +49,6 @@ head:
 | AI 编程套餐太多，不知道哪个划算 | [**套餐比价 TokenPlan**](./awesome-coding-plan.md) | 各家套餐和 API 价格放一起比 |
 | 想做 AI 对话界面但流式输出总乱 | [**流式接收包 ai-sse-kit**](./ai-sse-kit.md) | SSE 分帧、协议适配、可取消的消息 patch |
 | 记不住命令行工具叫什么 | [**CLI 工具目录 supercli**](./supercli.md) | 按用途搜 CLI，带社区 Stars 排名 |
-| 要让 Agent 自己动手操作网页 | [**轻量浏览器 lite-browser**](./lite-browser.md) | 给 Agent 一个单独的浏览器，跟你自己的分开 |
 | 做视频 / 做图 / 做音乐 | [短视频工作台 muse·tv](./muse-tv.md)、[配图生成](./museav-cli.md)、[简谱编辑器](./jianpu-editor.md) | 按你要做的东西挑一个 |
 | 写作 / 表情包 / 聊天图 / 壁纸 | [写作规范](./writing-standard-skills.md)、[表情包](./charmoji-sticker-skill.md)、[聊天图](./chat-mood-gen.md)、[壁纸](./wallpaper-generator.md) | 内容创作顺手工具 |
 
@@ -141,7 +140,6 @@ head:
 
 | 工具 | 是什么 |
 |---|---|
-| [**lite-browser** 浏览器自动化](./lite-browser.md) | 给 Agent 的单独浏览器，有桌面预览版 |
 | [**mlx-vlm-kit** 本地视觉模型](./mlx-vlm-kit.md) | 在 Apple Silicon 上离线跑视觉理解 |
 | [**dsh-museav-assets** 素材库插件](./dsh-museav-assets.md) | 把素材库接进 DSH 工作台 |
 | [**dsh-bloom-theme** 终端主题](./dsh-bloom-theme.md) | DSH 终端配色主题 |
@@ -160,8 +158,7 @@ head:
 | ui-craft、pr-contributor-skill、release-sync-skill | 并进了 [dev-skills](./dev-skills.md) |
 | reel-kit | 变成了 [muse-tv](./muse-tv.md) |
 | dsh-env-inspector | 改用 [path-guard](./path-guard.md) |
-| voxflow | [仓库](https://github.com/xianling-music/voxflow)已归档，还能看，不再更新 |
-| facet、meridian、plugins、device-passport、suno-publisher、decision-flow | 公开仓库已下线，介绍页一并撤掉 |
+| voxflow、lite-browser、facet、meridian、plugins、device-passport、suno-publisher、decision-flow | 公开仓库已下线，介绍页一并撤掉 |
 
 ---
 

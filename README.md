@@ -242,12 +242,6 @@ DSH 的口号是 *Everything is a Plugin*，所以**先装「能装插件的插�
 <span style="font-size:10.5px;opacity:.7;text-align:center;line-height:1.5">前端自愈<br/>遥测与截图</span>
 </a>
 
-<a href="https://github.com/webkubor/lite-browser" style="display:flex;flex-direction:column;align-items:center;gap:7px;padding:14px 8px;border:1px solid var(--vp-c-divider);border-radius:12px;text-decoration:none;color:inherit">
-<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/lite-browser/logo.svg" alt="lite-browser" height="38" />
-<span style="font-size:12.5px;font-weight:600">lite-browser</span>
-<span style="font-size:10.5px;opacity:.7;text-align:center;line-height:1.5">可自托管<br/>Agent 浏览器</span>
-</a>
-
 <a href="https://github.com/museav-ai/museav-cli" style="display:flex;flex-direction:column;align-items:center;gap:7px;padding:14px 8px;border:1px solid var(--vp-c-divider);border-radius:12px;text-decoration:none;color:inherit">
 <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/museav-cli/mark-v3.svg" alt="museav-cli" height="38" />
 <span style="font-size:12.5px;font-weight:600">museav-cli</span>
@@ -352,7 +346,6 @@ DSH 的口号是 *Everything is a Plugin*，所以**先装「能装插件的插�
 
 | 你遇到 | 工具 | 解决什么 | 怎么装 |
 |---|---|---|---|
-| 想给 Agent 一个单独的浏览器 | [**lite-browser**](https://github.com/webkubor/lite-browser) | 跟你自己的浏览器分开，Agent 用它看网页、收测试邮件 | [官网下载](https://webkubor.github.io/lite-browser/)（预览版） |
 | 想在 Mac 本地跑视觉模型 | [**mlx-vlm-kit**](https://github.com/webkubor/mlx-vlm-kit) | Apple Silicon 本地视觉语言模型 | `pipx install git+https://github.com/webkubor/mlx-vlm-kit.git` |
 | 想让 Agent 看得到你的素材库 | [**dsh-museav-assets**](https://github.com/museav-ai/dsh-museav-assets) | DSH 里多一个「资产」tab，素材直接复制直链 | DSH 插件 |
 | 想给终端 Agent 换配色 | [**DSH Bloom**](https://github.com/webkubor/dsh-bloom-theme) | 终端 Agent 的配色主题 | DSH 里装：`dsh plugin --profile web add dsh-bloom-theme` |
@@ -373,8 +366,7 @@ DSH 的口号是 *Everything is a Plugin*，所以**先装「能装插件的插�
 |---|---|
 | dsh-env-inspector | 仓库已下线 → 改用 [path-guard](https://github.com/webkubor/path-guard) |
 | ui-craft / pr-contributor-skill / release-sync-skill | 已并进 [dev-skills](https://github.com/webkubor/dev-skills) |
-| [VoxFlow](https://github.com/xianling-music/voxflow) | 仓库已归档，还能看，不再更新 |
-| facet / meridian / device-passport / suno-publisher / decision-flow | 公开仓库已下线 |
+| VoxFlow / lite-browser / facet / meridian / device-passport / suno-publisher / decision-flow | 公开仓库已下线 |
 
 ---
 

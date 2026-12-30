@@ -71,7 +71,7 @@
 - 整理和清理: [死代码清理](/docs/tools/deadcode-reaper-skill.md)、[本机 skill 清单](/docs/tools/skillhub.md)
 - 省钱和看用量: [套餐比价](/docs/tools/awesome-coding-plan.md)、[Claude 用量状态栏](/docs/tools/claude-usage-statusline.md)、[DSH 模型管理](/docs/tools/dsh-llm-hub.md)、[Agent 用量称重](/docs/tools/harnessweight.md)、[上下文精简 fovea](/docs/tools/fovea.md)
 - 密钥和装软件: [密钥库 kyvault](/docs/tools/kyvault.md)、[PATH 诊断](/docs/tools/path-guard.md)、[命令行工具目录](/docs/tools/supercli.md)
-- 给 Agent 添帮手: [Agent 浏览器](/docs/tools/lite-browser.md)、[本地视觉模型](/docs/tools/mlx-vlm-kit.md)、[DSH 素材库](/docs/tools/dsh-museav-assets.md)、[DSH 主题](/docs/tools/dsh-bloom-theme.md)
+- 给 Agent 添帮手: [本地视觉模型](/docs/tools/mlx-vlm-kit.md)、[DSH 素材库](/docs/tools/dsh-museav-assets.md)、[DSH 主题](/docs/tools/dsh-bloom-theme.md)
 - 站长的网站: [个人工具总站](/docs/tools/webkubor.md)、[小白看板](/docs/tools/xiaobai-kanban.md)
 
 ## 🆕 最近更新
