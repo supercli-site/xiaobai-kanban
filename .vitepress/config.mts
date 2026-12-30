@@ -305,7 +305,7 @@ export default defineConfig({
 
     footer: {
       message:
-        '以 MIT 协议开源 · 让每个人都能便宜甚至免费用上 AI · <a href="/docs/about">关于我们</a>',
+        '以 MIT 协议开源 · 让每个人都能便宜甚至免费用上 AI · <a href="/docs/about">关于我们</a> · <a href="https://webkubor.online/feedback?project=xiaobai-kanban" target="_blank" rel="noopener noreferrer">问题反馈</a>',
       copyright: '小白看板 · xiaobai.supercli.site'
     },
 
