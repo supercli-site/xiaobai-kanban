@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { labelTableCells } from './theme/table-labels'
 
 /**
  * 小白看板 —— 双入口文档站。
@@ -42,6 +43,8 @@ export default defineConfig({
   // INDEX.md 的源文件）。改名是唯一干净的解法：VitePress 的 rewrites 试过，
   // 会触发「Cannot find module .temp/catalog.md.js」的内部解析错误。
 
+  markdown: { config: (md) => md.use(labelTableCells) },
+
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg', media: '(prefers-color-scheme: light)' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon-dark.svg', media: '(prefers-color-scheme: dark)' }],
@@ -76,37 +79,36 @@ export default defineConfig({
     lastUpdated: { text: '最后更新于' },
 
     nav: [
-      { text: '🏠 首页', link: '/' },
-      { text: '👤 小白入口', link: '/README' },
+      { text: '首页', link: '/' },
+      { text: '小白入口', link: '/README' },
       {
-        text: '📚 教程',
+        text: '教程',
         items: [
-          { text: '🧭 新手入口', link: '/docs/what-is-agent' },
-          { text: '🚀 快速上手', link: '/docs/about-cli' },
-          { text: '🛠️ 进阶技能', link: '/docs/from-zero-to-shipped' },
-          { text: '🎵 vibe coding 主线', link: '/docs/vibe-coding-path' },
-          { text: '🧪 真事里学', link: '/docs/practice-what-is-done' },
-          { text: '💰 省钱与配置', link: '/docs/magpie' },
-          { text: '📑 全部目录', link: '/catalog' }
+          { text: '新手入口', link: '/docs/what-is-agent' },
+          { text: '快速上手', link: '/docs/about-cli' },
+          { text: '进阶技能', link: '/docs/from-zero-to-shipped' },
+          { text: 'vibe coding 主线', link: '/docs/vibe-coding-path' },
+          { text: '真事里学', link: '/docs/practice-what-is-done' },
+          { text: '省钱与配置', link: '/docs/magpie' },
+          { text: '全部目录', link: '/catalog' }
         ]
       },
-      { text: '🧩 Skills', link: '/docs/skills' },
-      { text: '🧰 工具箱', link: '/docs/tools/index' },
-      { text: '🆕 最近更新', link: '/docs/updates' },
+      { text: 'Skills', link: '/docs/skills' },
+      { text: '工具箱', link: '/docs/tools/index' },
+      { text: '最近更新', link: '/docs/updates' },
       {
-        text: '💬 关于',
+        text: '关于',
         items: [
           { text: '关于我们', link: '/docs/about' },
-          { text: '站长的想法', link: '/docs/owner-notes' },
-          { text: '博客', link: 'https://webkubor.online/articles' }
+          { text: '站长的想法', link: '/docs/owner-notes' }
         ]
       }
     ],
 
     sidebar: [
-      { text: '🆕 最近更新', link: '/docs/updates' },
+      { text: '最近更新', link: '/docs/updates' },
       {
-        text: '🧭 新手入口（从这里开始）',
+        text: '新手入口（从这里开始）',
         collapsed: false,
         items: [
           { text: '01 · Agent 是什么？', link: '/docs/what-is-agent' },
@@ -117,7 +119,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🚀 快速上手（装工具 + 学流程）',
+        text: '快速上手（装工具 + 学流程）',
         collapsed: false,
         items: [
           { text: '06 · 认识 CLI：AI 的手脚', link: '/docs/about-cli' },
@@ -125,7 +127,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🛠️ 进阶技能',
+        text: '进阶技能',
         collapsed: false,
         items: [
           { text: '11 · 从零到上线：完整心智链', link: '/docs/from-zero-to-shipped' },
@@ -134,10 +136,10 @@ export default defineConfig({
         ]
       },
       {
-        text: '🎵 vibe coding 主线（会用 AI 写代码的看这条）',
+        text: 'vibe coding 主线（会用 AI 写代码的看这条）',
         collapsed: false,
         items: [
-          { text: '🗺️ 主线地图', link: '/docs/vibe-coding-path' },
+          { text: '主线地图', link: '/docs/vibe-coding-path' },
           { text: 'V1 · 什么是 vibe coding', link: '/docs/vibe-coding-what' },
           { text: 'V2 · 一轮该做多小', link: '/docs/vibe-coding-loop' },
           { text: 'V3 · 怎么验收与纠偏 ⭐', link: '/docs/vibe-coding-review' },
@@ -145,7 +147,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🧪 真事里学（实战短文）',
+        text: '真事里学（实战短文）',
         collapsed: false,
         items: [
           { text: 'P1 · 什么算做完', link: '/docs/practice-what-is-done' },
@@ -155,15 +157,15 @@ export default defineConfig({
         ]
       },
       {
-        text: '💰 省钱与配置（不想花钱的看这条）',
+        text: '省钱与配置（不想花钱的看这条）',
         collapsed: false,
         items: [
-          { text: '🔌 装上 magpie：先用免费模型', link: '/docs/magpie' }
+          { text: '装上 magpie：先用免费模型', link: '/docs/magpie' }
         ]
       },
       // Skills 和工具箱共用一套用途分类名，规则见 CONTRIBUTING.md「按用途归类」。
       {
-        text: '🧩 Skills（给 Agent 加本事）',
+        text: 'Skills（给 Agent 加本事）',
         collapsed: false,
         items: [
           { text: '全部 Skills', link: '/docs/skills' },
@@ -176,7 +178,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🧰 工具箱（按用途找）',
+        text: '工具箱（按用途找）',
         collapsed: false,
         items: [
           { text: '工具总目录', link: '/docs/tools/index' },
@@ -277,7 +279,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '💬 关于',
+        text: '关于',
         collapsed: false,
         items: [
           { text: '我们是谁、靠什么活着', link: '/docs/about' },
@@ -286,7 +288,7 @@ export default defineConfig({
         ]
       },
       {
-        text: '🤖 给 Agent',
+        text: '给 Agent',
         collapsed: false,
         items: [
           { text: 'AGENTS.md 操作手册', link: '/AGENTS' },
@@ -295,7 +297,7 @@ export default defineConfig({
       }
     ],
 
-    socialLinks: [{ icon: 'github', link: 'https://github.com/webkubor' }],
+    // 站长的主页、博客、GitHub 由主题渲染（图标 + 文字），见 theme/index.ts 的 OwnerLinks。
 
     // 仓库在 GitHub，每页给一个「在 GitHub 编辑」入口
     editLink: {
@@ -305,11 +307,25 @@ export default defineConfig({
 
     footer: {
       message:
-        '以 MIT 协议开源 · 让每个人都能便宜甚至免费用上 AI · <a href="/docs/about">关于我们</a> · <a href="https://webkubor.online/feedback?project=xiaobai-kanban" target="_blank" rel="noopener noreferrer">问题反馈</a>',
+        '<span class="xb-owner xb-footer-owner"><a class="xb-owner__link" data-icon="home" href="https://webkubor.online/" target="_blank" rel="noopener noreferrer">个人主页</a><a class="xb-owner__link" data-icon="book" href="https://webkubor.online/articles" target="_blank" rel="noopener noreferrer">博客</a><a class="xb-owner__link" data-icon="github" href="https://github.com/webkubor" target="_blank" rel="noopener noreferrer">GitHub</a></span>以 MIT 协议开源 · 让每个人都能便宜甚至免费用上 AI · <a href="/docs/about">关于我们</a> · <a href="https://webkubor.online/feedback?project=xiaobai-kanban" target="_blank" rel="noopener noreferrer">问题反馈</a>',
       copyright: '小白看板 · xiaobai.supercli.site'
     },
 
-    search: { provider: 'local' },
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
+          modal: {
+            noResultsText: '没有找到',
+            resetButtonTitle: '清空',
+            backButtonTitle: '关闭搜索',
+            displayDetails: '显示详情',
+            footer: { selectText: '打开', navigateText: '切换', closeText: '关闭' }
+          }
+        }
+      }
+    },
 
     // Agent 想拿原文时，页脚给一条稳定的机器可读入口
     docFooterText: undefined

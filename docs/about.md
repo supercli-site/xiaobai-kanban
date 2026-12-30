@@ -2,6 +2,13 @@
 
 > **我们只做一件事：让普通人不花钱、少踩坑地用上 AI，并且在 AI 时代跑完属于自己的那一圈闭环。**
 
+<div class="xb-owner xb-owner--about">
+  <p class="xb-owner__title">站长 webkubor</p>
+  <a class="xb-owner__link no-icon" data-icon="home" href="https://webkubor.online/" target="_blank" rel="noopener noreferrer"><span class="xb-owner__text">个人主页<small>所有项目的入口</small></span></a>
+  <a class="xb-owner__link no-icon" data-icon="book" href="https://webkubor.online/articles" target="_blank" rel="noopener noreferrer"><span class="xb-owner__text">博客<small>开发经验和项目复盘</small></span></a>
+  <a class="xb-owner__link no-icon" data-icon="github" href="https://github.com/webkubor" target="_blank" rel="noopener noreferrer"><span class="xb-owner__text">GitHub<small>开源项目的代码</small></span></a>
+</div>
+
 ---
 
 ## 为什么会有这个站
