@@ -281,7 +281,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: '我们是谁、靠什么活着', link: '/docs/about' },
-          { text: '卡住了？加客服（答疑免费）', link: '/docs/about#卡住了-直接问' },
+          { text: '卡住了？公众号留言（答疑免费）', link: '/docs/about#卡住了-直接问' },
           { text: '站长的想法', link: '/docs/owner-notes' }
         ]
       },

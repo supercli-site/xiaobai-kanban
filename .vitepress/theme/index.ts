@@ -3,7 +3,7 @@
  *
  * 在默认主题之上做三件事：
  *   1. 换掉视觉：品牌色、字体、卡片、表格（见 custom.css）
- *   2. 全站挂一个客服悬浮入口，让读者在任何教程页都能找到帮助
+ *   2. 全站挂一个公众号悬浮入口，让读者在任何教程页都能找到帮助
  *   3. 在首页使用项目已有的橙色品牌横幅，保持视觉一致
  */
 import { trackPageView } from './analytics'
@@ -12,7 +12,7 @@ import { h, ref, onMounted, onUnmounted } from 'vue'
 import type { Theme } from 'vitepress'
 import './custom.css'
 
-const QR = 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp'
+const QR = 'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/sumengcheng-mp-qr.jpg'
 const BANNER =
   'https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/blog/projects/xiaobai-kanban-banner/banner.webp'
 
@@ -36,7 +36,7 @@ const HeroBanner = {
 }
 
 /**
- * 悬浮客服。默认收起，点一下展开二维码面板。
+ * 悬浮的公众号入口。默认收起，点一下展开二维码面板。
  * 收起态只占右下角一个小胶囊，不挡正文；移动端宽度收窄。
  */
 const SupportFab = {
@@ -53,22 +53,25 @@ const SupportFab = {
     return () =>
       h('div', { class: ['xb-fab', open.value ? 'is-open' : ''] }, [
         open.value
-          ? h('div', { class: 'xb-fab__panel', role: 'dialog', 'aria-label': '加客服' }, [
+          ? h('div', { class: 'xb-fab__panel', role: 'dialog', 'aria-label': '关注公众号「苏梦城」' }, [
               h('button', { class: 'xb-fab__close', 'aria-label': '关闭', onClick: close }, '×'),
-              h('img', { src: QR, alt: '客服二维码', class: 'xb-fab__qr', loading: 'lazy' }),
-              h('p', { class: 'xb-fab__title' }, '扫码加客服'),
-              h('p', { class: 'xb-fab__desc' }, '出图、DSH、本地网关或安装卡住？带着目标和截图来问。'),
-              h('p', { class: 'xb-fab__hint' }, '备注：小白看板 + 用途 + 具体问题；基础答疑免费')
+              h('img', { src: QR, alt: '公众号「苏梦城」二维码：扫码关注后留言', class: 'xb-fab__qr', loading: 'lazy' }),
+              h('p', { class: 'xb-fab__title' }, '关注公众号「苏梦城」'),
+              h('p', { class: 'xb-fab__desc' }, '卡住了就在公众号里留言，说清你想做什么、卡在哪一步。'),
+              h('p', { class: 'xb-fab__hint' }, [
+                '基础答疑免费。网站本身的问题，去',
+                h('a', { href: 'https://webkubor.online/feedback?project=xiaobai-kanban', target: '_blank', rel: 'noopener noreferrer' }, '问题反馈')
+              ])
             ])
           : null,
         h(
           'button',
           {
             class: 'xb-fab__btn',
-            'aria-label': '加客服答疑',
+            'aria-label': '卡住了，关注公众号留言',
             onClick: () => (open.value = !open.value)
           },
-          [h('span', { class: 'xb-fab__dot' }), h('span', null, '卡住了？问客服')]
+          [h('span', { class: 'xb-fab__dot' }), h('span', null, '卡住了？来留言')]
         )
       ])
   }

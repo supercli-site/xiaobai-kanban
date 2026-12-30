@@ -623,7 +623,7 @@ html.dark .VPFeature {
   transform: translateY(-1px);
 }
 
-/* 转化区：客服 + 服务 */
+/* 转化区：公众号 + 服务 */
 .xb-cta {
   display: grid;
   grid-template-columns: 208px 1fr;
@@ -727,7 +727,7 @@ html.dark .VPFeature {
   color: var(--vp-c-text-2);
 }
 
-/* ================= 悬浮客服 ================= */
+/* ================= 悬浮公众号入口 ================= */
 .xb-fab {
   position: fixed;
   right: 24px;
@@ -843,6 +843,11 @@ html.dark .VPFeature {
   font-size: 11.5px;
   line-height: 1.55;
   color: var(--vp-c-text-3);
+}
+
+.xb-fab__hint a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
 }
 
 /* ================= 响应式 ================= */

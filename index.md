@@ -57,7 +57,7 @@ features:
     linkText: 打开博客
   - icon: 💬
     title: 卡住了能问人
-    details: 出图、DSH 插件和本地网关选不出来？带上目标、步骤和截图扫码咨询。基础答疑免费。
+    details: 出图、DSH 插件和本地网关选不出来？关注公众号「苏梦城」留言，说清目标和卡在哪一步。基础答疑免费。
     link: /docs/about
     linkText: 怎么找到我们
   - icon: 🤖
@@ -90,7 +90,7 @@ features:
   <p class="xb-mission__title">让每个小白从<em>便宜、免费的 AI 教程</em>起步，完成自己的作品闭环。</p>
   <p class="xb-mission__body">
     我们从「Agent 是什么」讲起，带你走过想法、需求、制作、验收和发布。
-    教程与开源工具可以直接使用；遇到具体卡点，可以带着步骤和截图来问。
+    教程与开源工具可以直接使用；遇到具体卡点，可以来公众号「苏梦城」留言。
   </p>
   <a class="xb-mission__link" href="/docs/about">了解我们与服务方式 →</a>
 </div>
@@ -113,24 +113,24 @@ features:
 
 | 你现在想做的事 | 从这里开始 | 需要人帮忙时 |
 |---|---|---|
-| 做封面、配图，第一次用 AI 出图 | [MUSE 第一次出图手册](https://docs.museav.top/start/first-image) → [MUSE AV 网页出图](https://museav.top)；想让 Agent 从终端出图，再看 [museav-cli](/docs/tools/museav-cli) | [带上用途和示例图咨询](/docs/about#卡住了-直接问) |
-| 给 DeepSeek Harness（DSH）选插件 | [DSH 模型管理](/docs/tools/dsh-llm-hub)、[DSH 素材库](/docs/tools/dsh-museav-assets)、[DSH 主题](/docs/tools/dsh-bloom-theme)；按自己的卡点选 | [带上环境与报错咨询](/docs/about#卡住了-直接问) |
-| 想用本地网关统一配置模型 | [先看 magpie 上手教程](/docs/magpie) | [带上目前用的 Agent 和模型咨询](/docs/about#卡住了-直接问) |
-| 不知道该装哪个命令行工具 | [SuperCLI 工具目录](https://supercli.site) → 按用途搜 CLI；装完再回来看 [CLI 认知](/docs/about-cli) | [说下你要做的事，我们帮你找命令](/docs/about#卡住了-直接问) |
-| 想看经验、复盘和更多项目 | [阅读 webkubor 博客](https://webkubor.online/articles) → [按问题查开源项目](/docs/tools/index) | [遇到具体问题再联系我们](/docs/about#卡住了-直接问) |
+| 做封面、配图，第一次用 AI 出图 | [MUSE 第一次出图手册](https://docs.museav.top/start/first-image) → [MUSE AV 网页出图](https://museav.top)；想让 Agent 从终端出图，再看 [museav-cli](/docs/tools/museav-cli) | [留言说清用途，附示例图](/docs/about#卡住了-直接问) |
+| 给 DeepSeek Harness（DSH）选插件 | [DSH 模型管理](/docs/tools/dsh-llm-hub)、[DSH 素材库](/docs/tools/dsh-museav-assets)、[DSH 主题](/docs/tools/dsh-bloom-theme)；按自己的卡点选 | [留言说清环境和报错](/docs/about#卡住了-直接问) |
+| 想用本地网关统一配置模型 | [先看 magpie 上手教程](/docs/magpie) | [留言说清用的 Agent 和模型](/docs/about#卡住了-直接问) |
+| 不知道该装哪个命令行工具 | [SuperCLI 工具目录](https://supercli.site) → 按用途搜 CLI；装完再回来看 [CLI 认知](/docs/about-cli) | [留言说下你要做的事](/docs/about#卡住了-直接问) |
+| 想看经验、复盘和更多项目 | [阅读 webkubor 博客](https://webkubor.online/articles) → [按问题查开源项目](/docs/tools/index) | [遇到具体问题再留言](/docs/about#卡住了-直接问) |
 
-> 💡 这里推荐的是可直接阅读的教程、公开仓库和现有产品。先照教程试；需要结合你的环境判断时，再扫码找人。持续陪跑或定制服务会先沟通范围与费用。
+> 💡 这里推荐的是可直接阅读的教程、公开仓库和现有产品。先照教程试；需要结合你的环境判断时，再来公众号留言。持续陪跑或定制服务会先沟通范围与费用。
 
 <div class="xb-cta">
-  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="小白看板客服二维码：扫码咨询具体问题" />
+  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/sumengcheng-mp-qr.jpg" alt="公众号「苏梦城」二维码：扫码关注后留言" />
   <div>
-    <p class="xb-cta__title">选不出来？带着目标来问</p>
-    <p class="xb-cta__desc">扫码加客服，备注「小白看板 + 出图 / DSH / 本地网关 + 你想解决的问题」。先说目标和当前环境，我们才好推荐合适的入口。</p>
-    <p class="xb-cta__note">基础答疑免费；教程与开源工具无需加好友即可使用。需要持续陪跑时先确认服务范围与费用。</p>
+    <p class="xb-cta__title">选不出来？关注公众号「苏梦城」留言</p>
+    <p class="xb-cta__desc">扫码关注后，在公众号里留言：想做什么（出图、DSH、本地网关还是别的）、现在用什么工具、卡在哪一步。说清楚了，我们才好推荐合适的入口。</p>
+    <p class="xb-cta__note">基础答疑免费；教程与开源工具不关注也能用。需要持续陪跑时先确认服务范围与费用。</p>
   </div>
 </div>
 
-> 💡 **为什么在这里放客服？** 出图要选网页还是 CLI、DSH 要装哪个插件、本地网关怎么接 Agent，都取决于你正在做的事和已有环境。把目标与卡点说清楚，比盲装一排工具更省事。
+> 💡 **为什么在这里放公众号？** 出图要选网页还是 CLI、DSH 要装哪个插件、本地网关怎么接 Agent，都取决于你正在做的事和已有环境。把目标与卡点说清楚，比盲装一排工具更省事。
 
 ## 🧰 工具箱（按用途找）
 
@@ -197,15 +197,15 @@ AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 智谱有长期
 
 ## 卡住了？别自己硬扛
 
-代理、开关、额度、版本差异都可能让安装步骤卡住。如果自助排查后仍没解决，带上操作步骤和报错截图联系我们，更方便一起找原因。
+代理、开关、额度、版本差异都可能让安装步骤卡住。如果自助排查后仍没解决，来公众号留言，写清操作步骤，附上报错截图，更方便一起找原因。
 
 <div class="xb-cta">
-  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="客服二维码：扫码加客服答疑" />
+  <img class="xb-cta__qr" src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/sumengcheng-mp-qr.jpg" alt="公众号「苏梦城」二维码：扫码关注后留言" />
   <div>
-    <p class="xb-cta__title">扫码加客服 <span class="xb-badge">答疑免费</span></p>
-    <p class="xb-cta__desc">加好友请注明「来自小白看板」+ 你卡在哪一步，我们好直接看问题。</p>
+    <p class="xb-cta__title">扫码关注公众号「苏梦城」 <span class="xb-badge">答疑免费</span></p>
+    <p class="xb-cta__desc">关注后在公众号里留言，说清你卡在哪一步。网站本身的问题，去<a href="https://webkubor.online/feedback?project=xiaobai-kanban" target="_blank" rel="noopener noreferrer">问题反馈</a>。</p>
     <ul class="xb-cta__list">
-      <li>报错看不懂 —— 截图发来，帮你看是哪一环断了</li>
+      <li>报错看不懂 —— 留言时附上截图，帮你看是哪一环断了</li>
       <li>不知道装哪个模型、要不要花钱 —— 按你的用途给建议</li>
       <li>想让人陪着做完第一个项目 —— 说下目标，我们评估能不能接</li>
     </ul>
@@ -213,7 +213,7 @@ AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 智谱有长期
   </div>
 </div>
 
-> 💡 为什么把客服放在首页：装工具和第一次跑通，天然会卡在环境和额度上，
+> 💡 为什么把公众号放在首页：装工具和第一次跑通，天然会卡在环境和额度上，
 > 而**文字永远描述不清你屏幕上那行红字**。把入口藏起来，只会让你多试错两小时。
 
 ## 给 Agent 的一句话指引

@@ -217,12 +217,12 @@ magpie 从官网 <https://usemagpie.ai> 下载。先打开看看，能打开、�
 
 ## 🆘 卡住了？
 
-**遇到问题，先找这里：**
+**自己试过还没好，来这里留言（答疑免费）：**
 
 <div align="center">
-<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/support-qr.webp" alt="客服二维码" width="180" />
+<img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/xiaobai-kanban/sumengcheng-mp-qr.jpg" alt="公众号「苏梦城」二维码：扫码关注后留言" width="180" />
 
-**扫码加客服，有问题直接问**
+**扫码关注公众号「苏梦城」，留言说清卡在哪一步**
 </div>
 
 > 💡 **为什么要加这个？**
@@ -236,10 +236,10 @@ magpie 从官网 <https://usemagpie.ai> 下载。先打开看看，能打开、�
 > - **免费额度用完了** → 不知道该加哪个供应商
 >
 > 这些问题**看文字容易反复试错**，有人看一眼截图就能定位。
-> 所以我们把客服放在这里——**卡住了就问，比自己瞎试快。**
+> 留言时附上截图，更容易看出是哪一环断了。
 >
 > 另外，关于**「哪些模型免费、免费额度多少」**这类信息会变，
-> 客服那边给的答案比文档更及时。
+> 以各家官网当天写的为准。
 
 ---
 
