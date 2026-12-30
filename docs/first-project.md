@@ -14,7 +14,7 @@
 
 ### 第 1 步：打开你的 Agent
 
-打开你下载的 Agent 软件（不管是 Hermes、Claude Code、OpenCLAW 还是 Codex），确保它正在运行。
+打开你下载的 Agent 软件（不管是 WorkBuddy、Claude Code、Codex 还是别的），确保它正在运行。
 
 > 🤔 不确定自己是什么 Agent？直接对它说「你是什么 Agent？」它会告诉你。
 

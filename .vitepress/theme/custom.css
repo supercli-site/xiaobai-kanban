@@ -894,3 +894,10 @@ html.dark .VPFeature {
     display: none;
   }
 }
+
+/* 「直接复制给 Agent」的整段话：手机上自动换行，不用左右拖。 */
+.vp-doc div[class*='language-text'] pre code {
+  width: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

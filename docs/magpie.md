@@ -1,11 +1,13 @@
-# 🔌 装上 magpie：让 AI 编程不花钱
+# 🔌 装上 magpie：先用免费模型，再决定花不花钱
 
-> **这篇解决一个很现实的问题：AI 编程要花钱吗？**
+> **AI 编程一定要先订阅吗？** 不一定。
 >
-> 答案是：**不用。** 国内一线模型都有免费额度，配合 magpie 这个本地网关，
-> 你可以**一分钱不花**，就让 Claude Code、Codex 这些 Agent 用上 MiniMax、DeepSeek、GLM、Kimi。
+> 智谱有几款**长期免费**的模型，配合 magpie 这个本地网关，就能让 Claude Code、Codex 这些 Agent 用上。
+> DeepSeek、MiniMax、Kimi 也能接，不过大多要先充值。
 >
 > 这一篇是**动手篇**，跟着做就行。全程大约 15 分钟。
+>
+> <small>免费和价格的说法，2026-12-30 按各家官网核对过。这类信息常变，注册前再看一眼官网。</small>
 
 ---
 
@@ -15,14 +17,14 @@
 
 > **magpie 是你电脑上的「模型中转站」。** 它自己不是一个 AI，
 > 但它能让**你已有的所有 Agent**（Claude Code、Codex、Cursor……）
-> 共用同一套模型配置，**并且免费模型也能用上。**
+> 共用同一套模型配置，免费的、付费的模型都能接进来。
 
 打个比方：
 
 ```
 没有 magpie：  Agent A → Claude（要订阅）   Agent B → Codex（要订阅）
 有 magpie：     Agent A ─┐
-               Agent B ─┼→ magpie（本地网关）→ MiniMax / DeepSeek / GLM（免费额度）
+               Agent B ─┼→ magpie（本地网关）→ GLM（有免费模型）/ DeepSeek / MiniMax / Kimi
                Agent C ─┘
 ```
 
@@ -30,14 +32,14 @@
 
 | | 痛点 | magpie 怎么解决 |
 |---|---|---|
-| 💸 | Claude Code、Codex 都要订阅，月费不便宜 | 换成免费模型的免费额度 |
+| 💸 | Claude Code、Codex 都要订阅，最便宜的也要约 20 美元一个月 | 先接免费模型试，合适再花钱 |
 | 🔁 | 每个 Agent 都要单独配一遍模型 | 配一次，所有 Agent 通用 |
 | 🔑 | API Key 到处复制粘贴，容易泄露 | Key 只存在 magpie 一处 |
-| 🛡️ | 请求直接发厂商，敏感信息裸奔 | 内置**本地脱敏**，请求先过网关 |
+| 🛡️ | 请求直接发厂商，敏感信息裸奔 | 内置**本地脱敏**（默认关着，要自己打开） |
 
 > 💡 **一句话判断你要不要装**：
 > 你已经在用 AI 写代码，而且**不想花钱**——那就装。
-> 你只用官方订阅、图省事——**其实用不上**，README 官方也是这么建议的。
+> 你只用官方订阅、图省事——**其实用不上**，magpie 官方也是这么说的。
 
 ---
 
@@ -46,9 +48,9 @@
 我们分三个阶段走完：
 
 ```
-阶段一  准备工作    网络代理 + 装 Agent        ← 先让 Agent 能跑起来
+阶段一  准备工作    确认网络 + 装 Agent        ← 先让 Agent 能跑起来
 阶段二  装 magpie   一句话让 Agent 帮你装        ← 核心
-阶段三  配置使用    隐私脱敏 → 挂 Agent → 挂模型  ← 开始白嫖
+阶段三  配置使用    隐私脱敏 → 挂 Agent → 挂模型  ← 开始用起来
 ```
 
 > 💡 **小白提示**：三个阶段是**有依赖的**，别跳。
@@ -58,20 +60,17 @@
 
 ## 阶段一：准备工作
 
-### 步骤 1：先让电脑能访问 GitHub（翻墙）
+### 步骤 1：先确认网络下载得动
 
-magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
+magpie 从官网 <https://usemagpie.ai> 下载。先打开看看，能打开、能下载，直接跳到步骤 2。
 
-**下载 FlClash**（一个免费开源的代理工具）：
-👉 <https://github.com/chen08209/FlClash>
-
-> 💡 装好之后记得**保持它运行**。后面下载 magpie 需要它。
+下载很慢或者打不开，多半是网络问题。可以换个网络再试，或者让 Agent 帮你看卡在哪一步。
 
 ### 步骤 2：装一个 Agent
 
 没有 Agent 的话，先装一个。这里用 **WorkBuddy** 举例：
 
-👉 <https://www.workbuddy.cn>
+👉 <https://www.workbuddy.cn>（腾讯出的，有免费版，每月额度有限）
 
 > 💡 **其实装哪个都行**——Claude Code、Codex、Cursor、OpenCode 都行，
 > magpie 支持主流的十几种。装你顺手的。
@@ -85,7 +84,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 在 WorkBuddy 的对话框里发送：
 
 ```
-安装magpie：https://github.com/yetone/magpie
+帮我安装 magpie，官网是 https://usemagpie.ai ，按官网的方法装，装完打开给我看。
 ```
 
 > ✅ **就这一句话，剩下的它自己干。**
@@ -96,7 +95,9 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 装完后确认一下：
 
 - 桌面或程序坞里出现了 magpie 的图标
-- 或者终端里输入 `magpie --version` 有版本号输出
+- 或者让 Agent 告诉你装的是哪个版本
+
+> 想自己动手：去 [官网下载页](https://usemagpie.ai/#get) 选你的系统，像装普通软件一样装。
 
 ---
 
@@ -111,7 +112,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 > 因为一旦你把 API Key 填进去，请求就会开始往外发。
 > 先开脱敏，等于**先把门锁好再让人进来**。
 
-**路径**：设置 → **脱敏**
+**路径**：设置 → **隐私与安全** → **脱敏**（默认是关的）
 
 打开这几个开关：
 
@@ -155,21 +156,20 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 
 ![magpie 添加供应商：选择要添加的供应商](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/add-zh-light.webp)
 
-**支持的主流供应商**（部分）：
+**常用的几家**（免费情况核对于 2026-12-30）：
 
 | 供应商 | 说明 |
 |---|---|
-| **MiniMax** | 国产一线，中文强，**有免费额度** |
-| **DeepSeek** | 性价比之王，**新用户有赠送额度** |
-| **Kimi** | 月之暗面，长文本强 |
-| **Zhipu GLM** | 智谱，**Coding Plan 有免费档** |
-| **StepFun / Qwen** | 阶跃星辰 / 阿里通义 |
-| **Anthropic / OpenAI / Gemini** | 海外官方（有订阅或按量付费） |
+| **智谱 GLM** | **有长期免费的模型**，比如 GLM-4.7-Flash（[官方价格页](https://docs.bigmodel.cn/cn/guide/start/pricing)）。更新的 GLM-5.3-Flash 收费，别选错；Coding Plan 是付费套餐，没有长期免费档 |
+| **DeepSeek** | 按量付费（[官方价格页](https://api-docs.deepseek.com/zh-cn/quick_start/pricing)），没查到注册就送的说明 |
+| **MiniMax** | 按量充值，或买 M Plan 套餐（[官方说明](https://platform.minimaxi.com/docs/guides/quickstart-preparation)），没查到免费额度 |
+| **Kimi** | 首次充值后可以领 15 元代金券（[官方活动](https://platform.kimi.com/docs/pricing/promotion)），不是注册就送 |
+| **Claude / ChatGPT / Gemini** | 已经有订阅的，直接登录就能用 |
 
 > 💡 **怎么选？**
-> - 想要**完全免费** → 优先看 MiniMax、DeepSeek、GLM
-> - 想要**写代码最强** → GLM Coding、MiniMax
-> - **新手别纠结** → 选一个免费的就够用了，不够再加第二个
+> - 想**先不花钱** → 智谱的免费模型，名字一定要选对
+> - 免费的不够用了 → 去 [TokenPlan](https://plan.supercli.site) 比一下各家套餐
+> - **新手别纠结** → 先接一个跑通，不够再加第二个
 
 注册流程：
 
@@ -183,26 +183,22 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 
 ---
 
-## 💰 然后：看你的账单（这才是重点）
+## 💰 然后：盯一眼用量
 
-装完之后，去 magpie 的**用量页面**看看实际花了多少。
+装完之后，隔几天去 magpie 的**用量页面**看看：用的是哪个模型、花了多少、还剩多少。
 
-![magpie 用量页面：Free plan 额度充足](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/magpie-free-plan.webp)
+为什么要看？按量付费不容易察觉。下面是一个真实的 DeepSeek 账号：**一个月花了 ¥477，累计已经花了 ¥2162**。
 
-**看到没？`Free plan` —— 一分钱没花。**
+![DeepSeek 用量页：上月消费 ¥477.05，累计消费 ¥2162.10](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/usage-deepseek.webp)
 
-对比一下**不用 magpie、纯自费**的情况：
+| 你的情况 | 怎么付更划算 |
+|---|---|
+| 偶尔用一下 | 先用免费模型，不够再按量充一点 |
+| 每天都用 | 买固定月费的套餐，花多少心里有数 |
+| 说不准 | 先充最小的一档，看一周用量再定 |
 
-![自费 MiniMax 用量：一个月花了 ¥1756](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/usage-minimax.webp)
-
-![自费 DeepSeek 用量：一个月花了 ¥2162](https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/magpie/usage-deepseek.webp)
-
-> 💸 **一个月 ¥1756、¥2162……** 这就是纯按量付费的代价。
->
-> 而同样的模型，**走 magpie 的免费额度，这两笔支出可以是 0。**
->
-> 这不是「省钱技巧」，这是**用错了模型**。
-> 国内一线模型现在的能力已经足够写代码了，没必要为海外订阅付费。
+> 免费模型一般能力弱一些、高峰期会慢。简单的活交给它，难的再用付费的。
+> 👉 [手里好几个 Agent，活怎么分才不浪费额度](./practice-split-work.md)
 
 ---
 
@@ -210,8 +206,8 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 
 | 问题 | 答案 |
 |---|---|
-| **必须翻墙吗？** | 下载 GitHub 上的需要。magpie 本身装好后可以正常用国内模型 |
-| **必须买 Claude 订阅吗？** | **不用。** 有免费额度就够了 |
+| **国内能用吗？** | 能。装好后接国内模型就行 |
+| **必须买 Claude 订阅吗？** | **不用。** 先接智谱的免费模型试 |
 | **一定要开脱敏吗？** | 强烈建议。API Key 裸奔给厂商不是好习惯 |
 | **会影响我原来的 Agent 吗？** | 不会。magpie 原子化改配置，保留注释和格式，可一键关掉还原 |
 | **能同时用多个模型吗？** | 能。这就是 magpie 的本意——配额满了还能自动切下一个 |
@@ -234,7 +230,7 @@ magpie 的下载地址在 GitHub 上，国内直连会很慢甚至打不开。
 > 这一篇里有几个**天然容易卡住**的点：
 >
 > - **阶段一没做完就往下走** → Agent 装不上 magpie
-> - **翻墙工具没开** → GitHub 下载失败
+> - **网络不通** → 下载失败
 > - **脱敏开关没开** → 请求直接裸奔给厂商
 > - **Agent 开关忘了开** → 装完没效果，以为是 magpie 坏了
 > - **免费额度用完了** → 不知道该加哪个供应商

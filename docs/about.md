@@ -20,7 +20,7 @@
 |---|---|---|
 | 假设你已经会了 | 卖焦虑，先收钱 | 假设你什么都不会，**从「Agent 是什么」开始讲** |
 | 只讲工具，不讲为什么 | 讲概念，不给可执行步骤 | 每个概念配一个**你能亲手做完的小任务** |
-| 默认你要买订阅 | 默认你要报班 | 默认你**一分钱不想花**，先告诉你免费额度怎么用 |
+| 默认你要买订阅 | 默认你要报班 | 默认你**先不想花钱**，先告诉你哪些真免费 |
 
 ---
 
@@ -43,8 +43,8 @@
 
 ### 3. 免费不是降级，是选择
 
-国内一线模型（DeepSeek、GLM、Kimi、MiniMax……）现在写代码的能力已经够用了，
-配上 [magpie 本地网关](/docs/magpie)，**可以不花一分钱开始**。
+国内模型（DeepSeek、GLM、Kimi、MiniMax……）现在写代码已经够用了。
+其中智谱有长期免费的模型，配上 [magpie 本地网关](/docs/magpie)，**可以先不花钱开始**。
 
 我们不会因为「免费」就给你阉割版教程。
 真正该花钱的地方（比如要稳定跑生产、要团队协作），我们会明确告诉你**什么时候该花、花在哪**。
@@ -146,5 +146,5 @@
 
 <div style="text-align:center;margin-top:2.5rem;color:var(--vp-c-text-3);font-size:13px">
 小白看板 · <a href="https://xiaobai.supercli.site">xiaobai.supercli.site</a> ·
-<a href="https://github.com/webkubor/xiaobai-kanban">GitHub</a> · MIT 协议开源
+<a href="https://github.com/supercli-site/xiaobai-kanban">GitHub</a> · MIT 协议开源
 </div>

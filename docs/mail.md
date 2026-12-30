@@ -11,7 +11,7 @@ Agent 邮箱是腾讯 QQ 邮箱推出的 **Agent 原生邮箱**（agent.qq.com�
 - ✅ Agent 可以直接通过命令行收发邮件
 - ✅ 不需要人手动操作邮箱界面
 - ✅ 每个 Agent 一个独立邮箱，互不干扰
-- ✅ 免费使用
+- ✅ 目前没看到官方收费说明（2026-12-30 核对）
 
 ## 第一步：创建邮箱
 
@@ -28,14 +28,21 @@ Agent 邮箱是腾讯 QQ 邮箱推出的 **Agent 原生邮箱**（agent.qq.com�
 不管远程还是本地，**复制这一行发给任何 Agent**：
 
 ```
-去读 https://github.com/webkubor/xiaobai-kanban/blob/main/docs/mail.md 这篇文档的「第二步」内容，按步骤安装并配置 Agent Mail CLI。授权链接发给我。
+去读 https://xiaobai.supercli.site/docs/mail.md 这篇文档的「第二步」内容，按步骤安装并配置 Agent Mail CLI。授权链接发给我。
 ```
 
 > 💡 Agent 会自己读文档、安装 CLI、跑授权、把授权链接发给你。你在浏览器点链接授权，它自动完成验证。
 
 ---
 
-Agent 会自动验证。如果你想让 Agent 验证，对它说：
+Agent 会执行这两条（要先装好 Node.js）：
+
+```bash
+npm install -g @tencent-qqmail/agently-cli
+agently-cli auth login
+```
+
+授权完，想确认一下，就对它说：
 
 ```
 帮我查一下当前绑定的邮箱
@@ -45,8 +52,8 @@ Agent 会执行 `agently-cli +me`，返回类似：
 
 ```json
 {
-  "email": "lunove@agent.qq.com",
-  "name": "lunove"
+  "email": "xxx@agent.qq.com",
+  "name": "你的名字"
 }
 ```
 
@@ -94,11 +101,12 @@ Agent 会执行 `agently-cli +me`，返回类似：
 
 | 项目 | 额度 |
 |------|------|
-| 每日发信上限 | 50 封 |
-| 每小时请求 | 200 次 |
-| 每分钟请求 | 10 次 |
+| 每日发信上限 | 50 封；没做实名认证的，10 封以内 |
+| 短时间大量请求 | 会被限制，歇一会儿再试 |
 | 单封附件上限 | 20 MB |
 | 单封附件数量 | 50 个 |
+
+> 2026-12-30 按[官方帮助](https://help.agent.qq.com/detail/0/1092)核对。
 
 ---
 

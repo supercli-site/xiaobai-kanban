@@ -25,7 +25,9 @@ Apple Silicon 本地视觉语言模型 CLI：用 MLX/Qwen3-VL 描述图片、图
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+pipx install git+https://github.com/webkubor/mlx-vlm-kit.git
+```
 
 👉 **查看完整说明**：[github.com/webkubor/mlx-vlm-kit](https://github.com/webkubor/mlx-vlm-kit)
 

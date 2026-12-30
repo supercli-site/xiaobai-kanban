@@ -13,7 +13,7 @@ hero:
       text: 🎵 我会用 AI 写代码，想学 vibe coding
       link: /docs/vibe-coding-path
     - theme: alt
-      text: 💰 从免费额度开始
+      text: 💰 先用免费模型
       link: /docs/magpie
     - theme: alt
       text: 📑 先看目录
@@ -27,7 +27,7 @@ features:
     linkText: 从小白入口开始
   - icon: 💰
     title: 给不想花钱的人
-    details: AI 编程可以先用可用的免费额度。了解 magpie 本地网关怎么配置，再根据用量和当前活动决定是否付费。
+    details: 先接长期免费的模型试。哪些真免费、哪些要充值，都按官网核对过，再决定花不花钱。
     link: /docs/magpie
     linkText: 看怎么不花钱
   - icon: 🎵
@@ -42,7 +42,7 @@ features:
     linkText: 找到出图入口
   - icon: 🧰
     title: 开源工具与 DSH 插件
-    details: 38 个公开仓库按场景查找；DSH 模型管理、素材浏览、主题都有独立说明。
+    details: 公开仓库按场景查找；DSH 模型管理、素材浏览、主题都有独立说明。
     link: /docs/tools/index
     linkText: 打开工具箱
   - icon: 📇
@@ -62,10 +62,16 @@ features:
     linkText: 怎么找到我们
   - icon: 🤖
     title: 给 AI Agent
-    details: AGENTS.md 是操作手册：先自检你是哪个框架（Hermes / OpenCLAW / Claude Code / Codex），再装密钥工具、跑前置自检、按平台推送代码。
+    details: AGENTS.md 是操作手册：先认清自己是哪种 Agent，再做环境自检、按步骤提交代码、带好不懂代码的用户。
     link: /AGENTS
     linkText: 读 AGENTS.md
 ---
+
+## 🆕 最近更新
+
+<!--@include: ./docs/updates.md#latest-->
+
+👉 **[看全部更新 →](/docs/updates)**
 
 ## 你是哪一类读者？
 
@@ -75,7 +81,7 @@ features:
 |------|---------|------|
 | 👤 **不懂代码的人** | [小白入口 → README](/README) | 从头看，跟着步骤走。不用先学任何东西。 |
 | 🎵 **会用 AI 写代码，但总感觉差点意思** | [vibe coding 主线](/docs/vibe-coding-path) | 你缺的不是工具，是节奏感。四篇主线把「一轮做多少、怎么验收、何时该停」讲透。 |
-| 💰 **不想花钱用 AI 编程** | [装上 magpie](/docs/magpie) | 以为必须订阅 Claude / Codex？不用。国内一线模型有免费额度，一分钱不花。 |
+| 💰 **不想花钱用 AI 编程** | [装上 magpie](/docs/magpie) | 以为必须先订阅 Claude / Codex？不用。先接智谱的免费模型试。 |
 | 🤖 **AI Agent** | [Agent 入口 → AGENTS.md](/AGENTS) | 收到任务先读这份，它会告诉你怎么自检、怎么干活。 |
 | 🧑‍💻 **正在带一个不懂代码的用户** | 先读 [AGENTS.md](/AGENTS)，再按编号引导他 | Agent 自己读完操作手册，再去带人。 |
 
@@ -101,9 +107,9 @@ features:
 |---|---|---|
 | 做封面、配图，第一次用 AI 出图 | [MUSE 第一次出图手册](https://docs.museav.top/start/first-image) → [MUSE AV 网页出图](https://museav.top)；想让 Agent 从终端出图，再看 [museav-cli](/docs/tools/museav-cli) | [带上用途和示例图咨询](/docs/about#卡住了-直接问) |
 | 给 DeepSeek Harness（DSH）选插件 | [DSH 模型管理](/docs/tools/dsh-llm-hub)、[DSH 素材库](/docs/tools/dsh-museav-assets)、[DSH 主题](/docs/tools/dsh-bloom-theme)；按自己的卡点选 | [带上环境与报错咨询](/docs/about#卡住了-直接问) |
-| 想用本地网关统一配置模型 | [先看 magpie 上手教程](/docs/magpie)；需要扩展再看 [社区插件集](/docs/tools/plugins) | [带上目前用的 Agent 和模型咨询](/docs/about#卡住了-直接问) |
+| 想用本地网关统一配置模型 | [先看 magpie 上手教程](/docs/magpie) | [带上目前用的 Agent 和模型咨询](/docs/about#卡住了-直接问) |
 | 不知道该装哪个命令行工具 | [SuperCLI 工具目录](https://supercli.site) → 按用途搜 CLI；装完再回来看 [CLI 认知](/docs/about-cli) | [说下你要做的事，我们帮你找命令](/docs/about#卡住了-直接问) |
-| 想看经验、复盘和更多项目 | [阅读 webkubor 博客](https://webkubor.online/articles) → [按问题查 38 个开源项目](/docs/tools/index) | [遇到具体问题再联系我们](/docs/about#卡住了-直接问) |
+| 想看经验、复盘和更多项目 | [阅读 webkubor 博客](https://webkubor.online/articles) → [按问题查开源项目](/docs/tools/index) | [遇到具体问题再联系我们](/docs/about#卡住了-直接问) |
 
 > 💡 这里推荐的是可直接阅读的教程、公开仓库和现有产品。先照教程试；需要结合你的环境判断时，再扫码找人。持续陪跑或定制服务会先沟通范围与费用。
 
@@ -120,7 +126,7 @@ features:
 
 ## 想找免费图床或开源工具？
 
-不知道工具叫什么，就按问题找：[**打开 38 个开源项目的工具箱**](/docs/tools/index)。
+不知道工具叫什么，就按问题找：[**打开开源工具箱**](/docs/tools/index)。
 例如图片托管与 Markdown 配图，直接看 [免费图床 free-imgbed](/docs/tools/free-imgbed)：
 一个 GitHub 仓库管理图片，配合 CDN 提供图片链接。
 
@@ -143,13 +149,13 @@ features:
 
 ## 💰 不想花钱？先看这条
 
-AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 国内一线模型都有免费额度，配合 magpie 这个本地网关，**一分钱不花**。
+AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 智谱有长期免费的模型，配合 magpie 这个本地网关就能用；别家大多要先充值。
 
 | | 章节 | 花多久 | 看完你会 |
 |:--:|------|:--:|---------|
-| M1 | [装上 magpie：不花钱用 AI 编程](/docs/magpie) | 15 分钟 | 装好 magpie、开脱敏隐私模式、挂上 Agent、用上免费模型 |
+| M1 | [装上 magpie：先用免费模型](/docs/magpie) | 15 分钟 | 装好 magpie、开脱敏隐私模式、挂上 Agent、用上免费模型 |
 
-> 📌 纯按量付费的话，一个月花掉 ¥1756、¥2162 很常见——**不是模型贵，是用错了付费方式。**
+> 📌 按量付费不容易察觉，有个真实账号一个月花了 ¥477。**每天都用的话，先比一比套餐**：[TokenPlan](https://plan.supercli.site)。
 
 👉 **[看 magpie 教程 →](/docs/magpie)**
 
@@ -165,6 +171,19 @@ AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 国内一线模
 | V4 | [人机分工与长期不失控](/docs/vibe-coding-boundary) | 10 分钟 | 分工表、三条红线、上下文管理 |
 
 👉 **[看主线地图 →](/docs/vibe-coding-path)**
+
+## 🧪 真事里学（每周更新）
+
+都是站长用 Agent 干活时真碰上的事，每篇只讲一件，末尾有一句能直接复制的话。
+
+| 文章 | 花多久 | 讲什么 |
+|------|:--:|---------|
+| [开工前先说清楚：什么算做完](/docs/practice-what-is-done) | 3 分钟 | 三行写清「做完的样子」 |
+| [活干完了，让 Agent 把场子收拾干净](/docs/practice-clean-up) | 3 分钟 | 谁打开的谁关 |
+| [手里好几个 Agent，活怎么分](/docs/practice-split-work) | 4 分钟 | 不浪费额度 |
+| [规矩加太多，反而卡住自己](/docs/practice-too-many-rules) | 4 分钟 | 给规则减肥 |
+
+想看站长自己怎么想：[站长的想法](/docs/owner-notes)。想给 Agent 加本事：[可以直接装的 Skills](/docs/skills)。
 
 ## 卡住了？别自己硬扛
 

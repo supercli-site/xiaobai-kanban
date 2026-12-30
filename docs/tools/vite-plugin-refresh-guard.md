@@ -1,6 +1,6 @@
 ---
 title: "版本刷新检测 · vite-plugin-refresh-guard"
-description: "版本刷新检测：Vite 应用版本更新检测与刷新插件：静默刷新、提示后刷新或弹窗确认，支持 Vue/React。。webkubor 开源项目。"
+description: "版本刷新检测：Vite 应用版本更新检测与刷新插件：静默刷新、提示后刷新或弹窗确认，支持 Vue/React。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🔄 版本刷新检测
 
-> Vite 应用版本更新检测与刷新插件：静默刷新、提示后刷新或弹窗确认，支持 Vue/React。
+> Vite 应用版本更新检测与刷新插件：静默刷新、提示后刷新或弹窗确认，支持 Vue/React
 
 **仓库**：[github.com/webkubor/vite-plugin-refresh-guard](https://github.com/webkubor/vite-plugin-refresh-guard) · 开源项目
 
@@ -25,7 +25,9 @@ Vite 应用版本更新检测与刷新插件：静默刷新、提示后刷新或
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npm install -D vite-plugin-refresh-guard
+```
 
 👉 **查看完整说明**：[github.com/webkubor/vite-plugin-refresh-guard](https://github.com/webkubor/vite-plugin-refresh-guard)
 

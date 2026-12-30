@@ -24,9 +24,9 @@ export default defineConfig({
   // 使用专用构建目录，避免清理旧 dist 时被批量删除保护拦截。
   outDir: '.vitepress/site-dist',
   // 这些目录不是站点内容，别当页面处理
-  srcExclude: ['node_modules/**', 'scripts/**', 'README.en.md', '.github/**'],
+  srcExclude: ['node_modules/**', 'scripts/**', 'README.en.md', 'CONTRIBUTING.md', '.github/**', '.claude/**'],
 
-  // 让搜索引擎发现教程与 38 个公开仓库的独立介绍页。
+  // 让搜索引擎发现教程与各个公开仓库的独立介绍页。
   sitemap: { hostname: 'https://xiaobai.supercli.site' },
 
   // 每页输出 canonical，统一到 xiaobai.supercli.site，旧域 301 过来不算重复内容。
@@ -78,15 +78,38 @@ export default defineConfig({
     nav: [
       { text: '🏠 首页', link: '/' },
       { text: '👤 小白入口', link: '/README' },
-      { text: '🎵 vibe coding', link: '/docs/vibe-coding-path' },
-      { text: '💰 不花钱', link: '/docs/magpie' },
-      { text: '💬 关于我们', link: '/docs/about' },
+      { text: '🆕 最近更新', link: '/docs/updates' },
+      {
+        text: '📚 教程',
+        items: [
+          { text: '🎵 vibe coding 主线', link: '/docs/vibe-coding-path' },
+          { text: '🧪 真事里学', link: '/docs/practice-what-is-done' },
+          { text: '💰 先用免费模型', link: '/docs/magpie' },
+          { text: '📑 全部目录', link: '/catalog' }
+        ]
+      },
+      { text: '🧩 Skills', link: '/docs/skills' },
       { text: '🧰 工具箱', link: '/docs/tools/index' },
-      { text: '📝 博客', link: 'https://webkubor.online/articles' },
-      { text: '📑 目录', link: '/catalog' }
+      {
+        text: '💬 关于',
+        items: [
+          { text: '关于我们', link: '/docs/about' },
+          { text: '站长的想法', link: '/docs/owner-notes' },
+          { text: '博客', link: 'https://webkubor.online/articles' }
+        ]
+      }
     ],
 
     sidebar: [
+      {
+        text: '🆕 每周更新',
+        collapsed: false,
+        items: [
+          { text: '最近更新', link: '/docs/updates' },
+          { text: '站长的想法', link: '/docs/owner-notes' },
+          { text: '可以直接装的 Skills', link: '/docs/skills' }
+        ]
+      },
       {
         text: '🧭 新手入口（从这里开始）',
         collapsed: false,
@@ -127,14 +150,24 @@ export default defineConfig({
         ]
       },
       {
-        text: '💰 省钱与配置（不想花钱的看这条）',
+        text: '🧪 真事里学（实战短文）',
         collapsed: false,
         items: [
-          { text: '🔌 装上 magpie：不花钱用 AI 编程', link: '/docs/magpie' }
+          { text: 'P1 · 什么算做完', link: '/docs/practice-what-is-done' },
+          { text: 'P2 · 收拾干净', link: '/docs/practice-clean-up' },
+          { text: 'P3 · 分活省额度', link: '/docs/practice-split-work' },
+          { text: 'P4 · 规矩太多会卡住', link: '/docs/practice-too-many-rules' }
         ]
       },
       {
-        text: '🧰 开源工具箱（38 个项目）',
+        text: '💰 省钱与配置（不想花钱的看这条）',
+        collapsed: false,
+        items: [
+          { text: '🔌 装上 magpie：先用免费模型', link: '/docs/magpie' }
+        ]
+      },
+      {
+        text: '🧰 开源工具箱',
         collapsed: false,
         items: [
           { text: '📦 工具总目录', link: '/docs/tools/index' },
@@ -147,7 +180,9 @@ export default defineConfig({
           { text: '👁️ 前端自愈遥测', link: '/docs/tools/vite-plugin-agent-eyes' },
           { text: '🩺 项目体检', link: '/docs/tools/scorecard' },
           { text: '🌐 浏览器自动化', link: '/docs/tools/lite-browser' },
-          { text: '📇 CLI 工具目录', link: '/docs/tools/supercli' }
+          { text: '📇 CLI 工具目录', link: '/docs/tools/supercli' },
+          { text: '📮 Mac 邮箱 Wicket', link: '/docs/tools/wicket' },
+          { text: '🤝 开发协作 dev-skills', link: '/docs/tools/dev-skills' }
         ]
       },
       {
@@ -174,7 +209,7 @@ export default defineConfig({
 
     // 仓库在 GitHub，每页给一个「在 GitHub 编辑」入口
     editLink: {
-      pattern: 'https://github.com/webkubor/xiaobai-kanban/edit/main/:path',
+      pattern: 'https://github.com/supercli-site/xiaobai-kanban/edit/main/:path',
       text: '在 GitHub 上编辑此页'
     },
 

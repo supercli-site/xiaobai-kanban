@@ -25,7 +25,9 @@ head:
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npm install im-notify-kit
+```
 
 👉 **查看完整说明**：[github.com/webkubor/im-notify-kit](https://github.com/webkubor/im-notify-kit)
 

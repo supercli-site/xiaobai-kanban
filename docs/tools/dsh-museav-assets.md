@@ -11,7 +11,7 @@ head:
 
 > DeepSeek Harness 素材浏览插件：按工作区查看 MUSE AV 素材与出图记录，复制素材直链。DSH asset browser for MUSE AV work…
 
-**仓库**：[github.com/webkubor/dsh-museav-assets](https://github.com/webkubor/dsh-museav-assets) · 开源项目
+**仓库**：[github.com/museav-ai/dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets) · 开源项目
 
 ---
 
@@ -27,7 +27,7 @@ DSH 插件 · 素材库 · 图片直链 · 素材管理 · ai-tools · asset-bro
 
 安装与使用方法请以仓库 README 为准。
 
-👉 **查看完整说明**：[github.com/webkubor/dsh-museav-assets](https://github.com/webkubor/dsh-museav-assets)
+👉 **查看完整说明**：[github.com/museav-ai/dsh-museav-assets](https://github.com/museav-ai/dsh-museav-assets)
 
 ---
 

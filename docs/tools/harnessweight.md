@@ -1,13 +1,13 @@
 ---
-title: "harnessweight · harnessweight"
-description: "harnessweight：给网关后面的每个 Agent harness 称重：输入 token、缓存命中、失败率、每轮重发的工具定义体积。已收录 magpie 社区插件。webkubor 开源项目。"
+title: "Agent 用量称重 · harnessweight"
+description: "Agent 用量称重：给网关后面的每个 Agent harness 称重：输入 token、缓存命中、失败率、每轮重发的工具定义体积。已收录 magpie 社区插件。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
-      content: "claude-code,cost-tracking,llm-gateway,magpie,magpie-plugin,token-usage,agent-harness,harness,harnessweight"
+      content: "token 用量,缓存命中,magpie 插件,Agent 对比,claude-code,cost-tracking,llm-gateway,magpie,magpie-plugin,token-usage,agent-harness,harness,harnessweight,Agent 用量称重"
 ---
 
-# 🧰 harnessweight
+# ⚖️ Agent 用量称重
 
 > 给网关后面的每个 Agent harness 称重：输入 token、缓存命中、失败率、每轮重发的工具定义体积。已收录 magpie 社区插件
 
@@ -21,7 +21,7 @@ head:
 
 ## 相关搜索词
 
-claude-code · cost-tracking · llm-gateway · magpie · magpie-plugin · token-usage · agent-harness · harness
+token 用量 · 缓存命中 · magpie 插件 · Agent 对比 · claude-code · cost-tracking · llm-gateway · magpie
 
 ## 怎么用
 

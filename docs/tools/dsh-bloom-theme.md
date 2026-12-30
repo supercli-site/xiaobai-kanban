@@ -1,6 +1,6 @@
 ---
 title: "终端主题插件 · dsh-bloom-theme"
-description: "终端主题插件：DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。。webkubor 开源项目。"
+description: "终端主题插件：DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🎨 终端主题插件
 
-> DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA。
+> DSH 主题插件：Bloom 莫兰迪中国风配色，OKLCH 调色、明暗双主题、顶栏一键切换，实测达 WCAG AA
 
 **仓库**：[github.com/webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) · 开源项目
 

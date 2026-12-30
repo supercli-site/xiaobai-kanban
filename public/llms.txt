@@ -9,7 +9,7 @@
 > 若你正在**指导一位不懂代码的用户**，先读 `/AGENTS.md` 知道自己的执行模型，再用下面「给真人」的篇章按编号引导他。
 
 站点：https://xiaobai.supercli.site
-仓库：https://github.com/webkubor/xiaobai-kanban
+仓库：https://github.com/supercli-site/xiaobai-kanban
 
 ## 品牌设计 Skill 实战
 
@@ -18,7 +18,7 @@
 
 ## AI Agent 入口（首选）
 
-- [AGENTS.md](/AGENTS.md): Agent 操作手册。先自检你是哪个框架（Hermes / OpenCLAW / Claude Code / Codex），再装密钥工具 kyvault、跑前置自检、按平台（GitLab / GitHub）推送代码。**收到任务先读这份。**
+- [AGENTS.md](/AGENTS.md): Agent 操作手册。先认清自己是哪种 Agent（Hermes Agent / OpenClaw / Claude Code / Codex），再做环境自检、按步骤提交代码、带不懂代码的用户。**收到任务先读这份。**
 
 ## 给真人（小白）—— 按编号顺序走
 
@@ -51,9 +51,25 @@
 
 ### 💰 省钱与配置（给「不想花钱」的人）
 
-- [装上 magpie：不花钱用 AI 编程](/docs/magpie.md): 三阶段装好 magpie → 开脱敏隐私模式 → 挂 Agent → 挂免费模型（MiniMax/DeepSeek/GLM/Kimi）。**国内一线模型有免费额度，一分钱不用花。**
+- [装上 magpie：先用免费模型](/docs/magpie.md): 装好 magpie → 打开脱敏 → 接上 Agent → 接模型。智谱有长期免费的模型；DeepSeek、MiniMax、Kimi 大多要充值（2026-12-30 核对）。
 
-## 开源工具箱（38 个公开仓库）
+### 🧪 真事里学（实战短文，每周更新）
+
+- [开工前先说清楚：什么算做完](/docs/practice-what-is-done.md): 三行写清「做完的样子」，收工让 Agent 拿证据
+- [活干完了，让 Agent 把场子收拾干净](/docs/practice-clean-up.md): 测试打开的 App、浏览器和服务，谁开的谁关
+- [手里好几个 Agent，活怎么分才不浪费额度](/docs/practice-split-work.md): 先看余量，再按难度分活
+- [规矩加太多，反而卡住自己](/docs/practice-too-many-rules.md): 哪些规则该留、该删、该换成自动检查
+- [站长的想法](/docs/owner-notes.md): 站长真说过的话、真做过的决定，每条有日期
+
+### 🧩 Skills
+
+- [可以直接装的 Skills](/docs/skills.md): 每个写明解决什么问题、什么时候用、怎么装，安装命令实测过
+
+### 🆕 最近更新
+
+- [最近更新](/docs/updates.md): 按日期倒序，新写了什么、改了什么
+
+## 开源工具箱
 
 - [工具目录](/docs/tools/index.md): 按场景查找全部公开仓库，每个项目有独立介绍页和中文搜索词
 - [免费图床 free-imgbed](/docs/tools/free-imgbed.md): GitHub 图片托管与 jsDelivr 图片链接；仓库 https://github.com/webkubor/free-imgbed

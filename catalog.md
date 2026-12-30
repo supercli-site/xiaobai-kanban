@@ -37,15 +37,27 @@
 | V3 | [不会写代码，怎么验收](./docs/vibe-coding-review.md) | ⭐ 三个信号、红线信号表、纠偏三招 |
 | V4 | [人机分工与长期不失控](./docs/vibe-coding-boundary.md) | 分工表、三条红线、上下文管理四招 |
 
+## 🧪 真事里学（每周更新）
+
+| 编号 | 章节 | 你能学到什么 |
+|:--:|------|-------------|
+| P1 | [开工前先说清楚：什么算做完](./docs/practice-what-is-done.md) | 三行写清「做完的样子」，收工拿证据 |
+| P2 | [活干完了，让 Agent 把场子收拾干净](./docs/practice-clean-up.md) | 测试打开的东西谁开谁关 |
+| P3 | [手里好几个 Agent，活怎么分才不浪费额度](./docs/practice-split-work.md) | 先看余量，再按难度分 |
+| P4 | [规矩加太多，反而卡住自己](./docs/practice-too-many-rules.md) | 哪些规则该留、该删、该换成自动检查 |
+| 💭 | [站长的想法](./docs/owner-notes.md) | 站长真说过的话、真做过的决定 |
+| 🧩 | [可以直接装的 Skills](./docs/skills.md) | 解决什么问题、什么时候用、怎么装 |
+| 🆕 | [最近更新](./docs/updates.md) | 按日期看新写了什么、改了什么 |
+
 ## 💰 省钱与配置（不想花钱的看这条）
 
 | 编号 | 章节 | 你能学到什么 |
 |:--:|------|-------------|
-| M1 | [装上 magpie：不花钱用 AI 编程](./docs/magpie.md) | 三阶段装好 magpie、开脱敏隐私模式、挂 Agent、用免费模型额度 |
+| M1 | [装上 magpie：先用免费模型](./docs/magpie.md) | 装好 magpie、打开脱敏、接上 Agent，分清哪些模型真免费 |
 
 > 💡 为什么单独列一条线：**「AI 编程要花多少钱」是小白第一个会问、也最容易误解的问题。**
-> 很多人以为必须订阅 Claude Code / Codex（每月十几二十美元），还没开始就劝退了。
-> 实际上国内一线模型都有免费额度，配合 magpie 本地网关，**一分钱不用花**。
+> 很多人以为必须先订阅 Claude Code / Codex（约 20 美元一个月），还没开始就放弃了。
+> 其实可以先用智谱的免费模型试，合适了再花钱。
 
 ## 🛠️ 进阶技能
 
@@ -63,7 +75,7 @@
 
 ## 🧰 配套工具：遇到这个场景就装这个
 
-全部 38 个公开仓库、中文关键词和单独介绍页见 [开源工具箱](./docs/tools/index.md)。
+全部公开仓库、中文关键词和单独介绍页见 [开源工具箱](./docs/tools/index.md)。
 想找图片托管？直接看 [免费图床 free-imgbed](./docs/tools/free-imgbed.md)。
 
 | 接下来想做 | 推荐入口 |
@@ -76,19 +88,19 @@
 
 > 💡 不确定该选哪个？到[关于我们页](./docs/about.md#卡住了-直接问)扫码，备注「小白看板 + 用途 + 卡点」。这里放客服是为了让工具推荐能结合你实际用的 Agent、模型和设备；教程与开源工具仍可直接使用。
 
-> 完整清单（含安装命令）见 [README 的工具箱](./README.md#🔧-我做的工具-按你会遇到的场景挑)。
+> 完整清单（含安装方法）见 [README 的工具箱](./README.md#🔧-我做的工具-按你会遇到的场景挑)。
 
 | 你遇到 | 用这个 | 直接打开 / 安装 |
 |------|------|------|
-| Token、密码不知道该放哪 | **kyvault** | [官网](https://webkubor.github.io/kyvault/) · `cargo install kyvault` |
+| Token、密码不知道该放哪 | **kyvault** | [下载桌面版](https://ky.webkubor.online/#install)，或 `cargo install kyvault` |
 | 不知道项目还有哪些要补 | **scorecard** | [网页直接用](https://scorecard.supercli.site)，不用装 |
 | 要出封面 / 配图 / 表情包 | **MUSE AV** | [museav.top](https://museav.top) 注册即用 |
 | 想把微信聊天做成效果图 | **chat-mood-gen** | [wechat.webkubor.online](https://wechat.webkubor.online) |
 | Agent 改完代码看不出对不对 | **Agent Eyes** | `npm i -D vite-plugin-agent-eyes` |
-| 配色对比度总被说看不清 | **ui-craft** | `npm i -g ui-craft` |
+| 页面不好看、字看不清 | **ui-design** | `npx skills add webkubor/dev-skills --skill ui-design` |
 | 发新版后用户还在用旧页面 | **refresh-guard** | `npm i -D vite-plugin-refresh-guard` |
-| 想批量做竖版短视频 | **reel-kit** | `npm i -g @kubor/reel-kit` |
-| 想在 Mac 上做语音 / 播客 / BGM | **VoxFlow** | [仓库](https://github.com/webkubor/voxflow) |
+| 想在 Mac 上做短视频、短剧 | **muse·tv** | [下载](https://github.com/museav-ai/muse-tv/releases/latest) |
+| 验证码要在好几个邮箱里翻 | **Wicket** | [下载](https://wicket.webkubor.online/#install) |
 | 写长文嫌 Typora 默认主题累 | **Bloom** | [bloom.webkubor.online](https://bloom.webkubor.online/) |
 
 > 看不懂 `npm i` / `cargo install`？先看 [认识 CLI：AI 的手脚](./docs/about-cli.md)。
@@ -118,6 +130,7 @@ xiaobai-kanban/
 ├── index.md           🏠 站点首页（两条入口：小白 / Agent）
 ├── README.md          👤 小白入口（学习路径 + 工具箱 + 安装步骤）
 ├── AGENTS.md          🤖 Agent 入口（操作手册 + 平台指引）
+├── CONTRIBUTING.md    ✍️ 每周怎么更新、发布前查什么
 ├── catalog.md         📑 本文件（目录索引）
 ├── LICENSE            📄 MIT 开源协议
 ├── .vitepress/        ⚙️ 站点配置（VitePress）
@@ -135,7 +148,12 @@ xiaobai-kanban/
     ├── how-to-write-requirements.md 怎么把需求讲清楚（最重要的一课）
     ├── glossary.md              术语大白话词典
     ├── mail.md                  邮件能力配置指南
-    ├── magpie.md               💰 装上 magpie：不花钱用 AI 编程
+    ├── magpie.md               💰 装上 magpie：先用免费模型
+    ├── practice-*.md           🧪 真事里学（实战短文，每周更新）
+    ├── owner-notes.md          💭 站长的想法
+    ├── skills.md               🧩 可以直接装的 Skills
+    ├── updates.md              🆕 最近更新（首页也读这一份）
+    ├── tools/                  🧰 每个开源工具一页
     │
     └── 🎵 vibe coding 主线（进阶）
         ├── vibe-coding-path.md      主线地图（先读这篇）

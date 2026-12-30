@@ -25,7 +25,9 @@ head:
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npx skills add webkubor/charmoji-sticker-skill
+```
 
 👉 **查看完整说明**：[github.com/webkubor/charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)
 

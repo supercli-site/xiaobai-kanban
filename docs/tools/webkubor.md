@@ -1,6 +1,6 @@
 ---
 title: "个人工具总站 · webkubor"
-description: "个人工具总站：个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。。webkubor 开源项目。"
+description: "个人工具总站：个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🧭 个人工具总站
 
-> 个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目。
+> 个人 GitHub 主页：展示 AI agent 工具、设计系统、无障碍工程与创意工具项目
 
 **仓库**：[github.com/webkubor/webkubor](https://github.com/webkubor/webkubor) · 开源项目
 

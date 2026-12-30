@@ -11,7 +11,7 @@ head:
 
 > MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像处理，供人和 Agent 从终端调用。MUSE AV CLI for image/video generat…
 
-**仓库**：[github.com/webkubor/museav-cli](https://github.com/webkubor/museav-cli) · 开源项目
+**仓库**：[github.com/museav-ai/museav-cli](https://github.com/museav-ai/museav-cli) · 开源项目
 
 ---
 
@@ -25,9 +25,13 @@ MUSE AV 图像与视频生成 CLI：支持模板、素材上传及本地图像�
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npm install -g museav-cli
+```
 
-👉 **查看完整说明**：[github.com/webkubor/museav-cli](https://github.com/webkubor/museav-cli)
+装好后的命令叫 `museav`。
+
+👉 **查看完整说明**：[github.com/museav-ai/museav-cli](https://github.com/museav-ai/museav-cli)
 
 ---
 

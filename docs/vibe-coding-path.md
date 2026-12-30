@@ -61,7 +61,7 @@ vibe coding 主线是**叠加**在原有教程之上的，不替代它。四个�
 | 配套章节 | 在主线里的位置 |
 |---|---|
 | [怎么把需求讲清楚](./how-to-write-requirements.md) | **地基**。V1 讲的「可验证需求」就来自这里 |
-| [怎么跟 Agent 说话](./how-to-write-requirements.md) | V2 里的「说清边界」可以对照它的万能公式 |
+| [怎么跟 Agent 说话](./how-to-speak-to-agent.md) | V2 里的「说清边界」可以对照它的万能公式 |
 | [术语大白话词典](./glossary.md) | 随时查 |
 | [认识 CLI](./about-cli.md) | V4 讲的 git 安全带，工具怎么装 |
 

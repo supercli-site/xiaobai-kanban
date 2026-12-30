@@ -1,15 +1,15 @@
 ---
 title: "Logo 设计器 · logo-brand-designer"
-description: "Logo 设计器：设计 / 重设计 / 验收 logo，出透明底 SVG + 评审页。webkubor 开源项目。"
+description: "Logo 设计器：给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
-      content: "logo 设计,品牌标识,SVG logo,项目图标,视觉设计,logo-brand-designer,Logo 设计器"
+      content: "logo 设计,品牌标识,SVG logo,项目图标,视觉设计,ai-agent,agent-skill,brand-identity,branding,design-system,design-token,design-tools,logo,logo-brand-designer,Logo 设计器"
 ---
 
 # 🎨 Logo 设计器
 
-> 设计 / 重设计 / 验收 logo，出透明底 SVG + 评审页
+> 给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标
 
 **仓库**：[github.com/webkubor/logo-brand-designer](https://github.com/webkubor/logo-brand-designer) · 开源项目
 
@@ -21,15 +21,17 @@ head:
 
 ## 它解决什么问题
 
-从项目已有资料和用户要求出发，交付有来源说明的颜色、设计理念、透明底 SVG 与离线评审页。SVG 可以缩放；小尺寸检查单独判断图形细节是否足够清楚。
+给 Codex、Claude Code 等 AI 助手的开源 Logo 设计技能。比较轮廓和配色，记录评审意见，交付透明底 SVG 与应用图标。
 
 ## 相关搜索词
 
-logo 设计 · 品牌标识 · SVG logo · 项目图标 · 视觉设计 · logo-brand-designer · Logo 设计器
+logo 设计 · 品牌标识 · SVG logo · 项目图标 · 视觉设计 · ai-agent · agent-skill · brand-identity
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npx skills add webkubor/logo-brand-designer
+```
 
 👉 **查看完整说明**：[github.com/webkubor/logo-brand-designer](https://github.com/webkubor/logo-brand-designer)
 

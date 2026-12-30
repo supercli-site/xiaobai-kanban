@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """生成 docs/tools/ 下的每个工具独立页面。
 
-为什么要独立页面：38 个工具原本挤在 README 的一张表里，搜索引擎很难把
+为什么要独立页面：几十个工具原本挤在 README 的一张表里，搜索引擎很难把
 「免费图床」「密钥管理」这类关键词索引到具体工具上。拆成一页一个工具后，
 每页有独立的 title / description / keywords，站内搜索和搜索引擎都能命中。
+
+只收 META 里登记过、GitHub 上仍公开的仓库；仓库下线后重跑，旧页面会被删掉，
+记得在 public/_redirects 里给旧地址指个去处。
 """
 import json
 import os
@@ -37,36 +40,33 @@ META = {
     "scorecard": ("项目体检报告", "开源项目体检,项目成熟度,仓库审计,开源评分,readme 检查", "🩺"),
     "deadcode-reaper-skill": ("死代码清理", "死代码,代码清理,token 优化,上下文精简,重构", "🧹"),
     "logo-brand-designer": ("Logo 设计器", "logo 设计,品牌标识,SVG logo,项目图标,视觉设计", "🎨"),
-    "facet": ("Markdown 转 PDF", "markdown 转 PDF,长图,演讲页,排版,导出 PDF,简历排版", "📄"),
     "museav-cli": ("终端出图 CLI", "终端出图,AI 绘图,命令行生图,配图生成,图片生成", "🖌️"),
     "chat-mood-gen": ("聊天效果图生成", "微信聊天截图,小红书配图,聊天记录做图,社交媒体配图", "💬"),
     "charmoji-sticker-skill": ("微信表情包生成", "表情包,微信表情,IP 形象,贴纸,表情制作", "😀"),
     "wallpaper-generator": ("壁纸编辑器", "壁纸,桌面壁纸,手机壁纸,壁纸制作,图片加水印", "🖼️"),
     "vite-plugin-agent-eyes": ("前端自愈遥测", "前端报错定位,截图,DOM 快照,vite 插件,调试 AI 写的代码", "👁️"),
-    "ui-craft": ("前端配色 CI 护栏", "配色 CI,设计系统,design token,OKLCH,无障碍检查", "🛡️"),
     "vite-plugin-refresh-guard": ("版本刷新检测", "强制更新,版本检测,缓存问题,部署后没更新", "🔄"),
     "ai-sse-kit": ("AI 流式接收包", "SSE,流式输出,打字机效果,打字机式回答,前端流式", "🌊"),
-    "meridian": ("Mac Git 客户端", "git 图形客户端,macOS git,可视化 git,Tauri,Vue", "🌿"),
-    "plugins": ("magpie 插件集", "magpie 插件,OpenCode provider,网关中间件,社区插件", "🧩"),
     "dsh-museav-assets": ("DSH 素材库插件", "DSH 插件,素材库,图片直链,素材管理", "📦"),
     "dsh-llm-hub": ("DSH 模型管理", "模型管理,LLM 网关,额度查询,余额监控,API 接入", "🧠"),
     "writing-standard-skills": ("写作规范 skill", "写作规范,AI 去味,技术写作,文风,沟通表达", "✍️"),
-    "pr-contributor-skill": ("PR 提交流程", "提 PR,开源贡献,MR,code review,协作规范", "🤝"),
-    "release-sync-skill": ("发版同步", "发版自动化,版本号同步,changelog,发布流程", "🏷️"),
     "im-notify-kit": ("飞书企微通知", "飞书通知,企业微信通知,webhook 通知,消息推送", "📨"),
     "typora-Bloom-theme": ("Typora Bloom 主题集", "Typora 主题,Bloom 主题,markdown 主题,写作主题,暗色主题,OKLCH", "🌸"),
     "dsh-bloom-theme": ("终端主题插件", "终端主题,终端配色,DSH 主题,莫兰迪配色", "🎨"),
-    "reel-kit": ("短视频合成", "短视频,视频生成,批量视频,竖版视频,配音", "🎬"),
-    "voxflow": ("AI 音频工作台", "语音克隆,TTS,播客生成,配音,BGM,音色设计", "🔊"),
-    "suno-publisher": ("音乐发行管理", "音乐发行,Suno,上架台账,发行平台,歌曲上传", "🎵"),
-    "device-passport": ("设备身份护照", "设备指纹,浏览器自动化,设备身份,测试环境,UA", "🪪"),
     "ai-orb": ("AI 状态球", "状态指示,加载动画,AI 助手状态,等待提示,状态球", "🔮"),
     "lite-browser": ("轻量浏览器自动化", "浏览器自动化,AI 操控浏览器,CDP,无头浏览器,网页操作", "🌐"),
     "mlx-vlm-kit": ("本地视觉模型", "本地视觉模型,图片理解,图像问答,离线模型,Apple Silicon", "👀"),
     "supercli": ("CLI 工具目录", "CLI 目录,命令行工具,工具搜索,命令行导航", "📇"),
     "webkubor": ("个人工具总站", "个人主页,AI 工具导航,GitHub 主页,项目合集", "🧭"),
+    "wicket": ("Mac 邮箱", "Mac 邮箱,验证码,多账号邮箱,Gmail,QQ 邮箱,163 邮箱,Agent 读邮件", "📮"),
+    "dev-skills": ("开发协作 skill", "不会写代码协作,git 中文,解冲突,PRD,需求评审,UI 设计,提 PR,发版", "🤝"),
+    "skillhub": ("本机 skill 清单", "skill 管理,Agent Skills,技能清单,Claude Code skill,Codex skill", "🗂️"),
+    "awesome-coding-plan": ("AI 编程套餐比价", "Coding Plan,Token Plan,AI 编程套餐,API 价格,GLM,Kimi,MiniMax,比价", "💰"),
+    "muse-tv": ("短剧与短视频工作台", "短视频,短剧,视频生成,竖版视频,Mac App,reel-kit", "🎬"),
+    "jianpu-editor": ("简谱编辑器", "简谱,numbered notation,作曲,MIDI,网页编辑器", "🎼"),
+    "fovea": ("magpie 上下文精简", "magpie 插件,上下文,省 token,历史对话", "👁️"),
+    "harnessweight": ("Agent 用量称重", "token 用量,缓存命中,magpie 插件,Agent 对比", "⚖️"),
     "xiaobai-kanban": ("小白看板", "AI 编程教程,小白学 AI,agent 入门,中文教程,vibe coding", "🧭"),
-    "dsh-env-inspector": ("DSH 环境自检（已弃用）", "环境自检,端口占用,DSH 插件（已弃用）", "⚠️"),
 }
 
 # 关键工具的详细说明（覆盖 README 表格里偏简略的一行）
@@ -93,8 +93,23 @@ DESC = {
         "输出带证据的成熟度报告和整改清单。不是打分游戏，是告诉你「离能被别人放心用还差什么」。"
     ),
     "lite-browser": (
-        "给 AI Agent 用的浏览器自动化 CLI：直接用 Chrome DevTools Protocol 操控真实浏览器，"
-        "会话可复用、多 Agent 之间隔离、随时能交回给人接手。支持 MCP 接入。"
+        "给 Agent 准备的一个单独浏览器，跟你自己平时用的分开。Agent 用它看网页、收测试邮件，"
+        "你的登录和书签不受影响。有桌面版（预览），也可以自己部署。"
+    ),
+    "dev-skills": (
+        "不会写代码，也能跟别人一起用 AI 做项目：说中文就能开分支、解冲突、提交合并、发版。"
+        "判断需求该不该做、写需求文档、把页面做好看的 skill 也都在这里。"
+    ),
+    "fovea": (
+        "magpie 的一个插件。聊得越久，每次发给模型的旧内容越多；它把最近的对话原样保留，"
+        "把很早以前的内容精简掉，少花一些额度。"
+    ),
+    "muse-tv": (
+        "Mac 上的短剧与短视频工作台。写主题、改文案、管角色和场景、出成片都在一个 App 里，"
+        "素材和成片留在你自己的电脑上。前身是 reel-kit。"
+    ),
+    "awesome-coding-plan": (
+        "把国内外 AI 编程套餐和 API 价格放在一起比，每个价格都标了官方来源和核实日期。"
     ),
     "ai-sse-kit": (
         "做 AI 对话界面最难的不是后端，是把流式响应正确地拆帧、拼成消息、还能中途取消。"
@@ -107,21 +122,51 @@ DESC = {
 }
 
 
-def repo_url(name):
-    return f"https://github.com/webkubor/{name}"
+# 只有个别页面才有的补充段落，放在正文最前面。
+EXTRA = {
+    "logo-brand-designer": (
+        "## 先看实际作品\n\n"
+        "**[小白看板品牌设计案例](/docs/brand-design)**：公开展示品牌色来源、四种风格探索、"
+        "深浅主题 SVG，以及 32px 渲染检查。这个站点的导航标识与浏览器图标就来自这次实践。"
+    ),
+}
+
+# 核对过的安装方式；没写的统一指向仓库 README。
+INSTALL = {
+    "kyvault": "桌面版（Mac / Windows 测试版）：[去官网下载](https://ky.webkubor.online/#install)。\n\n只要命令行：\n\n```bash\ncargo install kyvault\n```",
+    "awesome-coding-plan": "不用装，直接看网页：[plan.supercli.site](https://plan.supercli.site)。",
+    "wicket": "Mac（Apple 芯片，macOS 11 以上）：[去官网下载](https://wicket.webkubor.online/#install)。",
+    "museav-cli": "```bash\nnpm install -g museav-cli\n```\n\n装好后的命令叫 `museav`。",
+    "muse-tv": "Mac（Apple 芯片，macOS 13 以上）：[下载最新版](https://github.com/museav-ai/muse-tv/releases/latest)。",
+    "writing-standard-skills": "```bash\nnpx skills add webkubor/writing-standard-skills\n```",
+    "dev-skills": "```bash\nnpx skills add webkubor/dev-skills\n```",
+    "deadcode-reaper-skill": "```bash\nnpx skills add webkubor/deadcode-reaper-skill\n```",
+    "logo-brand-designer": "```bash\nnpx skills add webkubor/logo-brand-designer\n```",
+    "charmoji-sticker-skill": "```bash\nnpx skills add webkubor/charmoji-sticker-skill\n```",
+    "mlx-vlm-kit": "```bash\npipx install git+https://github.com/webkubor/mlx-vlm-kit.git\n```",
+    "vite-plugin-agent-eyes": "```bash\nnpm install -D vite-plugin-agent-eyes\n```",
+    "vite-plugin-refresh-guard": "```bash\nnpm install -D vite-plugin-refresh-guard\n```",
+    "ai-sse-kit": "```bash\nnpm install ai-sse-kit\n```",
+    "im-notify-kit": "```bash\nnpm install im-notify-kit\n```",
+}
+
+# 项目分散在几个账号下，按这个顺序找。
+OWNERS = ["webkubor", "supercli-site", "museav-ai", "xianling-music"]
 
 
 def fetch_repos():
     """每次运行都从 GitHub 拉取公开仓，避免依赖机器上的临时清单。"""
-    result = subprocess.run(
-        ["gh", "repo", "list", "webkubor", "--limit", "100", "--json",
-         "name,description,url,isPrivate,repositoryTopics"],
-        check=True, capture_output=True, text=True,
-    )
-    return sorted(
-        (repo for repo in json.loads(result.stdout) if not repo["isPrivate"]),
-        key=lambda repo: repo["name"].lower(),
-    )
+    repos = {}
+    for owner in OWNERS:
+        result = subprocess.run(
+            ["gh", "repo", "list", owner, "--visibility", "public", "--no-archived",
+             "--source", "--limit", "100", "--json", "name,description,url,repositoryTopics"],
+            check=True, capture_output=True, text=True,
+        )
+        for repo in json.loads(result.stdout):
+            if repo["name"] in META:
+                repos.setdefault(repo["name"], repo)
+    return sorted(repos.values(), key=lambda repo: repo["name"].lower())
 
 
 def main():
@@ -133,11 +178,13 @@ def main():
         name = r["name"]
         slug = name
         zh, keywords, icon = META.get(name, (name, "", "🧰"))
-        entry = table.get(repo_url(name))
+        url = r["url"]
+        path_name = url.removeprefix("https://github.com/")
+        entry = table.get(url)
         # README 场景表描述的是场景，不一定是仓库能力；正文以仓库官方简介为准。
         solve = DESC.get(name) or (r["description"] or (entry["solve"] if entry else "查看仓库说明"))
         # 安装命令以仓库当前 README 为准，避免场景表里的旧命令误导。
-        install = "安装与使用方法请以仓库 README 为准。"
+        install = INSTALL.get(name, "安装与使用方法请以仓库 README 为准。")
 
         topics = [topic["name"] for topic in (r["repositoryTopics"] or [])][:8]
         kw = [k for k in keywords.split(",") if k]
@@ -152,7 +199,7 @@ def main():
                 kws.append(k)
 
         # GitHub 简介有时中英双语；摘要只取中文段，避免首屏截断到一半英文。
-        summary = re.split(r"\s[/·—]\s(?=[A-Za-z])", solve, maxsplit=1)[0]
+        summary = re.split(r"\s[/·—]\s(?=[A-Za-z])", solve, maxsplit=1)[0].rstrip("。")
         desc_short = summary if len(summary) <= 90 else summary[:88] + "…"
         title = f"{zh} · {name}"
 
@@ -170,11 +217,14 @@ def main():
         md.append("")
         md.append(f"> {desc_short}")
         md.append("")
-        md.append(f"**仓库**：[github.com/webkubor/{name}](https://github.com/webkubor/{name})"
+        md.append(f"**仓库**：[github.com/{path_name}]({url})"
                   " · 开源项目")
         md.append("")
         md.append("---")
         md.append("")
+        if name in EXTRA:
+            md.append(EXTRA[name])
+            md.append("")
         md.append("## 它解决什么问题")
         md.append("")
         md.append(solve)
@@ -187,7 +237,7 @@ def main():
         md.append("")
         md.append(install)
         md.append("")
-        md.append(f"👉 **查看完整说明**：[github.com/webkubor/{name}](https://github.com/webkubor/{name})")
+        md.append(f"👉 **查看完整说明**：[github.com/{path_name}]({url})")
         md.append("")
         md.append("---")
         md.append("")
@@ -201,6 +251,13 @@ def main():
         with open(path, "w", encoding="utf8") as f:
             f.write("\n".join(md))
         written.append((slug, zh, len(kws)))
+
+    # 仓库已下线、归档或改名的，旧页面一并删掉（index.md 是手写的，保留）。
+    keep = {w[0] for w in written} | {"index"}
+    for f in os.listdir(OUT):
+        if f.endswith(".md") and f[:-3] not in keep:
+            os.remove(os.path.join(OUT, f))
+            print("已删除", f)
 
     print(json.dumps({"written": len(written)}, ensure_ascii=False))
     for w in written:

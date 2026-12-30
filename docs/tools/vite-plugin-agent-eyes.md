@@ -25,7 +25,9 @@ AI 写完前端，页面报错了你却只能对着空白页猜。这个 Vite �
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npm install -D vite-plugin-agent-eyes
+```
 
 👉 **查看完整说明**：[github.com/webkubor/vite-plugin-agent-eyes](https://github.com/webkubor/vite-plugin-agent-eyes)
 

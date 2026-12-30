@@ -122,7 +122,7 @@ npx skills add webkubor/logo-brand-designer
 或者用仓库自带的安装脚本（默认软链，改源码即时生效）：
 
 ```bash
-git clone git@github.com/webkubor/logo-brand-designer.git
+git clone https://github.com/webkubor/logo-brand-designer.git
 cd logo-brand-designer && ./install.sh
 ```
 

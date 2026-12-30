@@ -1,6 +1,6 @@
 ---
 title: "项目体检报告 · scorecard"
-description: "项目体检报告：给自己的开源项目做一次体检：GitHub 仓库状态、npm 包、线上网页一起查，输出带证据的成熟度报告和整改清单。不是打分游戏，是告诉你「离能被别人放心用还差什么」。。webkubor 开源项目。"
+description: "项目体检报告：给自己的开源项目做一次体检：GitHub 仓库状态、npm 包、线上网页一起查，输出带证据的成熟度报告和整改清单。不是打分游戏，是告诉你「离能被别人放心用还差什么」。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🩺 项目体检报告
 
-> 给自己的开源项目做一次体检：GitHub 仓库状态、npm 包、线上网页一起查，输出带证据的成熟度报告和整改清单。不是打分游戏，是告诉你「离能被别人放心用还差什么」。
+> 给自己的开源项目做一次体检：GitHub 仓库状态、npm 包、线上网页一起查，输出带证据的成熟度报告和整改清单。不是打分游戏，是告诉你「离能被别人放心用还差什么」
 
 **仓库**：[github.com/supercli-site/scorecard](https://github.com/supercli-site/scorecard) · 开源项目
 

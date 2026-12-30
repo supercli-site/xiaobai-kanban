@@ -4,7 +4,7 @@ description: "本地密钥库：把 API Key、Token、密码从明文文件挪�
 head:
   - - meta
     - name: keywords
-      content: "密钥管理,API Key 管理,.env 加密,secrets,密码存储,环境变量注入,agent-skills,ai-agent,developer-tools,encryption,secret-management,security,api-key-manager,kyvault,本地密钥库"
+      content: "密钥管理,API Key 管理,.env 加密,secrets,密码存储,环境变量注入,agent-skills,ai-agent,developer-tools,encryption,secret-management,security,api-key-manager,cli,kyvault,本地密钥库"
 ---
 
 # 🔐 本地密钥库
@@ -25,7 +25,13 @@ head:
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+桌面版（Mac / Windows 测试版）：[去官网下载](https://ky.webkubor.online/#install)。
+
+只要命令行：
+
+```bash
+cargo install kyvault
+```
 
 👉 **查看完整说明**：[github.com/webkubor/kyvault](https://github.com/webkubor/kyvault)
 

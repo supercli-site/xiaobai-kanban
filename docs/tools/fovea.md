@@ -1,15 +1,15 @@
 ---
-title: "fovea · fovea"
-description: "fovea：magpie gateway middleware: keep the recent window sharp, thin old history。webkubor 开源项目。"
+title: "magpie 上下文精简 · fovea"
+description: "magpie 上下文精简：magpie 的一个插件。聊得越久，每次发给模型的旧内容越多；它把最近的对话原样保留，把很早以前的内容精简掉，少花一些额度。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
-      content: "magpie,magpie-plugin,middleware,fovea"
+      content: "magpie 插件,上下文,省 token,历史对话,magpie,magpie-plugin,middleware,fovea,magpie 上下文精简"
 ---
 
-# 🧰 fovea
+# 👁️ magpie 上下文精简
 
-> magpie gateway middleware: keep the recent window sharp, thin old history
+> magpie 的一个插件。聊得越久，每次发给模型的旧内容越多；它把最近的对话原样保留，把很早以前的内容精简掉，少花一些额度
 
 **仓库**：[github.com/webkubor/fovea](https://github.com/webkubor/fovea) · 开源项目
 
@@ -17,11 +17,11 @@ head:
 
 ## 它解决什么问题
 
-magpie gateway middleware: keep the recent window sharp, thin old history — saccade drops old context on a new topic; evidence page included
+magpie 的一个插件。聊得越久，每次发给模型的旧内容越多；它把最近的对话原样保留，把很早以前的内容精简掉，少花一些额度。
 
 ## 相关搜索词
 
-magpie · magpie-plugin · middleware · fovea
+magpie 插件 · 上下文 · 省 token · 历史对话 · magpie · magpie-plugin · middleware · fovea
 
 ## 怎么用
 

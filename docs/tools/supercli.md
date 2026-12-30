@@ -1,6 +1,6 @@
 ---
 title: "CLI 工具目录 · supercli"
-description: "CLI 工具目录：命令行工具太多了，记不住名字就想不起来有这个功能。这个站按用途和厂商搜 CLI，配 GitHub Stars 快照排名，社区通过 PR 贡献——相当于给命令行工具装了一个应用商店。。webkubor 开源项目。"
+description: "CLI 工具目录：命令行工具太多了，记不住名字就想不起来有这个功能。这个站按用途和厂商搜 CLI，配 GitHub Stars 快照排名，社区通过 PR 贡献——相当于给命令行工具装了一个应用商店。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,9 +9,9 @@ head:
 
 # 📇 CLI 工具目录
 
-> 命令行工具太多了，记不住名字就想不起来有这个功能。这个站按用途和厂商搜 CLI，配 GitHub Stars 快照排名，社区通过 PR 贡献——相当于给命令行工具装了一个应用商店。
+> 命令行工具太多了，记不住名字就想不起来有这个功能。这个站按用途和厂商搜 CLI，配 GitHub Stars 快照排名，社区通过 PR 贡献——相当于给命令行工具装了一个应用商店
 
-**仓库**：[github.com/webkubor/supercli](https://github.com/webkubor/supercli) · 开源项目
+**仓库**：[github.com/supercli-site/supercli](https://github.com/supercli-site/supercli) · 开源项目
 
 ---
 
@@ -27,7 +27,7 @@ CLI 目录 · 命令行工具 · 工具搜索 · 命令行导航 · cli · cloud
 
 安装与使用方法请以仓库 README 为准。
 
-👉 **查看完整说明**：[github.com/webkubor/supercli](https://github.com/webkubor/supercli)
+👉 **查看完整说明**：[github.com/supercli-site/supercli](https://github.com/supercli-site/supercli)
 
 ---
 

@@ -1,0 +1,13 @@
+# 仓库下线、并入或改名后，旧介绍页的去处。改 scripts/gen-tool-pages.py 时同步这里。
+/docs/tools/ui-craft /docs/tools/dev-skills 301
+/docs/tools/pr-contributor-skill /docs/tools/dev-skills 301
+/docs/tools/release-sync-skill /docs/tools/dev-skills 301
+/docs/tools/reel-kit /docs/tools/muse-tv 301
+/docs/tools/dsh-env-inspector /docs/tools/path-guard 301
+/docs/tools/voxflow /docs/tools/ 302
+/docs/tools/facet /docs/tools/ 302
+/docs/tools/meridian /docs/tools/ 302
+/docs/tools/plugins /docs/tools/ 302
+/docs/tools/device-passport /docs/tools/ 302
+/docs/tools/suno-publisher /docs/tools/ 302
+/docs/tools/decision-flow /docs/tools/ 302

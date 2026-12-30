@@ -8,11 +8,14 @@
 - 用户需要一份跟着做就能上手的中文路径，而不是英文文档。
 
 ## 使用
-教程站直接访问（部署地址见 README）；`pnpm dev` 本地跑。
+教程站直接访问：https://xiaobai.supercli.site （完整文档索引：https://xiaobai.supercli.site/llms.txt ）；`pnpm dev` 本地跑。
+
+每周更新：实战短文（`docs/practice-*.md`）、站长的想法（`docs/owner-notes.md`）、可以直接装的 Skills（`docs/skills.md`）、最近更新（`docs/updates.md`）。
 
 ## 仓库导览（改代码去哪）
 - 站点源码（`index.md` / `docs/` / `catalog.md`）— 教程内容
 - `wrangler.toml` — Cloudflare 部署配置
+- 每周更新步骤与发布前检查见 `CONTRIBUTING.md`
 - 协作规矩见 `AGENTS.md`
 
 ## 关键约束

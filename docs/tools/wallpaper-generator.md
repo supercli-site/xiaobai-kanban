@@ -1,6 +1,6 @@
 ---
 title: "壁纸编辑器 · wallpaper-generator"
-description: "壁纸编辑器：浏览器壁纸编辑器：为多设备制作壁纸，添加文字/图片水印、复用模板并导出 PNG，本地处理图片。。webkubor 开源项目。"
+description: "壁纸编辑器：浏览器壁纸编辑器：为多设备制作壁纸，添加文字/图片水印、复用模板并导出 PNG，本地处理图片。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🖼️ 壁纸编辑器
 
-> 浏览器壁纸编辑器：为多设备制作壁纸，添加文字/图片水印、复用模板并导出 PNG，本地处理图片。
+> 浏览器壁纸编辑器：为多设备制作壁纸，添加文字/图片水印、复用模板并导出 PNG，本地处理图片
 
 **仓库**：[github.com/webkubor/wallpaper-generator](https://github.com/webkubor/wallpaper-generator) · 开源项目
 

@@ -73,7 +73,7 @@ Agent 收到你的需求，永远是这四步循环：
 
 ### 这个看板用哪个？
 
-这个看板的主仓库在 **GitHub**（`github.com/webkubor/xiaobai-kanban`）。但你**不需要记**——你只要对 Agent 说「帮我提交到 GitLab」或「帮我提交到 GitHub」，Agent 自己知道去哪个网址。
+这个看板的主仓库在 **GitHub**（`github.com/supercli-site/xiaobai-kanban`）。但你**不需要记**——你只要对 Agent 说「帮我提交到 GitLab」或「帮我提交到 GitHub」，Agent 自己知道去哪个网址。
 
 ---
 
@@ -109,7 +109,7 @@ Agent 收到你的需求，永远是这四步循环：
 ### 最容易被卡住的两件事（提前知道，不慌）
 
 - **「main 分支被保护了，推不上去」** → 这是网站的保护锁，不是你的错。照 [README 常见踩坑](../README.md#常见踩坑) 解一下就好。
-- **「我没有权限」** → 你的账号还没被加进群组/仓库。找 Owner（这个看板里是 webkubor）加一下。
+- **「我没有权限」** → 你的账号还没被加进群组/仓库。找仓库的主人加一下。
 
 ---
 

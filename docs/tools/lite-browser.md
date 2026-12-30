@@ -1,6 +1,6 @@
 ---
 title: "轻量浏览器自动化 · lite-browser"
-description: "轻量浏览器自动化：给 AI Agent 用的浏览器自动化 CLI：直接用 Chrome DevTools Protocol 操控真实浏览器，会话可复用、多 Agent 之间隔离、随时能交回给人接…。webkubor 开源项目。"
+description: "轻量浏览器自动化：给 Agent 准备的一个单独浏览器，跟你自己平时用的分开。Agent 用它看网页、收测试邮件，你的登录和书签不受影响。有桌面版（预览），也可以自己部署。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🌐 轻量浏览器自动化
 
-> 给 AI Agent 用的浏览器自动化 CLI：直接用 Chrome DevTools Protocol 操控真实浏览器，会话可复用、多 Agent 之间隔离、随时能交回给人接…
+> 给 Agent 准备的一个单独浏览器，跟你自己平时用的分开。Agent 用它看网页、收测试邮件，你的登录和书签不受影响。有桌面版（预览），也可以自己部署
 
 **仓库**：[github.com/webkubor/lite-browser](https://github.com/webkubor/lite-browser) · 开源项目
 
@@ -17,7 +17,7 @@ head:
 
 ## 它解决什么问题
 
-给 AI Agent 用的浏览器自动化 CLI：直接用 Chrome DevTools Protocol 操控真实浏览器，会话可复用、多 Agent 之间隔离、随时能交回给人接手。支持 MCP 接入。
+给 Agent 准备的一个单独浏览器，跟你自己平时用的分开。Agent 用它看网页、收测试邮件，你的登录和书签不受影响。有桌面版（预览），也可以自己部署。
 
 ## 相关搜索词
 

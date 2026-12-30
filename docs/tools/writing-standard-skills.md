@@ -25,7 +25,9 @@ head:
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npx skills add webkubor/writing-standard-skills
+```
 
 👉 **查看完整说明**：[github.com/webkubor/writing-standard-skills](https://github.com/webkubor/writing-standard-skills)
 

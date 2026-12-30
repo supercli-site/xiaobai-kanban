@@ -25,7 +25,9 @@ SSE · 流式输出 · 打字机效果 · 打字机式回答 · 前端流式 · 
 
 ## 怎么用
 
-安装与使用方法请以仓库 README 为准。
+```bash
+npm install ai-sse-kit
+```
 
 👉 **查看完整说明**：[github.com/webkubor/ai-sse-kit](https://github.com/webkubor/ai-sse-kit)
 

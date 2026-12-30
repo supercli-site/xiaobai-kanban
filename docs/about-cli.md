@@ -113,7 +113,7 @@ git push origin main    # 推到网上
 
 **为什么 AI 离不了它**：AI 要读你飞书里的需求文档、要往群里发通知、要查多维表格里的数据——都靠 `lark-cli`。**飞书是你和 AI 之间传递「需求」和「结果」的桥。**
 
-> ⚠️ 飞书 CLI 的装法：`lark-cli`（命令是 `lark-cli`，飞书和 Lark 是同一套 CLI，选对应版本登录）。登录一次要你在浏览器点授权，之后 AI 就能一直用。
+> ⚠️ 飞书 CLI 的装法（要先有 Node.js）：依次运行 `npx @larksuite/cli@latest install`、`lark-cli config init`、`lark-cli auth login --recommend`。飞书和 Lark 用的是同一套。登录时要你在浏览器点授权，过期了再点一次。
 
 ### 三张图拼起来：AI 的完整工作流
 
@@ -142,7 +142,7 @@ git push origin main    # 推到网上
 | 看 GitLab 上有啥活 | 「帮我看看 GitLab 上有哪些待办」 | `glab api ...` |
 | 去开源项目提个 bug | 「帮我去 xx 项目提个 issue：标题 xxx，内容 xxx」 | `gh issue create ...` |
 | 读飞书文档 | 「帮我把这个飞书文档读出来：<链接>」 | `lark-cli docs +fetch ...` |
-| 在飞书群发消息 | 「帮我在 xx 群发一条消息：xxx」 | `lark-cli im +send ...` |
+| 在飞书群发消息 | 「帮我在 xx 群发一条消息：xxx」 | `lark-cli im +messages-send ...` |
 
 **你要做的只有两件：说清楚要什么结果 + 给对位置（链接/群名/仓库名）。**
 

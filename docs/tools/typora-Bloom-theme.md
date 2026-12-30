@@ -1,6 +1,6 @@
 ---
 title: "Typora Bloom 主题集 · typora-Bloom-theme"
-description: "Typora Bloom 主题集：Typora Markdown 主题集：24 套明暗主题，面向长文写作与阅读，采用 OKLCH 配色。。webkubor 开源项目。"
+description: "Typora Bloom 主题集：Typora Markdown 主题集：24 套明暗主题，面向长文写作与阅读，采用 OKLCH 配色。webkubor 开源项目。"
 head:
   - - meta
     - name: keywords
@@ -9,7 +9,7 @@ head:
 
 # 🌸 Typora Bloom 主题集
 
-> Typora Markdown 主题集：24 套明暗主题，面向长文写作与阅读，采用 OKLCH 配色。
+> Typora Markdown 主题集：24 套明暗主题，面向长文写作与阅读，采用 OKLCH 配色
 
 **仓库**：[github.com/webkubor/typora-Bloom-theme](https://github.com/webkubor/typora-Bloom-theme) · 开源项目
 
