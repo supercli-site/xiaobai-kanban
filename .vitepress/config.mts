@@ -262,7 +262,6 @@ export default defineConfig({
             text: '给 Agent 添帮手',
             collapsed: true,
             items: [
-              { text: 'Agent 浏览器', link: '/docs/tools/lite-browser' },
               { text: '本地视觉模型', link: '/docs/tools/mlx-vlm-kit' },
               { text: 'DSH 素材库', link: '/docs/tools/dsh-museav-assets' },
               { text: 'DSH 主题', link: '/docs/tools/dsh-bloom-theme' }
