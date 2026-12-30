@@ -25,9 +25,7 @@ head:
 
 ## 怎么用
 
-```bash
-npx skills add webkubor/dev-skills
-```
+这是一个 Skill。什么时候用、怎么装，看 Skills 清单：[写代码和协作](/docs/skills#写代码和协作)、[做图和设计](/docs/skills#做图和设计)。
 
 👉 **查看完整说明**：[github.com/webkubor/dev-skills](https://github.com/webkubor/dev-skills)
 

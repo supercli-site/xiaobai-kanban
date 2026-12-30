@@ -25,9 +25,7 @@ head:
 
 ## 怎么用
 
-```bash
-npx skills add webkubor/charmoji-sticker-skill
-```
+这是一个 Skill。什么时候用、怎么装，看 Skills 清单：[做图和设计](/docs/skills#做图和设计)。
 
 👉 **查看完整说明**：[github.com/webkubor/charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)
 

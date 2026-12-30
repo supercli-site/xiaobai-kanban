@@ -78,18 +78,21 @@ export default defineConfig({
     nav: [
       { text: '🏠 首页', link: '/' },
       { text: '👤 小白入口', link: '/README' },
-      { text: '🆕 最近更新', link: '/docs/updates' },
       {
         text: '📚 教程',
         items: [
+          { text: '🧭 新手入口', link: '/docs/what-is-agent' },
+          { text: '🚀 快速上手', link: '/docs/about-cli' },
+          { text: '🛠️ 进阶技能', link: '/docs/from-zero-to-shipped' },
           { text: '🎵 vibe coding 主线', link: '/docs/vibe-coding-path' },
           { text: '🧪 真事里学', link: '/docs/practice-what-is-done' },
-          { text: '💰 先用免费模型', link: '/docs/magpie' },
+          { text: '💰 省钱与配置', link: '/docs/magpie' },
           { text: '📑 全部目录', link: '/catalog' }
         ]
       },
       { text: '🧩 Skills', link: '/docs/skills' },
       { text: '🧰 工具箱', link: '/docs/tools/index' },
+      { text: '🆕 最近更新', link: '/docs/updates' },
       {
         text: '💬 关于',
         items: [
@@ -101,15 +104,7 @@ export default defineConfig({
     ],
 
     sidebar: [
-      {
-        text: '🆕 每周更新',
-        collapsed: false,
-        items: [
-          { text: '最近更新', link: '/docs/updates' },
-          { text: '站长的想法', link: '/docs/owner-notes' },
-          { text: '可以直接装的 Skills', link: '/docs/skills' }
-        ]
-      },
+      { text: '🆕 最近更新', link: '/docs/updates' },
       {
         text: '🧭 新手入口（从这里开始）',
         collapsed: false,
@@ -166,41 +161,136 @@ export default defineConfig({
           { text: '🔌 装上 magpie：先用免费模型', link: '/docs/magpie' }
         ]
       },
+      // Skills 和工具箱共用一套用途分类名，规则见 CONTRIBUTING.md「按用途归类」。
       {
-        text: '🧰 开源工具箱',
+        text: '🧩 Skills（给 Agent 加本事）',
         collapsed: false,
         items: [
-          { text: '📦 工具总目录', link: '/docs/tools/index' },
-          { text: '品牌设计 Skill · 真实案例', link: '/docs/brand-design' },
-          { text: '🎨 出图：MUSE AV 与 CLI', link: '/docs/tools/museav-cli' },
-          { text: '🔌 DSH 模型管理插件', link: '/docs/tools/dsh-llm-hub' },
-          { text: '🖼️ 免费图床', link: '/docs/tools/free-imgbed' },
-          { text: '🔐 密钥库 kyvault', link: '/docs/tools/kyvault' },
-          { text: '🔍 PATH 诊断', link: '/docs/tools/path-guard' },
-          { text: '👁️ 前端自愈遥测', link: '/docs/tools/vite-plugin-agent-eyes' },
-          { text: '🩺 项目体检', link: '/docs/tools/scorecard' },
-          { text: '🌐 浏览器自动化', link: '/docs/tools/lite-browser' },
-          { text: '📇 CLI 工具目录', link: '/docs/tools/supercli' },
-          { text: '📮 Mac 邮箱 Wicket', link: '/docs/tools/wicket' },
-          { text: '🤝 开发协作 dev-skills', link: '/docs/tools/dev-skills' }
+          { text: '全部 Skills', link: '/docs/skills' },
+          { text: '写东西', link: '/docs/skills#写东西' },
+          { text: '做图和设计', link: '/docs/skills#做图和设计' },
+          { text: '写代码和协作', link: '/docs/skills#写代码和协作' },
+          { text: '办公和邮件', link: '/docs/skills#办公和邮件' },
+          { text: '整理和清理', link: '/docs/skills#整理和清理' },
+          { text: '真实案例：品牌设计', link: '/docs/brand-design' }
         ]
       },
       {
-        text: '🧑‍💼 角色指南',
+        text: '🧰 工具箱（按用途找）',
         collapsed: false,
         items: [
-          { text: '🏠 首页（我是哪一类？）', link: '/' },
-          { text: '👤 小白用户 → README', link: '/README' },
-          { text: '🤖 AI Agent → AGENTS.md', link: '/AGENTS' },
-          { text: '📑 目录索引 → catalog', link: '/catalog' }
+          { text: '工具总目录', link: '/docs/tools/index' },
+          {
+            text: '写东西',
+            collapsed: true,
+            items: [
+              { text: '写作规范', link: '/docs/tools/writing-standard-skills' },
+              { text: 'Typora 写作主题', link: '/docs/tools/typora-Bloom-theme' }
+            ]
+          },
+          {
+            text: '做图和设计',
+            collapsed: true,
+            items: [
+              { text: '出图：MUSE AV 与 CLI', link: '/docs/tools/museav-cli' },
+              { text: 'Logo 设计', link: '/docs/tools/logo-brand-designer' },
+              { text: '微信表情包', link: '/docs/tools/charmoji-sticker-skill' },
+              { text: '聊天效果图', link: '/docs/tools/chat-mood-gen' },
+              { text: '壁纸编辑器', link: '/docs/tools/wallpaper-generator' },
+              { text: '免费图床', link: '/docs/tools/free-imgbed' }
+            ]
+          },
+          {
+            text: '做视频和音乐',
+            collapsed: true,
+            items: [
+              { text: '短剧与短视频 muse·tv', link: '/docs/tools/muse-tv' },
+              { text: '简谱编辑器', link: '/docs/tools/jianpu-editor' }
+            ]
+          },
+          {
+            text: '写代码和协作',
+            collapsed: true,
+            items: [
+              { text: '开发协作 dev-skills', link: '/docs/tools/dev-skills' },
+              { text: '看前端报错 Agent Eyes', link: '/docs/tools/vite-plugin-agent-eyes' },
+              { text: '新版本提醒', link: '/docs/tools/vite-plugin-refresh-guard' },
+              { text: 'AI 流式接收', link: '/docs/tools/ai-sse-kit' },
+              { text: 'AI 状态球', link: '/docs/tools/ai-orb' },
+              { text: '项目体检', link: '/docs/tools/scorecard' }
+            ]
+          },
+          {
+            text: '办公和邮件',
+            collapsed: true,
+            items: [
+              { text: 'Mac 邮箱 Wicket', link: '/docs/tools/wicket' },
+              { text: '飞书 / 企微通知', link: '/docs/tools/im-notify-kit' }
+            ]
+          },
+          {
+            text: '整理和清理',
+            collapsed: true,
+            items: [
+              { text: '死代码清理', link: '/docs/tools/deadcode-reaper-skill' },
+              { text: '本机 skill 清单', link: '/docs/tools/skillhub' }
+            ]
+          },
+          {
+            text: '省钱和看用量',
+            collapsed: true,
+            items: [
+              { text: '套餐比价', link: '/docs/tools/awesome-coding-plan' },
+              { text: 'Claude 用量状态栏', link: '/docs/tools/claude-usage-statusline' },
+              { text: 'DSH 模型管理', link: '/docs/tools/dsh-llm-hub' },
+              { text: 'Agent 用量称重', link: '/docs/tools/harnessweight' },
+              { text: '上下文精简 fovea', link: '/docs/tools/fovea' }
+            ]
+          },
+          {
+            text: '密钥和装软件',
+            collapsed: true,
+            items: [
+              { text: '密钥库 kyvault', link: '/docs/tools/kyvault' },
+              { text: 'PATH 诊断', link: '/docs/tools/path-guard' },
+              { text: '命令行工具目录', link: '/docs/tools/supercli' }
+            ]
+          },
+          {
+            text: '给 Agent 添帮手',
+            collapsed: true,
+            items: [
+              { text: 'Agent 浏览器', link: '/docs/tools/lite-browser' },
+              { text: '本地视觉模型', link: '/docs/tools/mlx-vlm-kit' },
+              { text: 'DSH 素材库', link: '/docs/tools/dsh-museav-assets' },
+              { text: 'DSH 主题', link: '/docs/tools/dsh-bloom-theme' }
+            ]
+          },
+          {
+            text: '站长的网站',
+            collapsed: true,
+            items: [
+              { text: '个人工具总站', link: '/docs/tools/webkubor' },
+              { text: '小白看板', link: '/docs/tools/xiaobai-kanban' }
+            ]
+          }
         ]
       },
       {
-        text: '💬 关于我们 / 答疑',
+        text: '💬 关于',
         collapsed: false,
         items: [
           { text: '我们是谁、靠什么活着', link: '/docs/about' },
-          { text: '卡住了？加客服（答疑免费）', link: '/docs/about#卡住了-直接问' }
+          { text: '卡住了？加客服（答疑免费）', link: '/docs/about#卡住了-直接问' },
+          { text: '站长的想法', link: '/docs/owner-notes' }
+        ]
+      },
+      {
+        text: '🤖 给 Agent',
+        collapsed: false,
+        items: [
+          { text: 'AGENTS.md 操作手册', link: '/AGENTS' },
+          { text: '全部目录', link: '/catalog' }
         ]
       }
     ],

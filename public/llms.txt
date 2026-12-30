@@ -11,11 +11,6 @@
 站点：https://xiaobai.supercli.site
 仓库：https://github.com/supercli-site/xiaobai-kanban
 
-## 品牌设计 Skill 实战
-
-- [品牌设计过程](/docs/brand-design.md): logo-brand-designer 的实际案例，含颜色来源、四款风格、深浅 SVG 与小尺寸检查。新渐变色是设计提案，尚非已批准品牌规范。
-- [品牌设计 Skill](https://github.com/webkubor/logo-brand-designer): 开源源码与安装方式。
-
 ## AI Agent 入口（首选）
 
 - [AGENTS.md](/AGENTS.md): Agent 操作手册。先认清自己是哪种 Agent（Hermes Agent / OpenClaw / Claude Code / Codex），再做环境自检、按步骤提交代码、带不懂代码的用户。**收到任务先读这份。**
@@ -59,25 +54,35 @@
 - [活干完了，让 Agent 把场子收拾干净](/docs/practice-clean-up.md): 测试打开的 App、浏览器和服务，谁开的谁关
 - [手里好几个 Agent，活怎么分才不浪费额度](/docs/practice-split-work.md): 先看余量，再按难度分活
 - [规矩加太多，反而卡住自己](/docs/practice-too-many-rules.md): 哪些规则该留、该删、该换成自动检查
-- [站长的想法](/docs/owner-notes.md): 站长真说过的话、真做过的决定，每条有日期
 
-### 🧩 Skills
+## 🧩 Skills（给 Agent 加本事，按用途分类）
 
-- [可以直接装的 Skills](/docs/skills.md): 每个写明解决什么问题、什么时候用、怎么装，安装命令实测过
+- [可以直接装的 Skills](/docs/skills.md): 分成 写东西、做图和设计、写代码和协作、办公和邮件、整理和清理 五类；每个写明解决什么问题、什么时候用、怎么装
+- [真实案例：品牌设计](/docs/brand-design.md): logo-brand-designer 的实际案例，含颜色来源、四款风格、深浅 SVG 与小尺寸检查。新渐变色是设计提案，尚非已批准品牌规范
 
-### 🆕 最近更新
+## 🧰 工具箱（按用途找，分类名与 Skills 同一套）
+
+- [工具目录](/docs/tools/index.md): 全部公开仓库，每个项目有独立介绍页和中文搜索词
+- 写东西: [写作规范](/docs/tools/writing-standard-skills.md)、[Typora 写作主题](/docs/tools/typora-Bloom-theme.md)
+- 做图和设计: [出图：MUSE AV 与 CLI](/docs/tools/museav-cli.md)、[Logo 设计](/docs/tools/logo-brand-designer.md)、[微信表情包](/docs/tools/charmoji-sticker-skill.md)、[聊天效果图](/docs/tools/chat-mood-gen.md)、[壁纸编辑器](/docs/tools/wallpaper-generator.md)、[免费图床](/docs/tools/free-imgbed.md)
+- 做视频和音乐: [短剧与短视频 muse·tv](/docs/tools/muse-tv.md)、[简谱编辑器](/docs/tools/jianpu-editor.md)
+- 写代码和协作: [开发协作 dev-skills](/docs/tools/dev-skills.md)、[看前端报错 Agent Eyes](/docs/tools/vite-plugin-agent-eyes.md)、[新版本提醒](/docs/tools/vite-plugin-refresh-guard.md)、[AI 流式接收](/docs/tools/ai-sse-kit.md)、[AI 状态球](/docs/tools/ai-orb.md)、[项目体检](/docs/tools/scorecard.md)
+- 办公和邮件: [Mac 邮箱 Wicket](/docs/tools/wicket.md)、[飞书 / 企微通知](/docs/tools/im-notify-kit.md)
+- 整理和清理: [死代码清理](/docs/tools/deadcode-reaper-skill.md)、[本机 skill 清单](/docs/tools/skillhub.md)
+- 省钱和看用量: [套餐比价](/docs/tools/awesome-coding-plan.md)、[Claude 用量状态栏](/docs/tools/claude-usage-statusline.md)、[DSH 模型管理](/docs/tools/dsh-llm-hub.md)、[Agent 用量称重](/docs/tools/harnessweight.md)、[上下文精简 fovea](/docs/tools/fovea.md)
+- 密钥和装软件: [密钥库 kyvault](/docs/tools/kyvault.md)、[PATH 诊断](/docs/tools/path-guard.md)、[命令行工具目录](/docs/tools/supercli.md)
+- 给 Agent 添帮手: [Agent 浏览器](/docs/tools/lite-browser.md)、[本地视觉模型](/docs/tools/mlx-vlm-kit.md)、[DSH 素材库](/docs/tools/dsh-museav-assets.md)、[DSH 主题](/docs/tools/dsh-bloom-theme.md)
+- 站长的网站: [个人工具总站](/docs/tools/webkubor.md)、[小白看板](/docs/tools/xiaobai-kanban.md)
+
+## 🆕 最近更新
 
 - [最近更新](/docs/updates.md): 按日期倒序，新写了什么、改了什么
 
-## 开源工具箱
-
-- [工具目录](/docs/tools/index.md): 按场景查找全部公开仓库，每个项目有独立介绍页和中文搜索词
-- [免费图床 free-imgbed](/docs/tools/free-imgbed.md): GitHub 图片托管与 jsDelivr 图片链接；仓库 https://github.com/webkubor/free-imgbed
-
-## 关于我们 / 答疑
+## 💬 关于
 
 - [关于我们](/docs/about.md): 这个站是谁做的、相信什么、为什么免费、靠什么活着（哪些收费哪些永远免费）
 - [加客服答疑](/docs/about.md): 装不上、报错看不懂、不知道装哪个模型 → 扫码问。答疑免费，不绑定任何工具
+- [站长的想法](/docs/owner-notes.md): 站长真说过的话、真做过的决定，每条有日期
 
 ## 目录与索引
 

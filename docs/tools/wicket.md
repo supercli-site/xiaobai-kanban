@@ -27,6 +27,8 @@ Mac 邮箱 · 验证码 · 多账号邮箱 · Gmail · QQ 邮箱 · 163 邮箱 �
 
 Mac（Apple 芯片，macOS 11 以上）：[去官网下载](https://wicket.webkubor.online/#install)。
 
+想让 Agent 帮你看邮件，看 Skills 清单：[办公和邮件](/docs/skills#办公和邮件)。
+
 👉 **查看完整说明**：[github.com/webkubor/wicket](https://github.com/webkubor/wicket)
 
 ---

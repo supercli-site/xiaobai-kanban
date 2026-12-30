@@ -160,7 +160,7 @@ git push origin main    # 推到网上
 
 ## 下一步
 
-- 👉 想动手装：[README 第一步：安装 CLI 工具](../README.md#第一步安装-cli-工具)
+- 👉 想动手装：[README 第一步：安装 CLI 工具](../README.md#第一步-安装-cli-工具)
 - 👉 想懂命令怎么「说」：[从零到上线 → 命令是什么](./from-zero-to-shipped.md)
 - 👉 遇到不懂的词：[术语大白话词典](./glossary.md)
 - 👉 回到首页：[README](../README.md)

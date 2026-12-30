@@ -19,14 +19,22 @@
 | 编号 | 章节 | 你能学到什么 |
 |:--:|------|-------------|
 | 06 | [认识 CLI：AI 的手脚](./docs/about-cli.md) | CLI 是什么、为什么 AI 离不了它、GitLab/GitHub/飞书三个 CLI 各管什么 |
-| 07 | [环境自检](./README.md#第零步自检) | 30 秒检查你的电脑准备好了没 |
-| 08 | [安装工具](./README.md#第一步安装-cli-工具) | 装 Git、GitLab CLI、GitHub CLI |
-| 09 | [登录配置](./README.md#第二步登录) | Token 申请 + 安全存储 |
-| 10 | [Git 工作流](./README.md#第三步gitflow-工作流) | 每天怎么用 Git 干活 |
+| 07 | [环境自检](./README.md#第零步-自检) | 30 秒检查你的电脑准备好了没 |
+| 08 | [安装工具](./README.md#第一步-安装-cli-工具) | 装 Git、GitLab CLI、GitHub CLI |
+| 09 | [登录配置](./README.md#第二步-登录) | 在浏览器里点一下授权就行 |
+| 10 | [Git 工作流](./README.md#第三步-gitflow-工作流) | 每天怎么用 Git 干活 |
+
+## 🛠️ 进阶技能
+
+| 编号 | 章节 | 你能学到什么 |
+|:--:|------|-------------|
+| 11 | [从零到上线：一条完整心智链](./docs/from-zero-to-shipped.md) | Agent 是什么 · GitLab/GitHub 区别 · 提交代码 · 认识代码 · Web/代码工程 · 开发循环 · 说命令 |
+| 12 | [怎么把需求讲清楚](./docs/how-to-write-requirements.md) | ⭐ 最重要：背景+目标+范围+验收，填空模板 + 自检清单 |
+| 13 | [Agent 邮箱](./docs/mail.md) | 申请 Agent 邮箱 + 收发邮件 |
 
 ## 🎵 vibe coding 主线（会用 AI 写代码的看这条）
 
-> 前面的 01~15 教你**入门**。这条主线教你**用好**——
+> 前面的 01~13 教你**入门**。这条主线教你**用好**——
 > 已经能让 AI 写代码，但总觉得来回改很多轮还差点意思，你缺的是节奏感。
 
 | 编号 | 章节 | 你能学到什么 |
@@ -45,9 +53,6 @@
 | P2 | [活干完了，让 Agent 把场子收拾干净](./docs/practice-clean-up.md) | 测试打开的东西谁开谁关 |
 | P3 | [手里好几个 Agent，活怎么分才不浪费额度](./docs/practice-split-work.md) | 先看余量，再按难度分 |
 | P4 | [规矩加太多，反而卡住自己](./docs/practice-too-many-rules.md) | 哪些规则该留、该删、该换成自动检查 |
-| 💭 | [站长的想法](./docs/owner-notes.md) | 站长真说过的话、真做过的决定 |
-| 🧩 | [可以直接装的 Skills](./docs/skills.md) | 解决什么问题、什么时候用、怎么装 |
-| 🆕 | [最近更新](./docs/updates.md) | 按日期看新写了什么、改了什么 |
 
 ## 💰 省钱与配置（不想花钱的看这条）
 
@@ -59,23 +64,23 @@
 > 很多人以为必须先订阅 Claude Code / Codex（约 20 美元一个月），还没开始就放弃了。
 > 其实可以先用智谱的免费模型试，合适了再花钱。
 
-## 🛠️ 进阶技能
+## 🧩 Skills（给 Agent 加本事）
 
-| 编号 | 章节 | 你能学到什么 |
-|:--:|------|-------------|
-| 11 | [从零到上线：一条完整心智链](./docs/from-zero-to-shipped.md) | Agent 是什么 · GitLab/GitHub 区别 · 提交代码 · 认识代码 · Web/代码工程 · 开发循环 · 说命令 |
-| 12 | [怎么把需求讲清楚](./docs/how-to-write-requirements.md) | ⭐ 最重要：背景+目标+范围+验收，填空模板 + 自检清单 |
-| 13 | [Agent 邮箱](./docs/mail.md) | 申请 Agent 邮箱 + 收发邮件 |
-| 14 | [Agent 配合手册](./AGENTS.md) | Agent 怎么读 AGENTS.md 执行任务 |
-| 15 | 自动化部署 | 代码推上去自动上线 | 📝 待写 |
+每个写明解决什么问题、什么时候用、怎么装，见 [Skills 清单](./docs/skills.md)。
 
-## 品牌设计 Skill 实战
+| 用途 | 能装什么 |
+|------|-------------|
+| [写东西](./docs/skills.md#写东西) | 写文章、写汇报、回消息 |
+| [做图和设计](./docs/skills.md#做图和设计) | 做页面、Logo、微信表情 |
+| [写代码和协作](./docs/skills.md#写代码和协作) | 想清楚需求、中文用 Git、写代码先计划后验证 |
+| [办公和邮件](./docs/skills.md#办公和邮件) | Word、PDF、PPT、Excel、看邮件 |
+| [整理和清理](./docs/skills.md#整理和清理) | 清掉没用的代码和文件 |
 
-[看小白看板自己的标识设计过程](./docs/brand-design.md)：品牌色来源、四款方案、深浅 SVG 和小尺寸渲染对比；[开源 Skill](https://github.com/webkubor/logo-brand-designer) 可安装到自己的 Agent。
+真实案例：[看小白看板自己的标识设计过程](./docs/brand-design.md)：品牌色来源、四款方案、深浅 SVG 和小尺寸渲染对比；[开源 Skill](https://github.com/webkubor/logo-brand-designer) 可安装到自己的 Agent。
 
-## 🧰 配套工具：遇到这个场景就装这个
+## 🧰 工具箱（按用途找）
 
-全部公开仓库、中文关键词和单独介绍页见 [开源工具箱](./docs/tools/index.md)。
+全部公开仓库、中文关键词和单独介绍页见 [工具箱](./docs/tools/index.md)，分类：[写东西](./docs/tools/index.md#写东西) · [做图和设计](./docs/tools/index.md#做图和设计) · [做视频和音乐](./docs/tools/index.md#做视频和音乐) · [写代码和协作](./docs/tools/index.md#写代码和协作) · [办公和邮件](./docs/tools/index.md#办公和邮件) · [整理和清理](./docs/tools/index.md#整理和清理) · [省钱和看用量](./docs/tools/index.md#省钱和看用量) · [密钥和装软件](./docs/tools/index.md#密钥和装软件) · [给 Agent 添帮手](./docs/tools/index.md#给-agent-添帮手) · [站长的网站](./docs/tools/index.md#站长的网站)。
 想找图片托管？直接看 [免费图床 free-imgbed](./docs/tools/free-imgbed.md)。
 
 | 接下来想做 | 推荐入口 |
@@ -90,21 +95,34 @@
 
 > 完整清单（含安装方法）见 [README 的工具箱](./README.md#🔧-我做的工具-按你会遇到的场景挑)。
 
-| 你遇到 | 用这个 | 直接打开 / 安装 |
-|------|------|------|
-| Token、密码不知道该放哪 | **kyvault** | [下载桌面版](https://ky.webkubor.online/#install)，或 `cargo install kyvault` |
-| 不知道项目还有哪些要补 | **scorecard** | [网页直接用](https://scorecard.supercli.site)，不用装 |
-| 要出封面 / 配图 / 表情包 | **MUSE AV** | [museav.top](https://museav.top) 注册即用 |
-| 想把微信聊天做成效果图 | **chat-mood-gen** | [wechat.webkubor.online](https://wechat.webkubor.online) |
-| Agent 改完代码看不出对不对 | **Agent Eyes** | `npm i -D vite-plugin-agent-eyes` |
-| 页面不好看、字看不清 | **ui-design** | `npx skills add webkubor/dev-skills --skill ui-design` |
-| 发新版后用户还在用旧页面 | **refresh-guard** | `npm i -D vite-plugin-refresh-guard` |
-| 想在 Mac 上做短视频、短剧 | **muse·tv** | [下载](https://github.com/museav-ai/muse-tv/releases/latest) |
-| 验证码要在好几个邮箱里翻 | **Wicket** | [下载](https://wicket.webkubor.online/#install) |
-| 写长文嫌 Typora 默认主题累 | **Bloom** | [bloom.webkubor.online](https://bloom.webkubor.online/) |
+| 用途 | 你遇到 | 用这个 | 直接打开 / 安装 |
+|------|------|------|------|
+| 写东西 | 写长文嫌 Typora 默认主题累 | **Bloom** | [bloom.webkubor.online](https://bloom.webkubor.online/) |
+| 做图和设计 | 要出封面 / 配图 / 表情包 | **MUSE AV** | [museav.top](https://museav.top) 注册即用 |
+| 做图和设计 | 想把微信聊天做成效果图 | **chat-mood-gen** | [wechat.webkubor.online](https://wechat.webkubor.online) |
+| 做图和设计 | 页面不好看、字看不清 | **ui-design** | `npx skills add webkubor/dev-skills --skill ui-design` |
+| 做视频和音乐 | 想在 Mac 上做短视频、短剧 | **muse·tv** | [下载](https://github.com/museav-ai/muse-tv/releases/latest) |
+| 写代码和协作 | 不知道项目还有哪些要补 | **scorecard** | [网页直接用](https://scorecard.supercli.site)，不用装 |
+| 写代码和协作 | Agent 改完代码看不出对不对 | **Agent Eyes** | `npm i -D vite-plugin-agent-eyes` |
+| 写代码和协作 | 发新版后用户还在用旧页面 | **refresh-guard** | `npm i -D vite-plugin-refresh-guard` |
+| 办公和邮件 | 验证码要在好几个邮箱里翻 | **Wicket** | [下载](https://wicket.webkubor.online/#install) |
+| 密钥和装软件 | Token、密码不知道该放哪 | **kyvault** | [下载桌面版](https://ky.webkubor.online/#install)，或 `cargo install kyvault` |
 
 > 看不懂 `npm i` / `cargo install`？先看 [认识 CLI：AI 的手脚](./docs/about-cli.md)。
 > 或者直接把命令丢给你的 Agent：「帮我装这个」。
+
+## 🆕 最近更新
+
+按日期看新写了什么、改了什么：[最近更新](./docs/updates.md)。
+
+## 💬 关于
+
+| 想知道 | 去哪看 |
+|--------|--------|
+| 这个站是谁做的、为什么免费 | [关于我们](./docs/about.md) |
+| 我们靠什么活着（哪些收费、哪些永远免费） | [关于我们 · 收入来源](./docs/about.md#这些内容为什么免费) |
+| 装不上 / 报错看不懂，想找人看 | [加客服答疑](./docs/about.md#卡住了-直接问) |
+| 站长自己怎么想 | [站长的想法](./docs/owner-notes.md) |
 
 ## 🧑‍💼 角色指南
 
@@ -114,14 +132,6 @@
 | 🎵 会用 AI 写代码的人 | [vibe coding 主线](./docs/vibe-coding-path.md) | 已经能写代码，想学怎么写得又快又准 |
 | 🤖 AI Agent | [AGENTS.md](./AGENTS.md) | Agent 读这个，知道怎么干活 |
 | 💬 卡住想找人问 | [关于我们 / 加客服](./docs/about.md) | 答疑免费，不绑定任何工具 |
-
-## 💬 关于我们
-
-| 想知道 | 去哪看 |
-|--------|--------|
-| 这个站是谁做的、为什么免费 | [关于我们](./docs/about.md) |
-| 我们靠什么活着（哪些收费、哪些永远免费） | [关于我们 · 收入来源](./docs/about.md#这些内容为什么免费) |
-| 装不上 / 报错看不懂，想找人看 | [加客服答疑](./docs/about.md#卡住了-直接问) |
 
 ## 📁 仓库结构
 

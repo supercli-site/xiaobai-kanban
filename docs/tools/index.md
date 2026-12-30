@@ -57,61 +57,99 @@ head:
 
 ## 🗂️ 全部分类
 
-### 🖼️ 内容与素材
+> 按用途分，名字跟 [Skills 清单](../skills.md)是同一套。每个工具只放一处。
 
-| 工具 | 是什么 |
-|---|---|
-| [**free-imgbed** 免费图床](./free-imgbed.md) | GitHub 仓库当图床，jsDelivr 做全球 CDN，CI 卡住体积红线 |
-| [**museav-cli** 终端出图](./museav-cli.md) | 命令行生成配图与封面；网页端 [museav.top](https://museav.top)，手册 [docs.museav.top](https://docs.museav.top) |
-| [**chat-mood-gen** 聊天效果图](./chat-mood-gen.md) | 生成微信聊天截图式配图 |
-| [**charmoji-sticker-skill** 表情包](./charmoji-sticker-skill.md) | 把 IP 形象做成微信表情包 |
-| [**wallpaper-generator** 壁纸编辑器](./wallpaper-generator.md) | 做桌面 / 手机壁纸，可加水印 |
-| [**muse-tv** 短剧与短视频工作台](./muse-tv.md) | Mac 桌面 App，前身是 reel-kit |
-| [**jianpu-editor** 简谱编辑器](./jianpu-editor.md) | 在网页上写简谱，能回放、能导出 |
-| [**logo-brand-designer** Logo 设计器](./logo-brand-designer.md) | 生成规范化 SVG 标识与设计 token |
+### 写东西
 
-### 🔐 安全与密钥
-
-| 工具 | 是什么 |
-|---|---|
-| [**kyvault** 密钥库](./kyvault.md) | AES-256-GCM 加密存密钥，环境变量注入子进程 |
-
-### 🛠️ 开发与调试
-
-| 工具 | 是什么 |
-|---|---|
-| [**path-guard** PATH 诊断](./path-guard.md) | 查清实际执行的二进制与版本冲突 |
-| [**vite-plugin-agent-eyes** 前端自愈遥测](./vite-plugin-agent-eyes.md) | 错误日志 + DOM 快照 + 截图，交给 Agent 自己看 |
-| [**vite-plugin-refresh-guard** 刷新检测](./vite-plugin-refresh-guard.md) | 部署后用户没更新？强制检测版本 |
-| [**deadcode-reaper-skill** 死代码清理](./deadcode-reaper-skill.md) | 找出并移除没人引用的代码 |
-| [**fovea** magpie 上下文精简](./fovea.md) | 近的对话留全，远的精简，少花额度 |
-| [**harnessweight** Agent 用量称重](./harnessweight.md) | 看每个 Agent 各花了多少 token |
-| [**lite-browser** 浏览器自动化](./lite-browser.md) | 给 Agent 的单独浏览器，有桌面预览版 |
-| [**ai-sse-kit** 流式接收](./ai-sse-kit.md) | SSE 分帧与消息 patch，前端直接用 |
-| [**mlx-vlm-kit** 本地视觉模型](./mlx-vlm-kit.md) | 在 Apple Silicon 上离线跑视觉理解 |
-| [**supercli** CLI 目录](./supercli.md) | 按用途搜命令行工具；站点 [supercli.site](https://supercli.site) |
-
-### 🧩 Agent 与工作流
+可以直接装的 Skill：[Skills 清单 · 写东西](../skills.md#写东西)
 
 | 工具 | 是什么 |
 |---|---|
 | [**writing-standard-skills** 写作规范](./writing-standard-skills.md) | 让 AI 写出来的中文更像人写的 |
-| [**dev-skills** 开发协作](./dev-skills.md) | 中文开分支、解冲突、提 PR、发版，加上需求和 UI 技能 |
-| [**skillhub** 本机 skill 清单](./skillhub.md) | 看装了哪些 skill、从哪来、有没有在用 |
-| [**wicket** Mac 邮箱](./wicket.md) | 你和 Agent 共用的邮箱，权限由你批 |
-| [**dsh-llm-hub** 模型管理](./dsh-llm-hub.md) | 模型接入、额度查询与余额监控 |
-| [**im-notify-kit** 飞书企微通知](./im-notify-kit.md) | 构建完成后推到飞书 / 企业微信 |
-| [**ai-orb** AI 状态球](./ai-orb.md) | 会表态的状态指示组件，纯 SVG 零依赖 |
-| [**dsh-museav-assets** 素材库插件](./dsh-museav-assets.md) | 把素材库接进 DSH 工作台 |
-| [**dsh-bloom-theme** 终端主题](./dsh-bloom-theme.md) | DSH 终端配色主题 |
 | [**typora-Bloom-theme** Typora Bloom 主题集](./typora-Bloom-theme.md) | 24 套明暗 Markdown 写作主题 |
 
-### 📋 站点与评测
+### 做图和设计
+
+可以直接装的 Skill：[Skills 清单 · 做图和设计](../skills.md#做图和设计)
 
 | 工具 | 是什么 |
 |---|---|
+| [**museav-cli** 终端出图](./museav-cli.md) | 命令行生成配图与封面；网页端 [museav.top](https://museav.top)，手册 [docs.museav.top](https://docs.museav.top) |
+| [**logo-brand-designer** Logo 设计器](./logo-brand-designer.md) | 生成规范化 SVG 标识与设计 token |
+| [**charmoji-sticker-skill** 表情包](./charmoji-sticker-skill.md) | 把 IP 形象做成微信表情包 |
+| [**chat-mood-gen** 聊天效果图](./chat-mood-gen.md) | 生成微信聊天截图式配图 |
+| [**wallpaper-generator** 壁纸编辑器](./wallpaper-generator.md) | 做桌面 / 手机壁纸，可加水印 |
+| [**free-imgbed** 免费图床](./free-imgbed.md) | GitHub 仓库当图床，jsDelivr 做全球 CDN，CI 卡住体积红线 |
+
+### 做视频和音乐
+
+| 工具 | 是什么 |
+|---|---|
+| [**muse-tv** 短剧与短视频工作台](./muse-tv.md) | Mac 桌面 App，前身是 reel-kit |
+| [**jianpu-editor** 简谱编辑器](./jianpu-editor.md) | 在网页上写简谱，能回放、能导出 |
+
+### 写代码和协作
+
+可以直接装的 Skill：[Skills 清单 · 写代码和协作](../skills.md#写代码和协作)
+
+| 工具 | 是什么 |
+|---|---|
+| [**dev-skills** 开发协作](./dev-skills.md) | 中文开分支、解冲突、提 PR、发版，加上需求和 UI 技能 |
+| [**vite-plugin-agent-eyes** 前端自愈遥测](./vite-plugin-agent-eyes.md) | 错误日志 + DOM 快照 + 截图，交给 Agent 自己看 |
+| [**vite-plugin-refresh-guard** 刷新检测](./vite-plugin-refresh-guard.md) | 部署后用户没更新？强制检测版本 |
+| [**ai-sse-kit** 流式接收](./ai-sse-kit.md) | SSE 分帧与消息 patch，前端直接用 |
+| [**ai-orb** AI 状态球](./ai-orb.md) | 会表态的状态指示组件，纯 SVG 零依赖 |
 | [**scorecard** 项目体检](./scorecard.md) | 开源项目成熟度体检报告 |
+
+### 办公和邮件
+
+可以直接装的 Skill：[Skills 清单 · 办公和邮件](../skills.md#办公和邮件)
+
+| 工具 | 是什么 |
+|---|---|
+| [**wicket** Mac 邮箱](./wicket.md) | 你和 Agent 共用的邮箱，权限由你批 |
+| [**im-notify-kit** 飞书企微通知](./im-notify-kit.md) | 构建完成后推到飞书 / 企业微信 |
+
+### 整理和清理
+
+可以直接装的 Skill：[Skills 清单 · 整理和清理](../skills.md#整理和清理)
+
+| 工具 | 是什么 |
+|---|---|
+| [**deadcode-reaper-skill** 死代码清理](./deadcode-reaper-skill.md) | 找出并移除没人引用的代码 |
+| [**skillhub** 本机 skill 清单](./skillhub.md) | 看装了哪些 skill、从哪来、有没有在用 |
+
+### 省钱和看用量
+
+| 工具 | 是什么 |
+|---|---|
 | [**awesome-coding-plan** 套餐比价](./awesome-coding-plan.md) | AI 编程套餐与 API 价格对比 |
+| [**claude-usage-statusline** 用量状态栏](./claude-usage-statusline.md) | 终端实时显示 Claude Code 的用量与花费 |
+| [**dsh-llm-hub** 模型管理](./dsh-llm-hub.md) | 模型接入、额度查询与余额监控 |
+| [**harnessweight** Agent 用量称重](./harnessweight.md) | 看每个 Agent 各花了多少 token |
+| [**fovea** magpie 上下文精简](./fovea.md) | 近的对话留全，远的精简，少花额度 |
+
+### 密钥和装软件
+
+| 工具 | 是什么 |
+|---|---|
+| [**kyvault** 密钥库](./kyvault.md) | AES-256-GCM 加密存密钥，环境变量注入子进程 |
+| [**path-guard** PATH 诊断](./path-guard.md) | 查清实际执行的二进制与版本冲突 |
+| [**supercli** CLI 目录](./supercli.md) | 按用途搜命令行工具；站点 [supercli.site](https://supercli.site) |
+
+### 给 Agent 添帮手
+
+| 工具 | 是什么 |
+|---|---|
+| [**lite-browser** 浏览器自动化](./lite-browser.md) | 给 Agent 的单独浏览器，有桌面预览版 |
+| [**mlx-vlm-kit** 本地视觉模型](./mlx-vlm-kit.md) | 在 Apple Silicon 上离线跑视觉理解 |
+| [**dsh-museav-assets** 素材库插件](./dsh-museav-assets.md) | 把素材库接进 DSH 工作台 |
+| [**dsh-bloom-theme** 终端主题](./dsh-bloom-theme.md) | DSH 终端配色主题 |
+
+### 站长的网站
+
+| 工具 | 是什么 |
+|---|---|
 | [**webkubor** 个人工具总站](./webkubor.md) | 我所有项目的入口页 |
 | [**xiaobai-kanban** 小白看板](./xiaobai-kanban.md) | 就是你正在看的这个站 |
 

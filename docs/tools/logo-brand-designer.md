@@ -29,9 +29,7 @@ logo 设计 · 品牌标识 · SVG logo · 项目图标 · 视觉设计 · ai-ag
 
 ## 怎么用
 
-```bash
-npx skills add webkubor/logo-brand-designer
-```
+这是一个 Skill。什么时候用、怎么装，看 Skills 清单：[做图和设计](/docs/skills#做图和设计)。
 
 👉 **查看完整说明**：[github.com/webkubor/logo-brand-designer](https://github.com/webkubor/logo-brand-designer)
 

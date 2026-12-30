@@ -25,9 +25,7 @@ head:
 
 ## 怎么用
 
-```bash
-npx skills add webkubor/deadcode-reaper-skill
-```
+这是一个 Skill。什么时候用、怎么装，看 Skills 清单：[整理和清理](/docs/skills#整理和清理)。
 
 👉 **查看完整说明**：[github.com/webkubor/deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)
 

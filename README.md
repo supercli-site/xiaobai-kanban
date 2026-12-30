@@ -48,7 +48,7 @@
 | [3 分钟第一次实战](./docs/first-project.md) | 3 分钟 | 亲自指挥 Agent 做出一个网页！ |
 | [怎么跟 Agent 说话](./docs/how-to-speak-to-agent.md) | 5 分钟 | 万能公式，让 Agent 更懂你 |
 
-### 💰 第三步之二：不想花钱？先看这个
+### 💰 省钱与配置：不想花钱？先看这个
 
 | 看这篇 | 花多久 | 看完你会 |
 |--------|:------:|---------|
@@ -70,10 +70,10 @@
 | 看这篇 | 花多久 | 看完你会 |
 |--------|:------:|---------|
 | [认识 CLI：AI 的手脚](./docs/about-cli.md) | 5 分钟 | CLI 是什么、为什么 AI 离不了它、GitLab/GitHub/飞书三个 CLI 各管什么 |
-| [环境自检](#第零步自检) | 30 秒 | 检查电脑准备好了没 |
-| [安装 CLI 工具](#第一步安装-cli-工具) | 2 分钟 | 装 Git、GitLab CLI、GitHub CLI |
-| [登录配置](#第二步登录) | 5 分钟 | 在浏览器里点一下授权就行 |
-| [Git 工作流](#第三步gitflow-工作流) | 3 分钟 | 每天怎么用 Git 干活 |
+| [环境自检](#第零步-自检) | 30 秒 | 检查电脑准备好了没 |
+| [安装 CLI 工具](#第一步-安装-cli-工具) | 2 分钟 | 装 Git、GitLab CLI、GitHub CLI |
+| [登录配置](#第二步-登录) | 5 分钟 | 在浏览器里点一下授权就行 |
+| [Git 工作流](#第三步-gitflow-工作流) | 3 分钟 | 每天怎么用 Git 干活 |
 
 ### 🧠 第四步：看懂全貌（一条链，一次讲透）
 
@@ -82,15 +82,16 @@
 | [从「我不会」到「代码上线」](./docs/from-zero-to-shipped.md) | 15 分钟 | Agent 是什么 · GitLab/GitHub 区别 · 代码怎么交 · 代码怎么认 · Web 开发与代码工程 · 开发在干嘛 · 命令是什么 |
 | [怎么把需求讲清楚](./docs/how-to-write-requirements.md) | 10 分钟 | ⭐ 最重要的一课：背景+目标+范围+验收，四句说全，附带填空模板和自检清单 |
 
-### 📮 第五步：进阶能力
+### 📮 第五步：给 Agent 一个邮箱
 
 | 看这篇 | 说明 |
 |--------|------|
 | [Agent 邮箱](./docs/mail.md) | 申请 Agent 邮箱 + 收发邮件 |
-| [Agent 配合手册](./AGENTS.md) | Agent 怎么读 AGENTS.md 执行任务 |
-| [可以直接装的 Skills](./docs/skills.md) | 每个写明解决什么问题、什么时候用、怎么装 |
 
-### 🎵 第五步之二：会用 AI 写代码了？进 vibe coding 主线
+> 想给 Agent 加本事 → [Skills 清单](./docs/skills.md)，按你要做的事分好了类。
+> Agent 自己看的说明 → [AGENTS.md](./AGENTS.md)。
+
+### 🎵 vibe coding 主线：会用 AI 写代码了，看这条
 
 **如果你已经能让 AI 生成代码、改样式、修报错，但总觉得来回改很多轮还是差点意思——**
 你不是缺工具，是缺**节奏感**。这条主线专门讲这个。
@@ -114,9 +115,8 @@
 | [活干完了，让 Agent 把场子收拾干净](./docs/practice-clean-up.md) | 3 分钟 | 测试打开的 App 和服务，谁开的谁关 |
 | [手里好几个 Agent，活怎么分](./docs/practice-split-work.md) | 4 分钟 | 先看余量，再按难度分，不浪费额度 |
 | [规矩加太多，反而卡住自己](./docs/practice-too-many-rules.md) | 4 分钟 | 哪些规则该留、该删、该换成自动检查 |
-| [站长的想法](./docs/owner-notes.md) | 随时看 | 站长真说过的话、真做过的决定 |
 
-> 🆕 新写了什么、改了什么，看 [最近更新](./docs/updates.md)。
+> 🆕 新写了什么、改了什么，看 [最近更新](./docs/updates.md)。站长自己怎么想，看 [站长的想法](./docs/owner-notes.md)。
 
 ---
 
@@ -177,7 +177,8 @@ DSH 的口号是 *Everything is a Plugin*，所以**先装「能装插件的插�
 > **下面这些全是「装完就能解决问题」的东西**——每个都写清了：
 > **解决什么问题 → 地址 → 怎么装**。
 >
-> 不用一次全装。按场景挑，用到哪个装哪个，没遇到就别装。
+> 按用途分好了类，名字跟[工具箱](./docs/tools/index.md)和 [Skills 清单](./docs/skills.md)一样。
+> 不用一次全装。用到哪个装哪个，没遇到就别装。
 
 #### 🖼️ 工具一览（认脸用）
 
@@ -278,88 +279,87 @@ DSH 的口号是 *Everything is a Plugin*，所以**先装「能装插件的插�
 </a>
 
 </div>
-#### 🆘 场景一：Token / 密码不知道往哪放
+#### 写东西
 
 | 你遇到 | 工具 | 解决什么 | 怎么装 |
 |---|---|---|---|
-| 密码、API Key 写在 `.env` 里，怕被 AI 读进上下文 | [**kyvault**](https://github.com/webkubor/kyvault) | 加密存密钥，用环境变量注入子进程，不落盘明文 | [下载桌面版 Ky](https://ky.webkubor.online/#install)（Mac / Windows 测试版）<br>只要命令行：`cargo install kyvault` |
-| 想知道这台机器到底跑的是哪个程序 | [**path-guard**](https://github.com/webkubor/path-guard) | 查清「装了什么 / 跑的是什么 / 被谁挡着」，别再装错版本 | 见仓库 README |
-| 不知道这个月 Claude Code 花了多少钱 | [**usage-statusline**](https://github.com/webkubor/claude-usage-statusline) | 终端状态栏实时显示用量与花费 | 见仓库 README（单文件 Python，零依赖） |
+| 写文档 / 写公众号，没个章法 | [**writing-standard-skills**](https://github.com/webkubor/writing-standard-skills) | 写文章、写汇报、回消息的一整套 skill | `npx skills add webkubor/writing-standard-skills` |
+| 用 Typora 写长文，默认主题看久了累 | [**Bloom**](https://bloom.webkubor.online/) | 24 套明暗主题 | 网页看效果 → 下载放进 Typora 主题目录 |
 
-#### 📊 场景二：想让别人（或自己）看看项目做得怎么样
-
-| 你遇到 | 工具 | 解决什么 | 怎么装 |
-|---|---|---|---|
-| 不知道自己的开源项目还缺什么 | [**scorecard**](https://scorecard.supercli.site) | 粘个 GitHub 链接就出体检报告 | **不用装**，网页直接用 |
-| 代码写多了，死代码堆成山 | [**deadcode-reaper**](https://github.com/webkubor/deadcode-reaper-skill) | 扫出死代码并清理，还你干净的上下文 | 让 Agent 读仓库说明装 |
-| 想给项目做品牌标识 | [**logo-brand-designer**](https://github.com/webkubor/logo-brand-designer) · [看实际设计案例](./docs/brand-design.md) | 品牌色来源、风格对比、透明底 SVG 与深浅小尺寸评审 | Agent skill，见仓库 README |
-
-#### 🎨 场景三：出图、做封面、做表情
+#### 做图和设计
 
 | 你遇到 | 工具 | 解决什么 | 怎么装 |
 |---|---|---|---|
 | 要做封面 / 配图 / 表情包，但不会设计 | [**MUSE AV**](https://museav.top) | 网页注册就能出图 | **不用装**，[手册](https://docs.museav.top) |
 | 想在终端里出图 | [**museav-cli**](https://github.com/museav-ai/museav-cli) | MUSE AV 的命令行版 | `npm i -g museav-cli` |
-| 想把微信聊天做成好看的效果图 | [**chat-mood-gen**](https://wechat.webkubor.online) | 微信聊天截图转成精美效果图 | **不用装**，网页直接做 |
+| 想给项目做品牌标识 | [**logo-brand-designer**](https://github.com/webkubor/logo-brand-designer) · [看实际设计案例](./docs/brand-design.md) | 品牌色来源、风格对比、透明底 SVG 与深浅小尺寸评审 | Agent skill，见仓库 README |
 | 一张 IP 照片要做整套微信表情 | [**charmoji**](https://github.com/webkubor/charmoji-sticker-skill) | 一套表情包自动生成 | 让 Agent 读仓库说明装 |
+| 想把微信聊天做成好看的效果图 | [**chat-mood-gen**](https://wechat.webkubor.online) | 微信聊天截图转成精美效果图 | **不用装**，网页直接做 |
 | 想让桌面壁纸按心情换 | [**wallpaper-generator**](https://github.com/webkubor/wallpaper-generator) | 氛围壁纸工坊，做完直接设桌面 | **不用装**，网页直接做 |
+| 想自己搭免费图床、托管 Markdown 图片 | [**免费图床 free-imgbed**](./docs/tools/free-imgbed.md) | fork GitHub 仓库管理图片，配合 jsDelivr CDN 获取图片直链；[开源仓库](https://github.com/webkubor/free-imgbed) | 见仓库 README |
 
-#### 💻 场景四：开始写代码了，让 Agent 少踩坑
-
-| 你遇到 | 工具 | 解决什么 | 怎么装 |
-|---|---|---|---|
-| Agent 改完代码，你看不出对不对，只能截图问它 | [**Agent Eyes**](https://github.com/webkubor/vite-plugin-agent-eyes) | 自愈遥测 + 截图 + DOM 快照，不靠猜代码定位问题 | `npm i -D vite-plugin-agent-eyes` |
-| 让 AI 做的页面不好看、字看不清 | [**dev-skills 里的 ui-design**](https://github.com/webkubor/dev-skills) | 先定设计方向再动手，做完用真实截图验收 | `npx skills add webkubor/dev-skills --skill ui-design` |
-| 发了新版，用户还在用旧页面 | [**refresh-guard**](https://github.com/webkubor/vite-plugin-refresh-guard) | 版本更新检测：静默 / 提示 / 弹窗阻断，三档 | `npm i -D vite-plugin-refresh-guard` |
-| 想让 Agent 打字机式地流式回答 | [**ai-sse-kit**](https://github.com/webkubor/ai-sse-kit) | SSE 分帧 / 协议适配 / 取消生命周期，框架无关 | `npm i ai-sse-kit` |
-
-#### 🤖 场景五：想让 Agent 更好用（插件 / 技能）
-
-| 你遇到 | 工具 | 解决什么 | 怎么装 |
-|---|---|---|---|
-| 想让 Agent 看得到你的素材库 | [**dsh-museav-assets**](https://github.com/museav-ai/dsh-museav-assets) | DSH 里多一个「资产」tab，素材直接复制直链 | DSH 插件 |
-| 想让 DSH 统一管各家模型 | [**dsh-llm-hub**](https://github.com/webkubor/dsh-llm-hub) | DSH 的 LLM 接入层 | DSH 里装：`dsh plugin --profile web add @dsh-plugins/dsh-llm-hub` |
-| 不懂 Git，又要跟别人一起做项目 | [**dev-skills**](https://github.com/webkubor/dev-skills) | 说中文就能开分支、解冲突、提交合并、发版；想需求、做页面的技能也在里面 | `npx skills add webkubor/dev-skills` |
-| 装了一堆 skill，不知道哪些还在用 | [**SkillHub**](https://github.com/webkubor/skillhub) | 把本机的 skill 列成一张清单，查来源、版本和使用记录 | 见仓库 README |
-
-#### ✍️ 场景六：写东西（写文档、写公众号）
-
-| 你遇到 | 工具 | 解决什么 | 怎么装 |
-|---|---|---|---|
-| 写文档 / 写公众号，没个章法 | [**writing-standard-skills**](https://github.com/webkubor/writing-standard-skills) | 写文章、写汇报、回消息的一整套 skill | `npx skills add webkubor/writing-standard-skills` |
-| 想让程序自己往飞书 / 企微群里发通知 | [**im-notify-kit**](https://github.com/webkubor/im-notify-kit) | 统一的通知出口 | `npm i im-notify-kit` |
-| 邮箱好几个，验证码要翻半天 | [**Wicket**](https://wicket.webkubor.online/) | 免费开源的 Mac 邮箱：多账号一起搜，验证码一点就复制 | [官网下载](https://wicket.webkubor.online/#install)（Apple 芯片） |
-| 用 Typora 写长文，默认主题看久了累 | [**Bloom**](https://bloom.webkubor.online/) | 24 套明暗主题 | 网页看效果 → 下载放进 Typora 主题目录 |
-| 想给终端 Agent 换配色 | [**DSH Bloom**](https://github.com/webkubor/dsh-bloom-theme) | 终端 Agent 的配色主题 | DSH 里装：`dsh plugin --profile web add dsh-bloom-theme` |
-
-#### 🎬 场景七：做短视频 / 搞音频
+#### 做视频和音乐
 
 | 你遇到 | 工具 | 解决什么 | 怎么装 |
 |---|---|---|---|
 | 想做短视频或短剧，素材和成片都留在自己电脑上 | [**muse·tv**](https://github.com/museav-ai/muse-tv) | Mac 桌面 App：写主题、改文案、出成片（前身是 reel-kit） | [下载最新版](https://github.com/museav-ai/muse-tv/releases/latest)（Apple 芯片） |
 | 想在网页上写简谱 | [**jianpu-editor**](https://github.com/xianling-music/jianpu-editor) | 简谱编辑器，能回放、能导出 | 见仓库 README |
 
-#### 🔒 场景八：安全 / 设备 / 隐私
+#### 写代码和协作
 
 | 你遇到 | 工具 | 解决什么 | 怎么装 |
 |---|---|---|---|
+| 不懂 Git，又要跟别人一起做项目 | [**dev-skills**](https://github.com/webkubor/dev-skills) | 说中文就能开分支、解冲突、提交合并、发版；想需求、做页面的技能也在里面 | `npx skills add webkubor/dev-skills` |
+| 让 AI 做的页面不好看、字看不清 | [**dev-skills 里的 ui-design**](https://github.com/webkubor/dev-skills) | 先定设计方向再动手，做完用真实截图验收 | `npx skills add webkubor/dev-skills --skill ui-design` |
+| Agent 改完代码，你看不出对不对，只能截图问它 | [**Agent Eyes**](https://github.com/webkubor/vite-plugin-agent-eyes) | 自愈遥测 + 截图 + DOM 快照，不靠猜代码定位问题 | `npm i -D vite-plugin-agent-eyes` |
+| 发了新版，用户还在用旧页面 | [**refresh-guard**](https://github.com/webkubor/vite-plugin-refresh-guard) | 版本更新检测：静默 / 提示 / 弹窗阻断，三档 | `npm i -D vite-plugin-refresh-guard` |
+| 想让 Agent 打字机式地流式回答 | [**ai-sse-kit**](https://github.com/webkubor/ai-sse-kit) | SSE 分帧 / 协议适配 / 取消生命周期，框架无关 | `npm i ai-sse-kit` |
 | 想让 Agent 安静待命，别老弹窗 | [**ai-orb**](https://github.com/webkubor/ai-orb) | 一颗会表态的状态球：在想 / 干活中 / 等你回话 / 好了 | 见仓库 README |
-| 想给 Agent 一个单独的浏览器 | [**lite-browser**](https://github.com/webkubor/lite-browser) | 跟你自己的浏览器分开，Agent 用它看网页、收测试邮件 | [官网下载](https://webkubor.github.io/lite-browser/)（预览版） |
+| 不知道自己的开源项目还缺什么 | [**scorecard**](https://scorecard.supercli.site) | 粘个 GitHub 链接就出体检报告 | **不用装**，网页直接用 |
 
-#### 🧠 场景九：AI 模型 / 图像能力
-
-| 你遇到 | 工具 | 解决什么 | 怎么装 |
-|---|---|---|---|
-| 想在 Mac 本地跑视觉模型 | [**mlx-vlm-kit**](https://github.com/webkubor/mlx-vlm-kit) | Apple Silicon 本地视觉语言模型 | `pipx install git+https://github.com/webkubor/mlx-vlm-kit.git` |
-| 想给 AI 助手配一颗状态球 | [**ai-orb**](https://github.com/webkubor/ai-orb) | 同上 | 见仓库 README |
-
-#### 🧰 场景十：自己搭一套工具链
+#### 办公和邮件
 
 | 你遇到 | 工具 | 解决什么 | 怎么装 |
 |---|---|---|---|
-| 不知道该装哪个命令行工具 | [**SuperCLI**](https://supercli.site) | 按用途和厂商搜命令行工具 | **不用装**，网页直接搜 |
+| 邮箱好几个，验证码要翻半天 | [**Wicket**](https://wicket.webkubor.online/) | 免费开源的 Mac 邮箱：多账号一起搜，验证码一点就复制 | [官网下载](https://wicket.webkubor.online/#install)（Apple 芯片） |
+| 想让程序自己往飞书 / 企微群里发通知 | [**im-notify-kit**](https://github.com/webkubor/im-notify-kit) | 统一的通知出口 | `npm i im-notify-kit` |
+
+#### 整理和清理
+
+| 你遇到 | 工具 | 解决什么 | 怎么装 |
+|---|---|---|---|
+| 代码写多了，死代码堆成山 | [**deadcode-reaper**](https://github.com/webkubor/deadcode-reaper-skill) | 扫出死代码并清理，还你干净的上下文 | 让 Agent 读仓库说明装 |
+| 装了一堆 skill，不知道哪些还在用 | [**SkillHub**](https://github.com/webkubor/skillhub) | 把本机的 skill 列成一张清单，查来源、版本和使用记录 | 见仓库 README |
+
+#### 省钱和看用量
+
+| 你遇到 | 工具 | 解决什么 | 怎么装 |
+|---|---|---|---|
 | AI 编程套餐太多，不知道哪个划算 | [**TokenPlan**](https://plan.supercli.site) | 各家套餐和 API 价格对比，标了官方来源和核实日期 | **不用装**，网页直接看 |
-| 想自己搭免费图床、托管 Markdown 图片 | [**免费图床 free-imgbed**](./docs/tools/free-imgbed.md) | fork GitHub 仓库管理图片，配合 jsDelivr CDN 获取图片直链；[开源仓库](https://github.com/webkubor/free-imgbed) | 见仓库 README |
+| 不知道这个月 Claude Code 花了多少钱 | [**usage-statusline**](https://github.com/webkubor/claude-usage-statusline) | 终端状态栏实时显示用量与花费 | 见仓库 README（单文件 Python，零依赖） |
+| 想让 DSH 统一管各家模型 | [**dsh-llm-hub**](https://github.com/webkubor/dsh-llm-hub) | DSH 的 LLM 接入层 | DSH 里装：`dsh plugin --profile web add @dsh-plugins/dsh-llm-hub` |
+
+#### 密钥和装软件
+
+| 你遇到 | 工具 | 解决什么 | 怎么装 |
+|---|---|---|---|
+| 密码、API Key 写在 `.env` 里，怕被 AI 读进上下文 | [**kyvault**](https://github.com/webkubor/kyvault) | 加密存密钥，用环境变量注入子进程，不落盘明文 | [下载桌面版 Ky](https://ky.webkubor.online/#install)（Mac / Windows 测试版）<br>只要命令行：`cargo install kyvault` |
+| 想知道这台机器到底跑的是哪个程序 | [**path-guard**](https://github.com/webkubor/path-guard) | 查清「装了什么 / 跑的是什么 / 被谁挡着」，别再装错版本 | 见仓库 README |
+| 不知道该装哪个命令行工具 | [**SuperCLI**](https://supercli.site) | 按用途和厂商搜命令行工具 | **不用装**，网页直接搜 |
+
+#### 给 Agent 添帮手
+
+| 你遇到 | 工具 | 解决什么 | 怎么装 |
+|---|---|---|---|
+| 想给 Agent 一个单独的浏览器 | [**lite-browser**](https://github.com/webkubor/lite-browser) | 跟你自己的浏览器分开，Agent 用它看网页、收测试邮件 | [官网下载](https://webkubor.github.io/lite-browser/)（预览版） |
+| 想在 Mac 本地跑视觉模型 | [**mlx-vlm-kit**](https://github.com/webkubor/mlx-vlm-kit) | Apple Silicon 本地视觉语言模型 | `pipx install git+https://github.com/webkubor/mlx-vlm-kit.git` |
+| 想让 Agent 看得到你的素材库 | [**dsh-museav-assets**](https://github.com/museav-ai/dsh-museav-assets) | DSH 里多一个「资产」tab，素材直接复制直链 | DSH 插件 |
+| 想给终端 Agent 换配色 | [**DSH Bloom**](https://github.com/webkubor/dsh-bloom-theme) | 终端 Agent 的配色主题 | DSH 里装：`dsh plugin --profile web add dsh-bloom-theme` |
+
+#### 站长的网站
+
+| 你遇到 | 工具 | 解决什么 | 怎么装 |
+|---|---|---|---|
 | 想快速启动 AI 助手 | [**webkubor**](https://webkubor.online) | 个人 AI 工具入口站 | **不用装**，网页直接用 |
 
 > 💡 **看不懂「npm i」「cargo install」是什么？** 先看 [认识 CLI：AI 的手脚](./docs/about-cli.md)。
@@ -377,7 +377,7 @@ DSH 的口号是 *Everything is a Plugin*，所以**先装「能装插件的插�
 
 ---
 
-## 第零步：自检
+## 第零步 自检
 
 对 Agent 说：「帮我跑一下环境自检脚本。」
 
@@ -402,7 +402,7 @@ kyvault --version 2>/dev/null && echo "✅ kyvault 已安装" || echo "⚠️ ky
 
 ---
 
-## 第一步：安装 CLI 工具
+## 第一步 安装 CLI 工具
 
 对 Agent 说：「帮我安装 GitLab CLI 和 GitHub CLI」
 
@@ -424,7 +424,7 @@ glab version && gh --version
 
 ---
 
-## 第二步：登录
+## 第二步 登录
 
 对 Agent 说：「帮我登录 GitLab」或「帮我登录 GitHub」
 
@@ -452,7 +452,7 @@ glab auth status
 
 ---
 
-## 第三步：GitFlow 工作流
+## 第三步 GitFlow 工作流
 
 你不需要记命令。对 Agent 说就行：
 
@@ -491,7 +491,7 @@ glab auth status
 
 ---
 
-## 🕳️ 常见踩坑
+## 常见踩坑
 
 ### 推 main 报权限错误
 

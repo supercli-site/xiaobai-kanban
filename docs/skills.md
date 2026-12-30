@@ -11,6 +11,25 @@ description: 给 Agent 加本事的 skill 清单。每个写明解决什么问�
 
 ---
 
+## 先看你想做什么
+
+| 你想做什么 | 用哪个 | 跳到 |
+|---|---|---|
+| 让 AI 写的东西不像机器人写的 | writing-standard-skills | [写东西](#写东西) |
+| 把页面做好看 | ui-design | [做图和设计](#做图和设计) |
+| 设计一个 Logo | logo-brand-designer | [做图和设计](#做图和设计) |
+| 做一套微信表情 | charmoji | [做图和设计](#做图和设计) |
+| 开工前想清楚该不该做 | requirement-review | [写代码和协作](#写代码和协作) |
+| 不懂 Git，要跟别人一起做项目 | gitflow | [写代码和协作](#写代码和协作) |
+| 让 Agent 写代码先计划、后验证 | Superpowers | [写代码和协作](#写代码和协作) |
+| 做 Word、PDF、PPT、Excel | Anthropic 官方 skills | [办公和邮件](#办公和邮件) |
+| 让 Agent 帮忙看邮件 | wicket | [办公和邮件](#办公和邮件) |
+| 清掉项目里没用的东西 | deadcode-reaper-skill | [整理和清理](#整理和清理) |
+
+> 分类名跟[工具箱](./tools/index.md)是同一套。这里没有的，去那边同名的分类里找。
+
+---
+
 ## 装之前，先看三句
 
 1. **电脑要先有 [Node.js](https://nodejs.org)。** 没有就对 Agent 说「帮我装 Node.js」。
@@ -21,7 +40,9 @@ description: 给 Agent 加本事的 skill 清单。每个写明解决什么问�
 
 ---
 
-## 站长自己做的
+## 写东西
+
+写文章、写汇报、回消息。
 
 ### 写东西：writing-standard-skills
 
@@ -34,33 +55,13 @@ npx skills add webkubor/writing-standard-skills
 ```
 
 - **装完这么说**：「用 how-to-write 帮我改这段话，改成我平时说话的样子。」
-- 仓库：[webkubor/writing-standard-skills](https://github.com/webkubor/writing-standard-skills)
+- 作者：站长自己做的。仓库：[webkubor/writing-standard-skills](https://github.com/webkubor/writing-standard-skills)，[工具介绍页](./tools/writing-standard-skills.md)
 
-### 不懂 Git 也能跟人协作：gitflow
+---
 
-- **解决什么**：几个人一起改一个项目，分支、冲突、合并这些词一个都看不懂。
-- **什么时候用**：要跟别人一起做项目，或者 Agent 说「有冲突」的时候。
-- **怎么装**：
+## 做图和设计
 
-```bash
-npx skills add webkubor/dev-skills --skill gitflow
-```
-
-- **装完这么说**：「帮我开个分支做新首页，做完提交给大家看。」
-- 仓库：[webkubor/dev-skills](https://github.com/webkubor/dev-skills)
-
-### 先想清楚该不该做：requirement-review
-
-- **解决什么**：想法一冒出来就开工，做完才发现没人要。
-- **什么时候用**：开工之前，尤其是要花好几天的活。
-- **怎么装**：
-
-```bash
-npx skills add webkubor/dev-skills --skill requirement-review
-```
-
-- **装完这么说**：「我想做一个给宠物店用的预约页，先帮我看看值不值得做。」
-- 仓库：[webkubor/dev-skills](https://github.com/webkubor/dev-skills)
+做页面、Logo、表情包。
 
 ### 把页面做好看：ui-design
 
@@ -73,7 +74,7 @@ npx skills add webkubor/dev-skills --skill ui-design
 ```
 
 - **装完这么说**：「用 ui-design 看看这个页面，先说哪三处最该改，再动手。」
-- 仓库：[webkubor/dev-skills](https://github.com/webkubor/dev-skills)
+- 作者：站长自己做的。仓库：[webkubor/dev-skills](https://github.com/webkubor/dev-skills)，[工具介绍页](./tools/dev-skills.md)
 
 ### 设计 Logo：logo-brand-designer
 
@@ -87,7 +88,7 @@ npx skills add webkubor/logo-brand-designer
 
 - **装完这么说**：「给我的项目设计 Logo，先给我看几种黑白轮廓，选好了再上色。」
 - 这个站的图标就是用它做的：[看完整过程](./brand-design.md)
-- 仓库：[webkubor/logo-brand-designer](https://github.com/webkubor/logo-brand-designer)
+- 作者：站长自己做的。仓库：[webkubor/logo-brand-designer](https://github.com/webkubor/logo-brand-designer)，[工具介绍页](./tools/logo-brand-designer.md)
 
 ### 做一套微信表情：charmoji
 
@@ -100,21 +101,70 @@ npx skills add webkubor/charmoji-sticker-skill
 ```
 
 - **先知道**：出图要另外装 [museav-cli](./tools/museav-cli.md) 并登录 MUSE AV，可能产生费用。第一次用先问清楚再出图。
-- 仓库：[webkubor/charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)
+- 作者：站长自己做的。仓库：[webkubor/charmoji-sticker-skill](https://github.com/webkubor/charmoji-sticker-skill)，[工具介绍页](./tools/charmoji-sticker-skill.md)
 
-### 清理没用的东西：deadcode-reaper-skill
+---
 
-- **解决什么**：项目做久了，废弃的代码、临时文件越堆越多，Agent 还老去读它们。
-- **什么时候用**：项目做了一两个月，或者 Agent 开始翻出早就不用的旧东西。
+## 写代码和协作
+
+从想清楚做什么，到跟别人一起改代码。
+
+### 先想清楚该不该做：requirement-review
+
+- **解决什么**：想法一冒出来就开工，做完才发现没人要。
+- **什么时候用**：开工之前，尤其是要花好几天的活。
 - **怎么装**：
 
 ```bash
-npx skills add webkubor/deadcode-reaper-skill
+npx skills add webkubor/dev-skills --skill requirement-review
 ```
 
-- **装完这么说**：「先只检查，不要删。把能清的列给我看。」
-- **先知道**：它真的会删文件。先看清单，备份好了再同意。
-- 仓库：[webkubor/deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)
+- **装完这么说**：「我想做一个给宠物店用的预约页，先帮我看看值不值得做。」
+- 作者：站长自己做的。仓库：[webkubor/dev-skills](https://github.com/webkubor/dev-skills)，[工具介绍页](./tools/dev-skills.md)
+
+### 不懂 Git 也能跟人协作：gitflow
+
+- **解决什么**：几个人一起改一个项目，分支、冲突、合并这些词一个都看不懂。
+- **什么时候用**：要跟别人一起做项目，或者 Agent 说「有冲突」的时候。
+- **怎么装**：
+
+```bash
+npx skills add webkubor/dev-skills --skill gitflow
+```
+
+- **装完这么说**：「帮我开个分支做新首页，做完提交给大家看。」
+- 作者：站长自己做的。仓库：[webkubor/dev-skills](https://github.com/webkubor/dev-skills)，[工具介绍页](./tools/dev-skills.md)
+
+### 写代码更有章法：Superpowers
+
+- **解决什么**：Agent 一上来就写，写完不测。它会让 Agent 先商量、再计划、再动手、最后验证。
+- **什么时候用**：要做一个正经项目，不是改一行字。
+- **怎么装**：在 Claude Code 里输入下面这句，别的 Agent 看仓库说明。
+
+```text
+/plugin install superpowers@claude-plugins-official
+```
+
+- **先知道**：网上流传的 `npx superpowers install` 别用，那个名字下是个不相干的空包。
+- 作者：社区开源（obra）。仓库：[obra/superpowers](https://github.com/obra/superpowers)
+
+---
+
+## 办公和邮件
+
+Word、PPT、表格、邮件。
+
+### 处理 Word、PDF、PPT、Excel：Anthropic 官方 skills
+
+- **解决什么**：让 Agent 直接做出能打开的 Word、PDF、PPT 和表格。
+- **什么时候用**：写报告、做幻灯片、合并 PDF、整理表格。
+- **怎么装**（以 PPT 为例，把 `pptx` 换成 `docx`、`pdf`、`xlsx` 就是另外几个）：
+
+```bash
+npx skills add anthropics/skills --skill pptx
+```
+
+- 作者：Anthropic 官方。仓库：[anthropics/skills](https://github.com/anthropics/skills)
 
 ### 让 Agent 帮你看邮件：wicket
 
@@ -128,36 +178,27 @@ curl -fsSL https://wicket.webkubor.online/install-agent.sh | bash
 
 - **装完这么说**：「申请 1 小时的读信权限，只看这个月的账单邮件，列一张表给我。」
 - **先知道**：弹窗里会写它要看哪个邮箱、看多久，看清楚再点批准。邮件内容会发给你用的那个模型。这条安装命令没在这次实测里，照的是官方说明。
-- 仓库：[webkubor/wicket](https://github.com/webkubor/wicket)
+- 作者：站长自己做的。仓库：[webkubor/wicket](https://github.com/webkubor/wicket)，[工具介绍页](./tools/wicket.md)
 
 ---
 
-## 别人做的，也很实用
+## 整理和清理
 
-### 处理 Word、PDF、PPT、Excel：Anthropic 官方 skills
+东西堆多了，清一清。
 
-- **解决什么**：让 Agent 直接做出能打开的 Word、PDF、PPT 和表格。
-- **什么时候用**：写报告、做幻灯片、合并 PDF、整理表格。
-- **怎么装**（以 PPT 为例，把 `pptx` 换成 `docx`、`pdf`、`xlsx` 就是另外几个）：
+### 清理没用的东西：deadcode-reaper-skill
+
+- **解决什么**：项目做久了，废弃的代码、临时文件越堆越多，Agent 还老去读它们。
+- **什么时候用**：项目做了一两个月，或者 Agent 开始翻出早就不用的旧东西。
+- **怎么装**：
 
 ```bash
-npx skills add anthropics/skills --skill pptx
+npx skills add webkubor/deadcode-reaper-skill
 ```
 
-- 仓库：[anthropics/skills](https://github.com/anthropics/skills)
-
-### 写代码更有章法：Superpowers
-
-- **解决什么**：Agent 一上来就写，写完不测。它会让 Agent 先商量、再计划、再动手、最后验证。
-- **什么时候用**：要做一个正经项目，不是改一行字。
-- **怎么装**：在 Claude Code 里输入下面这句，别的 Agent 看仓库说明。
-
-```text
-/plugin install superpowers@claude-plugins-official
-```
-
-- **先知道**：网上流传的 `npx superpowers install` 别用，那个名字下是个不相干的空包。
-- 仓库：[obra/superpowers](https://github.com/obra/superpowers)
+- **装完这么说**：「先只检查，不要删。把能清的列给我看。」
+- **先知道**：它真的会删文件。先看清单，备份好了再同意。
+- 作者：站长自己做的。仓库：[webkubor/deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)，[工具介绍页](./tools/deadcode-reaper-skill.md)
 
 ---
 

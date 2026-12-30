@@ -41,8 +41,8 @@ features:
     link: /docs/tools/museav-cli
     linkText: 找到出图入口
   - icon: 🧰
-    title: 开源工具与 DSH 插件
-    details: 公开仓库按场景查找；DSH 模型管理、素材浏览、主题都有独立说明。
+    title: 工具箱
+    details: 按用途查找：写东西、做图、写代码、办公、省钱；DSH 模型管理、素材浏览、主题都有独立说明。
     link: /docs/tools/index
     linkText: 打开工具箱
   - icon: 📇
@@ -95,11 +95,19 @@ features:
   <a class="xb-mission__link" href="/docs/about">了解我们与服务方式 →</a>
 </div>
 
-## 开源 Skill，也要看真实作品
+## 🧩 Skills（给 Agent 加本事）
 
-这个站的图标就是 [logo-brand-designer](https://github.com/webkubor/logo-brand-designer) 的实战案例：从品牌色来源、四款风格对比，到 SVG 深浅版本与小尺寸检查，都公开展示。
+装一个 Skill，Agent 就多会一件事。按你要做的事挑：
 
-**[看品牌设计过程与四款对比 →](/docs/brand-design)** · [查看 Skill 源码与安装方法](https://github.com/webkubor/logo-brand-designer)
+| 你想做的事 | 看这一类 |
+|---|---|
+| 写文章、写汇报、回消息 | [写东西](/docs/skills#写东西) |
+| 做页面、Logo、微信表情 | [做图和设计](/docs/skills#做图和设计) |
+| 想清楚需求，跟别人一起改代码 | [写代码和协作](/docs/skills#写代码和协作) |
+| 做 Word、PPT、表格，看邮件 | [办公和邮件](/docs/skills#办公和邮件) |
+| 清掉没用的代码和文件 | [整理和清理](/docs/skills#整理和清理) |
+
+想看真实作品：这个站的图标就是用 Skill 做的，[看品牌设计过程与四款对比](/docs/brand-design)。
 
 ## 下一步要做什么？按目标选入口
 
@@ -124,30 +132,32 @@ features:
 
 > 💡 **为什么在这里放客服？** 出图要选网页还是 CLI、DSH 要装哪个插件、本地网关怎么接 Agent，都取决于你正在做的事和已有环境。把目标与卡点说清楚，比盲装一排工具更省事。
 
-## 想找免费图床或开源工具？
+## 🧰 工具箱（按用途找）
 
-不知道工具叫什么，就按问题找：[**打开开源工具箱**](/docs/tools/index)。
-例如图片托管与 Markdown 配图，直接看 [免费图床 free-imgbed](/docs/tools/free-imgbed)：
-一个 GitHub 仓库管理图片，配合 CDN 提供图片链接。
+不知道工具叫什么没关系，按用途找：
+
+[写东西](/docs/tools/#写东西) · [做图和设计](/docs/tools/#做图和设计) · [做视频和音乐](/docs/tools/#做视频和音乐) · [写代码和协作](/docs/tools/#写代码和协作) · [办公和邮件](/docs/tools/#办公和邮件) · [整理和清理](/docs/tools/#整理和清理) · [省钱和看用量](/docs/tools/#省钱和看用量) · [密钥和装软件](/docs/tools/#密钥和装软件) · [给 Agent 添帮手](/docs/tools/#给-agent-添帮手) · [站长的网站](/docs/tools/#站长的网站)
+
+例如图片想放网上、又不想买服务器，直接看 [免费图床 free-imgbed](/docs/tools/free-imgbed)。
 
 ## 学习路径一览
 
 跟着编号走，不跳步：
 
-| 编号 | 章节 | 花多久 | 看完你会 |
-|:--:|------|:--:|---------|
-| 01 | [Agent 是什么？](/docs/what-is-agent) | 3 分钟 | 知道这玩意跟豆包有什么区别 |
-| 02 | [我为什么要用？](/docs/why-agent) | 4 分钟 | 判断它值不值得学 |
-| 03 | [3 分钟第一次实战](/docs/first-project) | 3 分钟 | 亲自指挥 Agent 做出一个网页 |
-| 04 | [怎么跟 Agent 说话](/docs/how-to-speak-to-agent) | 6 分钟 | 掌握万能公式，它更懂你 |
-| 05 | [术语大白话词典](/docs/glossary) | 查用 | Git、Token、CLI 不再懵 |
-| 06 | [认识 CLI：AI 的手脚](/docs/about-cli) | 8 分钟 | 明白为什么 AI 离不开命令行 |
-| 07-10 | [自检 / 安装 / 登录 / Git 工作流](/README) | 20 分钟 | 环境就绪，能自己提交代码 |
-| 11 | [从零到上线](/docs/from-zero-to-shipped) | 15 分钟 | 走通一条完整心智链 |
-| 12 | [怎么把需求讲清楚](/docs/how-to-write-requirements) ⭐ | 10 分钟 | 最重要的一课：说明书写得对，活就干得对 |
-| 13 | [申请 Agent 邮箱](/docs/mail) | 5 分钟 | 让 Agent 能收发邮件 |
+| 编号 | 栏目 | 章节 | 花多久 | 看完你会 |
+|:--:|---|------|:--:|---------|
+| 01 | 🧭 新手入口 | [Agent 是什么？](/docs/what-is-agent) | 3 分钟 | 知道这玩意跟豆包有什么区别 |
+| 02 | 🧭 新手入口 | [我为什么要用？](/docs/why-agent) | 4 分钟 | 判断它值不值得学 |
+| 03 | 🧭 新手入口 | [3 分钟第一次实战](/docs/first-project) | 3 分钟 | 亲自指挥 Agent 做出一个网页 |
+| 04 | 🧭 新手入口 | [怎么跟 Agent 说话](/docs/how-to-speak-to-agent) | 6 分钟 | 掌握万能公式，它更懂你 |
+| 05 | 🧭 新手入口 | [术语大白话词典](/docs/glossary) | 查用 | Git、Token、CLI 不再懵 |
+| 06 | 🚀 快速上手 | [认识 CLI：AI 的手脚](/docs/about-cli) | 8 分钟 | 明白为什么 AI 离不开命令行 |
+| 07-10 | 🚀 快速上手 | [自检 / 安装 / 登录 / Git 工作流](/README) | 20 分钟 | 环境就绪，能自己提交代码 |
+| 11 | 🛠️ 进阶技能 | [从零到上线](/docs/from-zero-to-shipped) | 15 分钟 | 走通一条完整心智链 |
+| 12 | 🛠️ 进阶技能 | [怎么把需求讲清楚](/docs/how-to-write-requirements) ⭐ | 10 分钟 | 最重要的一课：说明书写得对，活就干得对 |
+| 13 | 🛠️ 进阶技能 | [申请 Agent 邮箱](/docs/mail) | 5 分钟 | 让 Agent 能收发邮件 |
 
-## 💰 不想花钱？先看这条
+## 💰 省钱与配置（不想花钱的看这条）
 
 AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 智谱有长期免费的模型，配合 magpie 这个本地网关就能用；别家大多要先充值。
 
@@ -183,7 +193,7 @@ AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 智谱有长期
 | [手里好几个 Agent，活怎么分](/docs/practice-split-work) | 4 分钟 | 不浪费额度 |
 | [规矩加太多，反而卡住自己](/docs/practice-too-many-rules) | 4 分钟 | 给规则减肥 |
 
-想看站长自己怎么想：[站长的想法](/docs/owner-notes)。想给 Agent 加本事：[可以直接装的 Skills](/docs/skills)。
+想看站长自己怎么想：[站长的想法](/docs/owner-notes)。
 
 ## 卡住了？别自己硬扛
 
