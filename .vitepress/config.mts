@@ -153,7 +153,8 @@ export default defineConfig({
           { text: 'P1 · 什么算做完', link: '/docs/practice-what-is-done' },
           { text: 'P2 · 收拾干净', link: '/docs/practice-clean-up' },
           { text: 'P3 · 分活省额度', link: '/docs/practice-split-work' },
-          { text: 'P4 · 规矩太多会卡住', link: '/docs/practice-too-many-rules' }
+          { text: 'P4 · 规矩太多会卡住', link: '/docs/practice-too-many-rules' },
+          { text: 'P5 · 问题要修到底', link: '/docs/practice-fix-to-the-end' }
         ]
       },
       {

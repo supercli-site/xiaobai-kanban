@@ -9,6 +9,19 @@ description: 小白看板新写了什么、改了什么，按日期倒序，每�
 
 <!-- #region latest -->
 
+### 2027-01-01
+
+**新写的**
+
+- [问题记下来了，不等于修好了](/docs/practice-fix-to-the-end)：Agent 把问题记成单子就停了，后面还差三步
+- [站长的想法](/docs/owner-notes)：加了一条「为什么不修完呢」
+
+**改过来的**
+
+- [清理没用的东西：deadcode-reaper-skill](/docs/skills#整理和清理)：写清它现在怎么处理多开的工作文件夹。默认只列出来，接上清理程序、正式清理时才删
+
+<!-- #endregion latest -->
+
 ### 2026-12-30
 
 **新写的**
@@ -30,8 +43,6 @@ description: 小白看板新写了什么、改了什么，按日期倒序，每�
 - [小白入口](/README)：登录改成浏览器授权，不再教你把 Token 发给 Agent；几条装不上的命令换成了能用的
 - [Agent 邮箱](/docs/mail)：补上安装命令，更新发信额度
 - [工具箱](/docs/tools/)：撤掉 12 个已经下线、归档或并入别处的旧页面，补上 Wicket、dev-skills 等新工具
-
-<!-- #endregion latest -->
 
 ---
 

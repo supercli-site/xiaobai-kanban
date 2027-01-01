@@ -193,6 +193,7 @@ AI 编程一定要订阅 Claude Code / Codex 吗？**不用。** 智谱有长期
 | [活干完了，让 Agent 把场子收拾干净](/docs/practice-clean-up) | 3 分钟 | 谁打开的谁关 |
 | [手里好几个 Agent，活怎么分](/docs/practice-split-work) | 4 分钟 | 不浪费额度 |
 | [规矩加太多，反而卡住自己](/docs/practice-too-many-rules) | 4 分钟 | 给规则减肥 |
+| [问题记下来了，不等于修好了](/docs/practice-fix-to-the-end) | 3 分钟 | 别停在「已记录」 |
 
 想看站长自己怎么想：[站长的想法](/docs/owner-notes)。
 

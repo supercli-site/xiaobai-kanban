@@ -54,6 +54,7 @@
 - [活干完了，让 Agent 把场子收拾干净](/docs/practice-clean-up.md): 测试打开的 App、浏览器和服务，谁开的谁关
 - [手里好几个 Agent，活怎么分才不浪费额度](/docs/practice-split-work.md): 先看余量，再按难度分活
 - [规矩加太多，反而卡住自己](/docs/practice-too-many-rules.md): 哪些规则该留、该删、该换成自动检查
+- [问题记下来了，不等于修好了](/docs/practice-fix-to-the-end.md): 发现问题后，谁来修、现在就修、修完再试一遍
 
 ## 🧩 Skills（给 Agent 加本事，按用途分类）
 

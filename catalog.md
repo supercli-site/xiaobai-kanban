@@ -53,6 +53,7 @@
 | P2 | [活干完了，让 Agent 把场子收拾干净](./docs/practice-clean-up.md) | 测试打开的东西谁开谁关 |
 | P3 | [手里好几个 Agent，活怎么分才不浪费额度](./docs/practice-split-work.md) | 先看余量，再按难度分 |
 | P4 | [规矩加太多，反而卡住自己](./docs/practice-too-many-rules.md) | 哪些规则该留、该删、该换成自动检查 |
+| P5 | [问题记下来了，不等于修好了](./docs/practice-fix-to-the-end.md) | 谁来修、现在就修、修完再试一遍 |
 
 ## 💰 省钱与配置（不想花钱的看这条）
 

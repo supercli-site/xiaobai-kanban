@@ -198,6 +198,10 @@ npx skills add webkubor/deadcode-reaper-skill
 
 - **装完这么说**：「先只检查，不要删。把能清的列给我看。」
 - **先知道**：它真的会删文件。先看清单，备份好了再同意。
+- **最近改了什么**（2026-12-26）：怎么清理 worktree 变了。worktree 是同一个项目另开的一个工作文件夹，几个 Agent 同时干活时常用，用完容易忘了收。
+  - 它现在默认只把这些文件夹列出来，不删。
+  - 想让它帮着删，要自己接一个清理程序，由那个程序判断哪些能删。怎么接，让 Agent 读仓库里的 `SKILL.md`。
+  - 接上以后，检查时只预演，告诉你会删哪些；你让它正式清理，才真的删。
 - 作者：站长自己做的。仓库：[webkubor/deadcode-reaper-skill](https://github.com/webkubor/deadcode-reaper-skill)，[工具介绍页](./tools/deadcode-reaper-skill.md)
 
 ---

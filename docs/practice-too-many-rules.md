@@ -77,5 +77,6 @@ description: 给 Agent 写的规则越堆越多，它反而抓不住重点。讲
 ## 下一步
 
 - 怎么把重要的约定存下来：[人机分工与长期不失控](./vibe-coding-boundary.md)
+- 下一篇实战：[问题记下来了，不等于修好了](./practice-fix-to-the-end.md)
 - 从头看实战：[开工前先说清楚：什么算做完](./practice-what-is-done.md)
 - 站长还说过什么：[站长的想法](./owner-notes.md)
